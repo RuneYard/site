@@ -106,6 +106,23 @@ async function callGroq(params: {
   }
 }
 
+function extractGeminiText(data: unknown): string | null {
+  const candidates = (data as {
+    candidates?: {
+      content?: {
+        parts?: { thought?: boolean; text?: string }[];
+      };
+    }[];
+  })?.candidates;
+  const parts = candidates?.[0]?.content?.parts ?? [];
+  const text = parts
+    .filter((p) => !p.thought && typeof p.text === "string")
+    .map((p) => p.text)
+    .join("")
+    .trim();
+  return text || null;
+}
+
 async function callGemini(params: {
   gorev: string;
   json: boolean;
@@ -142,14 +159,143 @@ async function callGemini(params: {
     );
 
     if (!res.ok) return null;
+    const data = await res.json();
+    return extractGeminiText(data);
+  } catch {
+    return null;
+  }
+}
+
+async function callGeminiVision(params: {
+  prompt: string;
+  base64: string;
+  mimeType: string;
+}): Promise<string | null> {
+  const apiKey = getGeminiKey();
+  if (!apiKey) return null;
+
+  const model =
+    process.env.GEMINI_VISION_MODEL ||
+    process.env.GEMINI_MODEL ||
+    "gemini-2.5-flash";
+
+  const body = {
+    contents: [
+      {
+        parts: [
+          {
+            inline_data: {
+              mime_type: params.mimeType,
+              data: params.base64,
+            },
+          },
+          { text: params.prompt },
+        ],
+      },
+    ],
+    generationConfig: {
+      temperature: 0.1,
+      maxOutputTokens: 2048,
+      responseMimeType: "application/json",
+      thinkingConfig: { thinkingBudget: 256 },
+    },
+  };
+
+  try {
+    const res = await fetch(
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "x-goog-api-key": apiKey,
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(28_000),
+      },
+    );
+
+    if (!res.ok) return null;
+    const data = await res.json();
+    return extractGeminiText(data);
+  } catch {
+    return null;
+  }
+}
+
+async function callGroqVision(params: {
+  prompt: string;
+  base64: string;
+  mimeType: string;
+}): Promise<string | null> {
+  const apiKey = getGroqKey();
+  if (!apiKey) return null;
+
+  const model =
+    process.env.GROQ_VISION_MODEL ||
+    "meta-llama/llama-4-scout-17b-16e-instruct";
+
+  const body = {
+    model,
+    messages: [
+      {
+        role: "user",
+        content: [
+          { type: "text", text: params.prompt },
+          {
+            type: "image_url",
+            image_url: {
+              url: `data:${params.mimeType};base64,${params.base64}`,
+            },
+          },
+        ],
+      },
+    ],
+    temperature: 0.1,
+    max_completion_tokens: 1000,
+    response_format: { type: "json_object" },
+  };
+
+  try {
+    const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(28_000),
+    });
+
+    if (!res.ok) return null;
     const data = (await res.json()) as {
-      candidates?: { content?: { parts?: { text?: string }[] } }[];
+      choices?: { message?: { content?: string } }[];
     };
-    const text = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+    const text = data.choices?.[0]?.message?.content?.trim();
     return text || null;
   } catch {
     return null;
   }
+}
+
+function buildVisionPrompt(tur: "tarot" | "run"): string {
+  if (tur === "tarot") {
+    return [
+      "Identify all visible physical Tarot cards in the image (including partially overlapped cards if recognizable) in reading order (top-to-bottom, left-to-right).",
+      "For each card set \"ters\": true if the card is upside-down (rotated ~180 degrees), otherwise \"ters\": false.",
+      "Use ONLY these exact card IDs:",
+      "Major Arcana: major_00 (0 The Fool/Deli), major_01 (I The Magician/Büyücü), major_02 (II The High Priestess), major_03 (III The Empress), major_04 (IV The Emperor), major_05 (V The Hierophant), major_06 (VI The Lovers), major_07 (VII The Chariot), major_08 (VIII Strength), major_09 (IX The Hermit), major_10 (X Wheel of Fortune), major_11 (XI Justice), major_12 (XII The Hanged Man), major_13 (XIII Death), major_14 (XIV Temperance), major_15 (XV The Devil), major_16 (XVI The Tower), major_17 (XVII The Star), major_18 (XVIII The Moon), major_19 (XIX The Sun), major_20 (XX Judgement), major_21 (XXI The World).",
+      "Minor Arcana: wands_01..wands_14, cups_01..cups_14, swords_01..swords_14, pentacles_01..pentacles_14 (01=Ace, 02..10=2..10, 11=Page/Princess, 12=Knight, 13=Queen, 14=King).",
+      "Return ONLY valid JSON: {\"ogeler\":[{\"id\":\"major_01\",\"ters\":false}]} or {\"ogeler\":[]} if no Tarot cards are visible.",
+    ].join("\n");
+  }
+
+  return [
+    "Identify all visible physical Elder Futhark rune stones in the image in reading order (top-to-bottom, left-to-right).",
+    "For each stone set \"ters\": true if inverted/upside-down, otherwise \"ters\": false.",
+    "Use ONLY these exact 24 names: Fehu, Uruz, Thurisaz, Ansuz, Raido, Kenaz, Gebo, Wunjo, Hagalaz, Nauthiz, Isa, Jera, Eihwaz, Perthro, Algiz, Sowilo, Tiwaz, Berkano, Ehwaz, Mannaz, Laguz, Ingwaz, Dagaz, Othala.",
+    "Return ONLY valid JSON: {\"ogeler\":[{\"id\":\"Fehu\",\"ters\":false}]} or {\"ogeler\":[]} if no rune stones are visible.",
+  ].join("\n");
 }
 
 export async function POST(request: Request) {
@@ -170,6 +316,44 @@ export async function POST(request: Request) {
     return Response.json(
       { ok: false, error: "Invalid JSON payload." },
       { status: 400, headers: CORS_HEADERS },
+    );
+  }
+
+  if (body.mod === "vision_tani") {
+    const rawBase64 =
+      typeof body.gorselBase64 === "string" ? body.gorselBase64.trim() : "";
+    const cleanedBase64 = rawBase64.replace(
+      /^data:image\/[a-zA-Z0-9.+-]+;base64,/i,
+      "",
+    );
+    if (cleanedBase64.length <= 50) {
+      return Response.json(
+        { ok: false, error: "Valid base64 image is required." },
+        { status: 400, headers: CORS_HEADERS },
+      );
+    }
+
+    const mimeType =
+      typeof body.mimeType === "string" && body.mimeType.startsWith("image/")
+        ? body.mimeType
+        : "image/jpeg";
+    const tur: "tarot" | "run" = body.tur === "run" ? "run" : "tarot";
+    const prompt = buildVisionPrompt(tur);
+
+    const visionText =
+      (await callGeminiVision({ prompt, base64: cleanedBase64, mimeType })) ??
+      (await callGroqVision({ prompt, base64: cleanedBase64, mimeType }));
+
+    if (!visionText) {
+      return Response.json(
+        { ok: false, error: "Vision AI unavailable." },
+        { status: 502, headers: CORS_HEADERS },
+      );
+    }
+
+    return Response.json(
+      { ok: true, text: visionText },
+      { status: 200, headers: CORS_HEADERS },
     );
   }
 
