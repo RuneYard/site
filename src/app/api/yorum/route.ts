@@ -29,6 +29,8 @@ const CORS_HEADERS = {
   "Access-Control-Allow-Headers": "Content-Type, x-runeyard-client",
 };
 
+export const maxDuration = 60;
+
 const RATE_WINDOW_MS = 60_000;
 const MAX_REQUESTS_PER_MINUTE = 45;
 const ipBuckets = new Map<string, { count: number; resetAt: number }>();
@@ -131,7 +133,7 @@ async function callGemini(params: {
   const apiKey = getGeminiKey();
   if (!apiKey) return null;
 
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const model = process.env.GEMINI_MODEL || "gemini-flash-lite-latest";
   const body = {
     contents: [
       {
@@ -174,10 +176,15 @@ async function callGeminiVision(params: {
   const apiKey = getGeminiKey();
   if (!apiKey) return null;
 
-  const model =
-    process.env.GEMINI_VISION_MODEL ||
-    process.env.GEMINI_MODEL ||
-    "gemini-2.5-flash";
+  const models = Array.from(
+    new Set(
+      [
+        process.env.GEMINI_VISION_MODEL,
+        "gemini-3.5-flash-lite",
+        "gemini-flash-lite-latest",
+      ].filter((m): m is string => Boolean(m && m.trim())),
+    ),
+  );
 
   const body = {
     contents: [
@@ -195,32 +202,36 @@ async function callGeminiVision(params: {
     ],
     generationConfig: {
       temperature: 0.1,
-      maxOutputTokens: 2048,
+      maxOutputTokens: 1024,
       responseMimeType: "application/json",
-      thinkingConfig: { thinkingBudget: 256 },
     },
   };
 
-  try {
-    const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "x-goog-api-key": apiKey,
+  for (const model of models) {
+    try {
+      const res = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-goog-api-key": apiKey,
+          },
+          body: JSON.stringify(body),
+          signal: AbortSignal.timeout(20_000),
         },
-        body: JSON.stringify(body),
-        signal: AbortSignal.timeout(28_000),
-      },
-    );
+      );
 
-    if (!res.ok) return null;
-    const data = await res.json();
-    return extractGeminiText(data);
-  } catch {
-    return null;
+      if (!res.ok) continue;
+      const data = await res.json();
+      const text = extractGeminiText(data);
+      if (text) return text;
+    } catch {
+      continue;
+    }
   }
+
+  return null;
 }
 
 async function callGroqVision(params: {
@@ -233,7 +244,7 @@ async function callGroqVision(params: {
 
   const model =
     process.env.GROQ_VISION_MODEL ||
-    "meta-llama/llama-4-scout-17b-16e-instruct";
+    "qwen/qwen3.8-27b";
 
   const body = {
     model,
@@ -264,7 +275,7 @@ async function callGroqVision(params: {
         "Content-Type": "application/json",
       },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(28_000),
+      signal: AbortSignal.timeout(18_000),
     });
 
     if (!res.ok) return null;
