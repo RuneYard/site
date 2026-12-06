@@ -22,9 +22,17 @@ import {
   findEducationCourse,
 } from "@/content/education";
 
+const FEATURED_BADGE = {
+  tr: "✦ YENİ DÖNEM · ÖNE ÇIKAN EĞİTİM",
+  en: "✦ NEW COHORT · FEATURED",
+  sv: "✦ NY GRUPP · UTVALD",
+} as const;
+
 export function EducationRoom() {
   const { lang, t } = useLanguage();
   const ui = educationHall.ui[lang];
+  const orderedCourses = [...educationCourses].reverse();
+  const [featured, ...restCourses] = orderedCourses;
 
   return (
     <HallShell>
@@ -39,7 +47,7 @@ export function EducationRoom() {
           {educationHall.subtitle[lang]}
         </p>
 
-        {/* Course Cards First — 2x2 Grid */}
+        {/* Featured Latest Course + 3-Column Grid */}
         <section className="mt-8">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 className="font-display text-xl font-medium tracking-[0.04em] text-chalk/85 uppercase">
@@ -50,8 +58,69 @@ export function EducationRoom() {
             </span>
           </div>
 
-          <ul className="mt-4 grid gap-5 sm:grid-cols-2">
-            {educationCourses.map((course) => {
+          {featured && (
+            <div className="mt-4">
+              <Link
+                href={`/egitim/${featured.slug}`}
+                className="group grid overflow-hidden border border-[#d4af5f]/70 bg-gradient-to-br from-[#d4af5f]/[0.12] via-black/60 to-black/80 shadow-[0_0_36px_rgba(212,175,95,0.12)] transition-colors hover:border-[#d4af5f] md:grid-cols-[1fr_1.35fr]"
+              >
+                <div className="overflow-hidden border-b border-[#d4af5f]/25 bg-black/60 md:border-r md:border-b-0">
+                  <Image
+                    src={featured.image}
+                    alt={featured.title[lang]}
+                    width={1200}
+                    height={420}
+                    priority
+                    className="h-52 w-full object-cover transition-transform duration-300 group-hover:scale-[1.03] md:h-full"
+                  />
+                </div>
+
+                <div className="flex flex-col justify-between p-6 sm:p-7">
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="border border-[#d4af5f]/60 bg-[#d4af5f]/15 px-2.5 py-1 text-[10px] font-medium tracking-[0.18em] text-[#e7c97f] uppercase">
+                        {FEATURED_BADGE[lang]}
+                      </span>
+                      <span className="text-[10px] tracking-[0.16em] text-chalk/65 uppercase">
+                        {featured.code} · {featured.badge[lang]}
+                      </span>
+                    </div>
+
+                    <h3 className="mt-4 flex items-baseline gap-3 font-display text-3xl font-medium tracking-[-0.015em] text-chalk sm:text-4xl">
+                      <span aria-hidden className="text-[#d4af5f]">
+                        {featured.glyph}
+                      </span>
+                      <span>{featured.title[lang]}</span>
+                    </h3>
+
+                    <p className="mt-2 line-clamp-2 font-display text-base leading-6 text-chalk/80 italic sm:text-lg">
+                      {featured.subtitle[lang]}
+                    </p>
+                  </div>
+
+                  <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[#d4af5f]/25 pt-4">
+                    <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-chalk/80">
+                      {featured.facts[lang].slice(0, 4).map(([k, v]) => (
+                        <span key={k}>
+                          <strong className="font-normal text-[#d4af5f]/85 uppercase">
+                            {k}:
+                          </strong>{" "}
+                          {v}
+                        </span>
+                      ))}
+                    </div>
+
+                    <span className="border border-[#d4af5f]/70 bg-[#d4af5f]/15 px-4 py-2 font-display text-xs tracking-[0.15em] text-[#f3dca2] uppercase transition-colors group-hover:bg-[#d4af5f]/25">
+                      {ui.openCourse}
+                    </span>
+                  </div>
+                </div>
+              </Link>
+            </div>
+          )}
+
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {restCourses.map((course) => {
               const keyFacts = course.facts[lang].filter(([k]) =>
                 /başlangıç|start|ücret|fee|avgift/i.test(k),
               );
@@ -74,35 +143,33 @@ export function EducationRoom() {
                           alt={course.title[lang]}
                           width={1200}
                           height={420}
-                          className="h-32 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02] sm:h-36"
+                          className="h-28 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                         />
                       </div>
 
-                      <div className="p-5 sm:p-6">
-                        <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] tracking-[0.16em] text-chalk/55 uppercase">
-                          <span>
-                            {course.code} · {course.badge[lang]}
-                          </span>
-                          <span className="border border-chalk/20 px-2 py-0.5 text-chalk/80">
-                            {course.status[lang]}
+                      <div className="p-4 sm:p-5">
+                        <div className="flex flex-wrap items-center justify-between gap-1.5 text-[10px] tracking-[0.14em] text-chalk/55 uppercase">
+                          <span>{course.code}</span>
+                          <span className="border border-chalk/20 px-2 py-0.5 text-chalk/75">
+                            {course.badge[lang]}
                           </span>
                         </div>
 
-                        <h3 className="mt-3 flex items-baseline gap-2.5 font-display text-2xl font-medium tracking-[-0.015em] text-chalk sm:text-[1.65rem]">
+                        <h3 className="mt-2.5 flex items-baseline gap-2 font-display text-xl font-medium tracking-[-0.015em] text-chalk sm:text-2xl">
                           <span aria-hidden className="text-chalk/75">
                             {course.glyph}
                           </span>
                           <span>{course.title[lang]}</span>
                         </h3>
 
-                        <p className="mt-2 line-clamp-2 font-display text-sm leading-5 text-chalk/70 italic sm:text-base sm:leading-6">
+                        <p className="mt-1.5 line-clamp-2 font-display text-sm leading-5 text-chalk/70 italic">
                           {course.subtitle[lang]}
                         </p>
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-chalk/10 px-5 py-3.5 sm:px-6">
-                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-chalk/70">
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-t border-chalk/10 px-4 py-3 sm:px-5">
+                      <div className="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-chalk/65">
                         {previewFacts.map(([k, v]) => (
                           <span key={k}>
                             <strong className="font-normal text-chalk/45 uppercase">
@@ -112,7 +179,7 @@ export function EducationRoom() {
                           </span>
                         ))}
                       </div>
-                      <span className="font-display text-xs tracking-[0.14em] text-chalk uppercase">
+                      <span className="font-display text-[11px] tracking-[0.14em] text-chalk uppercase">
                         {ui.openCourse}
                       </span>
                     </div>
