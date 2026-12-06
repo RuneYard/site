@@ -28,109 +28,82 @@ export function EducationRoom() {
 
   return (
     <HallShell>
-      <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-5xl px-6 py-16 sm:px-8">
+      <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-5xl px-6 py-10 sm:px-8 sm:py-12">
         <p className="text-[10px] tracking-[0.22em] text-chalk/60 uppercase">
           runeyard.net · Academy
         </p>
-        <h1 className="mt-4 font-display text-5xl font-medium tracking-[-0.025em] sm:text-6xl">
+        <h1 className="mt-3 font-display text-4xl font-medium tracking-[-0.025em] sm:text-5xl">
           {educationHall.title[lang]}
         </h1>
-        <p className="mt-3 max-w-2xl font-display text-xl text-chalk/75 italic">
+        <p className="mt-2 max-w-2xl font-display text-lg text-chalk/75 italic sm:text-xl">
           {educationHall.subtitle[lang]}
         </p>
 
-        <figure className="mt-8 overflow-hidden border border-chalk/15 bg-black/50">
-          <Image
-            src={educationHall.image}
-            alt={educationHall.title[lang]}
-            width={1200}
-            height={420}
-            priority
-            className="h-auto w-full object-cover"
-          />
-        </figure>
+        {/* Course Cards First — 2x2 Grid */}
+        <section className="mt-8">
+          <div className="flex flex-wrap items-baseline justify-between gap-2">
+            <h2 className="font-display text-xl font-medium tracking-[0.04em] text-chalk/85 uppercase">
+              {ui.activeHeading}
+            </h2>
+            <span className="text-[11px] tracking-[0.14em] text-chalk/50 uppercase">
+              {educationCourses.length} Program
+            </span>
+          </div>
 
-        <div className="mt-8 max-w-3xl space-y-4">
-          {educationHall.intro[lang].map((p) => (
-            <p key={p} className="text-base leading-7 text-chalk/80">
-              {p}
-            </p>
-          ))}
-        </div>
+          <ul className="mt-4 grid gap-5 sm:grid-cols-2">
+            {educationCourses.map((course) => {
+              const keyFacts = course.facts[lang].filter(([k]) =>
+                /başlangıç|start|ücret|fee|avgift/i.test(k),
+              );
+              const previewFacts =
+                keyFacts.length > 0 ? keyFacts.slice(0, 2) : course.facts[lang].slice(0, 2);
 
-        {/* Academy Pillars */}
-        <div className="mt-10 grid gap-3.5 sm:grid-cols-3">
-          {educationHall.pillars[lang].map((pillar, idx) => (
-            <div
-              key={pillar.title}
-              className="border border-chalk/15 bg-chalk/[0.02] p-5"
-            >
-              <p className="text-[10px] tracking-[0.18em] text-chalk/50 uppercase">
-                0{idx + 1} · AKADEMİ İLKESİ
-              </p>
-              <h2 className="mt-2 font-display text-xl font-medium text-chalk">
-                {pillar.title}
-              </h2>
-              <p className="mt-2 text-xs leading-5 text-chalk/70">
-                {pillar.body}
-              </p>
-            </div>
-          ))}
-        </div>
+              return (
+                <li
+                  key={course.slug}
+                  className="card-slate group overflow-hidden border border-chalk/20 bg-black/40 transition-colors hover:border-chalk/55"
+                >
+                  <Link
+                    href={`/egitim/${course.slug}`}
+                    className="flex h-full flex-col justify-between"
+                  >
+                    <div>
+                      <div className="overflow-hidden border-b border-chalk/10 bg-black/50">
+                        <Image
+                          src={course.image}
+                          alt={course.title[lang]}
+                          width={1200}
+                          height={420}
+                          className="h-32 w-full object-cover transition-transform duration-300 group-hover:scale-[1.02] sm:h-36"
+                        />
+                      </div>
 
-        {/* Interactive Academy Pathfinder */}
-        <AcademyPathfinder />
+                      <div className="p-5 sm:p-6">
+                        <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] tracking-[0.16em] text-chalk/55 uppercase">
+                          <span>
+                            {course.code} · {course.badge[lang]}
+                          </span>
+                          <span className="border border-chalk/20 px-2 py-0.5 text-chalk/80">
+                            {course.status[lang]}
+                          </span>
+                        </div>
 
-        {/* Course Cards */}
-        <section className="mt-14 border-t border-chalk/15 pt-10">
-          <h2 className="font-display text-3xl font-medium tracking-[-0.015em] text-chalk">
-            {ui.activeHeading}
-          </h2>
+                        <h3 className="mt-3 flex items-baseline gap-2.5 font-display text-2xl font-medium tracking-[-0.015em] text-chalk sm:text-[1.65rem]">
+                          <span aria-hidden className="text-chalk/75">
+                            {course.glyph}
+                          </span>
+                          <span>{course.title[lang]}</span>
+                        </h3>
 
-          <ul className="mt-8 space-y-8">
-            {educationCourses.map((course) => (
-              <li
-                key={course.slug}
-                className="card-slate overflow-hidden border border-chalk/15 transition-colors hover:border-chalk/40"
-              >
-                <Link href={`/egitim/${course.slug}`} className="block">
-                  <div className="overflow-hidden border-b border-chalk/10 bg-black/50">
-                    <Image
-                      src={course.image}
-                      alt={course.title[lang]}
-                      width={1200}
-                      height={420}
-                      className="h-auto w-full object-cover"
-                    />
-                  </div>
-                  <div className="p-6 sm:p-8">
-                    <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] tracking-[0.18em] text-chalk/55 uppercase">
-                      <span>
-                        {course.code} · {course.badge[lang]}
-                      </span>
-                      <span className="border border-chalk/20 px-2.5 py-1 text-chalk/80">
-                        {course.status[lang]}
-                      </span>
+                        <p className="mt-2 line-clamp-2 font-display text-sm leading-5 text-chalk/70 italic sm:text-base sm:leading-6">
+                          {course.subtitle[lang]}
+                        </p>
+                      </div>
                     </div>
 
-                    <h3 className="mt-4 flex items-baseline gap-3 font-display text-3xl font-medium tracking-[-0.015em] text-chalk sm:text-4xl">
-                      <span aria-hidden className="text-chalk/75">
-                        {course.glyph}
-                      </span>
-                      <span>{course.title[lang]}</span>
-                    </h3>
-
-                    <p className="mt-2 font-display text-lg text-chalk/75 italic">
-                      {course.subtitle[lang]}
-                    </p>
-
-                    <p className="mt-4 max-w-3xl text-sm leading-6 text-chalk/75 sm:text-base sm:leading-7">
-                      {course.summary[lang]}
-                    </p>
-
-                    <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-chalk/10 pt-4">
-                      <div className="flex flex-wrap gap-x-6 gap-y-1 text-xs text-chalk/65">
-                        {course.facts[lang].slice(0, 4).map(([k, v]) => (
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-t border-chalk/10 px-5 py-3.5 sm:px-6">
+                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-chalk/70">
+                        {previewFacts.map(([k, v]) => (
                           <span key={k}>
                             <strong className="font-normal text-chalk/45 uppercase">
                               {k}:
@@ -139,37 +112,83 @@ export function EducationRoom() {
                           </span>
                         ))}
                       </div>
-                      <span className="font-display text-xs tracking-[0.16em] text-chalk uppercase">
+                      <span className="font-display text-xs tracking-[0.14em] text-chalk uppercase">
                         {ui.openCourse}
                       </span>
                     </div>
-                  </div>
-                </Link>
-              </li>
-            ))}
+                  </Link>
+                </li>
+              );
+            })}
           </ul>
         </section>
 
-        {/* Upcoming courses notice & direct WhatsApp line */}
-        <section className="mt-12 border border-chalk/20 bg-chalk/[0.02] p-6 sm:p-8">
-          <p className="text-sm leading-6 text-chalk/80">{ui.upcomingNotice}</p>
-          <div className="mt-5 flex flex-wrap items-center gap-3">
-            <a
-              href="https://wa.me/905455642164"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block border border-chalk/45 bg-chalk/[0.06] px-5 py-2.5 font-display text-xs tracking-[0.16em] text-chalk uppercase transition-colors hover:border-chalk/80"
-            >
-              {ui.enrollCta} · 0545 564 21 64
-            </a>
-            <a
-              href="tel:+905455642164"
-              className="inline-block border border-chalk/25 px-5 py-2.5 font-display text-xs tracking-[0.16em] text-chalk/80 uppercase transition-colors hover:border-chalk/55"
-            >
-              {ui.callCta}
-            </a>
+        {/* Secondary Info Below Courses */}
+        <div className="mt-16 space-y-10 border-t border-chalk/15 pt-10">
+          {/* Interactive Academy Pathfinder */}
+          <AcademyPathfinder />
+
+          {/* Academy Pillars */}
+          <div className="grid gap-3.5 sm:grid-cols-3">
+            {educationHall.pillars[lang].map((pillar, idx) => (
+              <div
+                key={pillar.title}
+                className="border border-chalk/15 bg-chalk/[0.02] p-5"
+              >
+                <p className="text-[10px] tracking-[0.18em] text-chalk/50 uppercase">
+                  0{idx + 1} · AKADEMİ İLKESİ
+                </p>
+                <h2 className="mt-2 font-display text-xl font-medium text-chalk">
+                  {pillar.title}
+                </h2>
+                <p className="mt-2 text-xs leading-5 text-chalk/70">
+                  {pillar.body}
+                </p>
+              </div>
+            ))}
           </div>
-        </section>
+
+          {/* Hall Banner & Intro */}
+          <div className="grid gap-6 border border-chalk/15 bg-chalk/[0.015] p-6 sm:grid-cols-[240px_1fr] sm:items-center">
+            <figure className="overflow-hidden border border-chalk/15 bg-black/50">
+              <Image
+                src={educationHall.image}
+                alt={educationHall.title[lang]}
+                width={1200}
+                height={420}
+                className="h-auto w-full object-cover"
+              />
+            </figure>
+            <div className="space-y-3">
+              {educationHall.intro[lang].map((p) => (
+                <p key={p} className="text-sm leading-6 text-chalk/80">
+                  {p}
+                </p>
+              ))}
+            </div>
+          </div>
+
+          {/* Upcoming courses notice & direct WhatsApp line */}
+          <section className="border border-chalk/20 bg-chalk/[0.02] p-6 sm:p-8">
+            <p className="text-sm leading-6 text-chalk/80">{ui.upcomingNotice}</p>
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <a
+                href="https://wa.me/905455642164"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block border border-chalk/45 bg-chalk/[0.06] px-5 py-2.5 font-display text-xs tracking-[0.16em] text-chalk uppercase transition-colors hover:border-chalk/80"
+              >
+                {ui.enrollCta} · 0545 564 21 64
+              </a>
+              <a
+                href="tel:+905455642164"
+                className="inline-block border border-chalk/25 px-5 py-2.5 font-display text-xs tracking-[0.16em] text-chalk/80 uppercase transition-colors hover:border-chalk/55"
+              >
+                {ui.callCta}
+              </a>
+            </div>
+          </section>
+        </div>
 
         <Link
           href="/"
