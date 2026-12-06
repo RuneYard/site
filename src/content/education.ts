@@ -807,9 +807,9 @@ export const educationCourses: readonly EducationCourse[] = [
       sv: "2 Månaders Hermetisk Förberedelse, Sekventiella 4 Element (21-Dagarscykler), Energi- & Kristallsystem, Etnobotanik, Enokiskt, Marduks 50 Namn och 72 Heliga Namn",
     },
     status: {
-      tr: "Yeni Dönem · 21 Ocak Perşembe · Ön Kayıt Açık",
-      en: "New Cohort · 21 January Thursday · Pre-Enrollment Open",
-      sv: "Ny Grupp · 21 Januari Torsdag · Förhandsanmälan Öppen",
+      tr: "Yeni Dönem · 21 Ocak 2027 Perşembe · Ön Kayıt Açık",
+      en: "New Cohort · 21 January 2027 Thursday · Pre-Enrollment Open",
+      sv: "Ny Grupp · 21 Januari 2027 Torsdag · Förhandsanmälan Öppen",
     },
     badge: {
       tr: "28 Ders · 7 Ay · Haftada Bir · Zoom",
@@ -1102,7 +1102,7 @@ export const educationCourses: readonly EducationCourse[] = [
     },
     facts: {
       tr: [
-        ["Başlangıç", "21 Ocak Perşembe"],
+        ["Başlangıç", "21 Ocak 2027 Perşembe"],
         ["Süre", "7 Ay · 28 Ders"],
         ["Saat", "20:30–22:00"],
         ["Ücret", "3.450 TL / ay"],
@@ -1112,7 +1112,7 @@ export const educationCourses: readonly EducationCourse[] = [
         ["İletişim", "0545 564 21 64"],
       ],
       en: [
-        ["Start", "21 January, Thursday"],
+        ["Start", "21 January 2027, Thursday"],
         ["Duration", "7 Months · 28 Lessons"],
         ["Time", "20:30–22:00"],
         ["Fee", "3.450 TL / month"],
@@ -1122,7 +1122,7 @@ export const educationCourses: readonly EducationCourse[] = [
         ["Contact", "0545 564 21 64"],
       ],
       sv: [
-        ["Start", "21 januari, torsdag"],
+        ["Start", "21 januari 2027, torsdag"],
         ["Omfattning", "7 månader · 28 lektioner"],
         ["Tid", "20:30–22:00"],
         ["Avgift", "3.450 TL / mån"],
