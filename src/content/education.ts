@@ -42,15 +42,15 @@ export const educationHall = {
   intro: {
     tr: [
       "RuneYard Akademi’de yer alan tüm eğitimler, yüzeysel derlemeler değil; kökeni, tarihi, kozmolojisi ve ritüel uygulaması adım adım işlenen canlı ders programlarıdır. Her sınıf haftalık düzenli buluşmalarla ilerler ve her dersin video kaydı katılımcılarla paylaşılır.",
-      "Mevcut üç temel akademi programımız aşağıda yer almaktadır. Yeni dönem sınıfları ve yeni eğitim başlıkları açıldıkça bu salona eklenir.",
+      "Mevcut dört akademi programımız aşağıda yer almaktadır. Yeni dönem sınıfları ve yeni eğitim başlıkları açıldıkça bu salona eklenir.",
     ],
     en: [
       "All trainings within RuneYard Academy are live, structured programs where origin, history, cosmology, and ritual application are worked step by step. Each class progresses through weekly live sessions on Zoom, and every lesson recording is shared with participants.",
-      "Our three foundational academy programs are open below. As new cohorts and new training disciplines open, they are added to this hall.",
+      "Our four academy programs are open below. As new cohorts and new training disciplines open, they are added to this hall.",
     ],
     sv: [
       "Alla utbildningar i RuneYard Akademi är direktsända, strukturerade program där ursprung, historia, kosmologi och rituell tillämpning bearbetas steg för steg. Varje klass går framåt genom veckovisa möten på Zoom, och inspelningen av varje lektion delas med deltagarna.",
-      "Våra tre grundläggande akademiprogram finns nedan. När nya grupper och nya utbildningar öppnar läggs de till i denna sal.",
+      "Våra fyra akademiprogram finns nedan. När nya grupper och nya utbildningar öppnar läggs de till i denna sal.",
     ],
   },
   pillars: {
@@ -786,6 +786,350 @@ export const educationCourses: readonly EducationCourse[] = [
         ["Plats", "Zoom"],
         ["Avgift", "2750 TL i månaden"],
         ["Anmälan", "0545 564 21 64"],
+      ],
+    },
+  },
+  {
+    slug: "okult-sanatlar-witchcraft",
+    code: "AKADEMİ IV",
+    glyph: "☉",
+    image: "/egitim/okult-sanatlar-witchcraft.jpg",
+    phone: "0545 564 21 64",
+    whatsappUrl: "https://wa.me/905455642164",
+    title: {
+      tr: "Okült Sanatlar & Witchcraft Eğitimi",
+      en: "Occult Arts & Witchcraft Training",
+      sv: "Utbildning i ockulta konster & witchcraft",
+    },
+    subtitle: {
+      tr: "2 Aylık Hermetik Hazırlık, Sıralı 4 Element (21 Günlük Döngüler), Enerji ve Kristal Sistemleri, Etnobotanik, Enokyan, Marduk’un 50 İsmi ve 72 Kutsal İsim",
+      en: "2-Month Hermetic Preparation, Sequential 4 Elements (21-Day Cycles), Energy & Crystal Systems, Ethnobotany, Enochian, 50 Names of Marduk, and 72 Sacred Names",
+      sv: "2 Månaders Hermetisk Förberedelse, Sekventiella 4 Element (21-Dagarscykler), Energi- & Kristallsystem, Etnobotanik, Enokiskt, Marduks 50 Namn och 72 Heliga Namn",
+    },
+    status: {
+      tr: "Yeni Dönem · 21 Ocak Perşembe · Ön Kayıt Açık",
+      en: "New Cohort · 21 January Thursday · Pre-Enrollment Open",
+      sv: "Ny Grupp · 21 Januari Torsdag · Förhandsanmälan Öppen",
+    },
+    badge: {
+      tr: "28 Ders · 7 Ay · Haftada Bir · Zoom",
+      en: "28 Lessons · 7 Months · Weekly · Zoom",
+      sv: "28 Lektioner · 7 Månader · Varje Vecka · Zoom",
+    },
+    summary: {
+      tr: "İlk 2 ayda 7 Hermetik Yasa, çember disiplini, nefes/radyestezi, Hayat Ağacı ve gökyüzü zamanlamasıyla sağlam temel kuran; sonraki 4 ayda Toprak, Hava, Su ve Ateş elementlerini birbirine karıştırmadan 21 günlük sıralı uyumlanma + uygulama döngüleriyle işleyen; 7. ayda 72 Kutsal İsim ve dünya gelenekleriyle bütünlenen 28 derslik canlı akademi programı.",
+      en: "A 28-lesson live academy program building a solid foundation over the first 2 months with the 7 Hermetic Laws, circle discipline, breathwork/radiesthesia, Tree of Life, and celestial timing; working sequentially through Earth, Air, Water, and Fire in dedicated 21-day attunement + practice cycles over the next 4 months; and culminating in the 7th month with the 72 Sacred Names and world traditions.",
+      sv: "Ett 28-lektioners direktsänt akademiprogram som under de första 2 månaderna bygger en stabil grund med de 7 hermetiska lagarna, cirkeldisciplin, andning/pendel, Livets Träd och himmelsk tajming; därefter går sekventiellt genom Jord, Luft, Vatten och Eld i separata 21-dagarscykler under 4 månader; och avslutas den 7:e månaden med de 72 Heliga Namnen och världstraditioner.",
+    },
+    opening: {
+      tr: [
+        "Kadim gelenekler; doğayı, insanı ve gökyüzünü birbirinden kopuk parçalar olarak değil, tek bir kozmik düzenin yansımaları olarak okur. “Yukarıda ne varsa, aşağıda da o vardır” ilkesi; zihinsel disiplinden nefes frekansına, gökyüzü saatlerinden bitki ve kristallere, ses titreşiminden kadim isimlere kadar uzanan tutarlı bir yöntem bilgisidir.",
+        "Bu yeni dönem programımız, 7 ay ve 28 derste her adımı netleşmiş, tekrarlardan arındırılmış ve aşamalı bir yapı sunar: İlk 2 ay tamamen hazırlık aylarıdır ve hiçbir element uyumlanması başlatılmaz. 3., 4., 5. ve 6. aylarda ise dört element kesinlikle iç içe geçmeden Toprak → Hava → Su → Ateş sırasıyla, her biri 21 günlük uyumlanma ve uygulama döngüsü olarak çalışılır; 7. ayda ise 72 Kutsal İsim ve Dünya Gelenekleri külliyatıyla eğitim bütünlenir.",
+      ],
+      en: [
+        "Ancient traditions read nature, the human being, and the sky not as disconnected fragments, but as reflections of a single cosmic order. The principle “As above, so below” is a coherent methodology spanning mental discipline, breath frequencies, planetary hours, herbs, crystals, vocal resonance, and sacred names.",
+        "This new cohort offers a clear, step-by-step 7-month, 28-lesson structure free of clutter: the first 2 months are strictly preparatory with no elemental attunements begun. In months 3 through 6, the four elements are worked sequentially without ever overlapping—Earth → Air → Water → Fire—each through a 21-day attunement and applied practice cycle; in month 7, the training culminates with the 72 Sacred Names and World Traditions.",
+      ],
+      sv: [
+        "Uråldriga traditioner läser naturen, människan och himlen inte som skilda fragment, utan som speglingar av en enda kosmisk ordning. Principen ”Så ovan, så nedan” är en sammanhängande metodik från mental disciplin och andningsfrekvenser till planettider, örter, kristaller, röstklang och heliga namn.",
+        "Denna nya omgång erbjuder en tydlig, stegvis struktur på 7 månader och 28 lektioner: de första 2 månaderna är helt förberedande utan elementinvigningar. Under månad 3–6 arbetas de fyra elementen i strikt följd utan att blandas — Jord → Luft → Vatten → Eld — varje gång med en 21-dagarscykel av toning och tillämpning; månad 7 avslutas med de 72 Heliga Namnen och världstraditioner.",
+      ],
+    },
+    note: {
+      tr: "Akış Kuralı ve Etik İlke: İlk 2 ay (Ders 01–08) yalnızca hazırlık dönemidir; element uyumlanmaları 3. ayda Toprak ile başlar, her elementin 21 günü ve uygulaması tamamlanmadan diğerine geçilmez. Program boyunca hiçbir kişinin özgür iradesine müdahale eden veya zarar odaklı yöntemler öğretilmez ve tavsiye edilmez.",
+      en: "Sequence Rule & Ethical Principle: The first 2 months (Lessons 01–08) are strictly preparatory; elemental attunements begin in Month 3 with Earth, and one element never overlaps another until its 21-day cycle and application are complete. No methods that interfere with another person’s free will or intend harm are ever taught or recommended.",
+      sv: "Ordningsregel & Etisk Princip: De första 2 månaderna (Lektion 01–08) är enbart förberedelse; elementtoningar börjar i månad 3 med Jord, och inget element överlappar nästa förrän dess 21-dagarscykel och praktik är slutförda. Inga metoder som ingriper i någon annans fria vilja eller avser skada lärs ut eller rekommenderas.",
+    },
+    questions: {
+      tr: [
+        "Neden ilk 2 ay boyunca hiçbir element çalışmasına başlanmaz ve hazırlık disiplini neleri değiştirir?",
+        "Toprak, Hava, Su ve Ateş elementlerinin 21’er günlük sıralı uyumlanma döngüleri hayat akışında nasıl deneyimlenir?",
+        "Gezegen saatleri, 12 burç transitleri, Kamea kareleri ve Behenian yıldızları pratik bir takvim olarak nasıl kullanılır?",
+        "Çakra, aura, Takyon enerjisi, doğal taş frekansları ve Paracelsus etnobotaniği tek bir sistemde nasıl birleşir?",
+        "Enokyan mudraları, Marduk’un 50 İsmi ve 72 Kutsal İsim geleneklerinin tarihsel kökeni ve meditatif uygulama protokolü nedir?",
+      ],
+      en: [
+        "Why do elemental attunements wait until Month 3, and what does a 2-month preparatory foundation transform?",
+        "How are the sequential 21-day Earth, Air, Water, and Fire cycles experienced in daily life?",
+        "How do planetary hours, 12-sign transits, Kamea squares, and Behenian fixed stars work together as a practical calendar?",
+        "How do chakras, aura hygiene, Tachyon energy, mineral frequencies, and Paracelsian ethnobotany unite into one system?",
+        "What are the historical roots and meditative protocols of Enochian mudras, the 50 Names of Marduk, and the 72 Sacred Names?",
+      ],
+      sv: [
+        "Varför börjar inga elementtoningar under de första 2 månaderna, och vad förändrar förberedelsedisciplinen?",
+        "Hur upplevs de sekventiella 21-dagarscyklerna för Jord, Luft, Vatten och Eld i vardagen?",
+        "Hur fungerar planettider, 12 teckentransiter, Kamea-kvadrater och Behenian-stjärnor som en praktisk kalender?",
+        "Hur förenas chakran, aurarening, Tachyon-energi, kristallfrekvenser och paracelsisk etnobotanik i ett system?",
+        "Vad är det historiska ursprunget och de meditativa protokollen för enokiska mudror, Marduks 50 namn och de 72 heliga namnen?",
+      ],
+    },
+    scope: {
+      tr: "Eğitim içeriğinde; 7 Hermetik Yasa ve gözlemci ilkesi, sunak ve çember mimarisi, beyin dalgaları nefesleri, radyestezi, Hayat Ağacı (10 Sefirot), gezegen saatleri ve Kamea kareleri, Behenian sabit yıldızları, sıralı 4 element 21 günlük uyumlanma ve uygulama döngüleri, çakra-aura-Takyon ve doğal taş frekansları, Paracelsus etnobotaniği, doğal tuz/tütsü/yağ/mürekkep formülleri, rüya ve astral farkındalık teknikleri, Enokyan mudraları, Marduk’un 50 İsmi (2 ders), Kabalistik 72 Kutsal İsim (2 ders) ve dünya gelenekleri sentezi yer almaktadır.",
+      en: "The curriculum spans the 7 Hermetic Laws and observer principle, altar and circle architecture, brainwave breathwork, radiesthesia, the Tree of Life (10 Sephiroth), planetary hours and Kamea squares, Behenian fixed stars, sequential 21-day four-element cycles, chakra-aura-Tachyon and crystal frequencies, Paracelsian ethnobotany, natural salt/incense/oil/ink preparations, dream and astral awareness techniques, Enochian mudras, the 50 Names of Marduk (2 lessons), the Kabbalistic 72 Sacred Names (2 lessons), and world traditions.",
+      sv: "Utbildningen omfattar de 7 hermetiska lagarna och observatörsprincipen, altare och cirkelarkitektur, hjärnvågsandning, pendelarbete, Livets Träd (10 Sefirot), planettider och Kamea-kvadrater, Behenian-stjärnor, sekventiella 21-dagarscykler för de fyra elementen, chakra-aura-Tachyon och kristallfrekvenser, paracelsisk etnobotanik, naturliga salt/rökelse/olja/bläck-recept, dröm- och astraltekniker, enokiska mudror, Marduks 50 namn (2 lektioner), kabbalistiska 72 heliga namn (2 lektioner) samt världstraditioner.",
+    },
+    modules: {
+      tr: [
+        {
+          title: "I. HAZIRLIK I: Hermetik Temeller, Kutsal Alan ve Kozmoloji",
+          subtitle: "Ders 01 – 04 · 21 Ocak – 11 Şubat 2027 · Element Uyumlanması Başlamaz",
+          lessons: [
+            "1. (21 Ocak) Ezoterik Bilgelik, 7 Hermetik Yasa (Kybalion), İkiz Yarık Gözlemci İlkesi ve Özgür İrade Etiği.",
+            "2. (28 Ocak) Sunak (Altar) Mimarisi, Asa-Kadeh-Kesici Araçlar, Dört Yön Muhafızlarıyla Çember Açma/Mühürleme, Tehuti Sessizlik Yemini ve Temel Siyah Tuz & Kutsal Su Hazırlığı.",
+            "3. (4 Şubat) Beyin Dalgaları (Gamma, Alpha, Theta, Delta) Nefesleri, Radyestezi (Sarkaç) ve Kroki Üzerinden 72 Saatlik Mekan Enerjisi Dengeleme.",
+            "4. (11 Şubat) Dört Element Teorisi (Toprak, Hava, Su, Ateş, Akaşa) ve Kabalistik Hayat Ağacı (10 Sefirot, 3 Sütun ve 4 Alem Haritası).",
+          ],
+        },
+        {
+          title: "II. HAZIRLIK II: Gökyüzü Takvimi, Gezegen Kareleri ve Sabit Yıldızlar",
+          subtitle: "Ders 05 – 08 · 18 Şubat – 11 Mart 2027 · Element Uyumlanması Başlamaz",
+          lessons: [
+            "5. (18 Şubat) Astrolojik Zamanlama I: Ay’dan Plüton’a 10 Gezegen Arketipi, Mitolojik Karşılıklar ve Gezegen Gün/Saat Cetveli.",
+            "6. (25 Şubat) Astrolojik Zamanlama II: 12 Burç Frekansları, Güneş/Ay Transitleri, Ay Fazları ve Merkür Retrosu Transandantal (999 Hz) Dengeleme.",
+            "7. (4 Mart) Kadim Gezegen Kareleri (Kamea) ve 7 Gezegen Mantra Döngüleri (Satürn 9 Günden Ay 81 Güne Kadar Kesintisiz Sistemler).",
+            "8. (11 Mart) Behenian 15 Sabit Yıldızı, Ay’ın 28 Menzili Sistemi ve 3. Ayda Başlayacak Toprak Sürecine Ön Hazırlık.",
+          ],
+        },
+        {
+          title: "III. 1. ELEMENT DÖNGÜSÜ: TOPRAK + Enerji Anatomisi & Kristaller",
+          subtitle: "Ders 09 – 12 · 18 Mart – 8 Nisan 2027 · 21 Günlük Toprak Uyumlanması",
+          lessons: [
+            "9. (18 Mart) TOPRAK UYUMLANMASI BAŞLANGICI (21 Gün · Kuzey Yönü & 528 Hz) · 7 Çakra Anatomisi, Mudralar, Mantralar (LAM–AUM), Üçüncü Göz Meditasyonu ve Aura Renkleri.",
+            "10. (25 Mart) (Toprak Uyumlanması 8. Gün) Enerjisel Bağ (Aura Çengeli) Arındırma (Bitki, Tuz, 417 Hz) ve Temel Koruyucu Alan İnşası.",
+            "11. (1 Nisan) (Toprak Uyumlanması 15. Gün) Kundalini Reiki (1–2–Master) ve Bolluk Frekansı (Money Reiki 1–2, Bereket Kutusu & Odak Objesi).",
+            "12. (8 Nisan) TOPRAK ELEMENTİ UYGULAMASI (21 Gün Tamamlandı: Toprak & Kubera Yantraları, Niyet Yapılandırma) · Doğal Taşların Mineralojik/Hertz Frekans Analizi ve Takyon Antenleri.",
+          ],
+        },
+        {
+          title: "IV. 2. ELEMENT DÖNGÜSÜ: HAVA + Etnobotanik, Formüller & Ses",
+          subtitle: "Ders 13 – 16 · 15 Nisan – 6 Mayıs 2027 · 21 Günlük Hava Uyumlanması",
+          lessons: [
+            "13. (15 Nisan) HAVA UYUMLANMASI BAŞLANGICI (21 Gün · Doğu Yönü & Merkür/Venüs Saati) · Etnobotanik, Paracelsus Bitki-Gezegen Sistemi ve Kişisel Haritada Element Dengeleme.",
+            "14. (22 Nisan) (Hava Uyumlanması 8. Gün) 4 Element Tuzu ve Renkli Tuzlar, 7 Gezegen Tütsü Formülleri, Aromatik Yağlar, Ay/Güneş/Fırtına Suyu ve Geleneksel Mürekkep Yapımı.",
+            "15. (29 Nisan) (Hava Uyumlanması 15. Gün) Kutsal Sembol Geometrisi (1–8 Arketipler), Theban Alfabesi ve 7 Kadim Tanrıça Arketipi (Hekate, İsis, Artemis, İnanna, Demeter, Astarte, Kali).",
+            "16. (6 Mayıs) HAVA ELEMENTİ UYGULAMASI (21 Gün Tamamlandı) · Ses Titreşimi Sanatı (Anadolu Ses Çayı, Hitabet Tonlaması, KUM Nefesi ve Etik Sınırlı Tragna–Tisan Odak Mantraları).",
+          ],
+        },
+        {
+          title: "V. 3. ELEMENT DÖNGÜSÜ: SU + Folklor, Rüya & Kadim Kökenler",
+          subtitle: "Ders 17 – 20 · 13 Mayıs – 3 Haziran 2027 · 21 Günlük Su Uyumlanması",
+          lessons: [
+            "17. (13 Mayıs) SU UYUMLANMASI BAŞLANGICI (21 Gün · Batı Yönü & Su Nefesi) · Kelt Doğa Folkloru (Tuatha Dé Danann / İyi Halk) ve Alt–Üst Dünya İçsel Yolculuk Pratikleri.",
+            "18. (20 Mayıs) (Su Uyumlanması 8. Gün) 7 Rüya Hatırlama Yöntemi, 12 Lucid Rüya Tekniği, 13 Astral Farkındalık Tekniği ve 7 Gecelik Yönlü Astral Beden Disiplini.",
+            "19. (27 Mayıs) (Su Uyumlanması 15. Gün) Kadim Köken Anlatıları, Yıldız Soyları, Blavatsky Yedi Kök Irk Modeli ve Yedi Mühür Meditasyonu.",
+            "20. (3 Haziran) SU ELEMENTİ UYGULAMASI (21 Gün Tamamlandı) · Su Odaklı Çalışma Protokolü, Su–Mum İmge Okuma Pratiği ve Kozyrev Aynaları Zaman–Mekan Kuramı.",
+          ],
+        },
+        {
+          title: "VI. 4. ELEMENT DÖNGÜSÜ: ATEŞ + Enokyan & Marduk’un 50 İsmi",
+          subtitle: "Ders 21 – 24 · 10 Haziran – 1 Temmuz 2027 · 21 Günlük Ateş Uyumlanması",
+          lessons: [
+            "21. (10 Haziran) ATEŞ UYUMLANMASI BAŞLANGICI (21 Gün · Güney Yönü & 832–999 Hz) · Enokyan (Melek Dili) Sistemine Giriş, Hazırlık Kuralları ve Temel Çağrı Dizilimleri.",
+            "22. (17 Haziran) (Ateş Uyumlanması 8. Gün) Enokyan Mudraları (21 Melek Arketipi El Pozisyonu) ve İleri Sembolik Odaklanma Pratiği.",
+            "23. (24 Haziran) (Ateş Uyumlanması 15. Gün) Mezopotamya Geleneği I: Sümer-Babil Kozmolojisi, Enuma Eliş / Necronomicon Külliyatı ve Marduk’un 50 İsmi (1–25. İsimler: Mühür ve Sesletim).",
+            "24. (1 Temmuz) ATEŞ ELEMENTİ UYGULAMASI (21 Gün Tamamlandı — 4 Element Biter: İleri Ateş Çemberi & Ateş Perdesi) · Mezopotamya Geleneği II: Marduk’un 50 İsmi (26–50. İsimler) ve Güvenli Uygulama İlkeleri.",
+          ],
+        },
+        {
+          title: "VII. USTALIK: Kabalistik 72 Kutsal İsim ve Dünya Gelenekleri Külliyatı",
+          subtitle: "Ders 25 – 28 · 8 Temmuz – 29 Temmuz 2027 · 4 Element Tamamlanmış Uygulama Aşaması",
+          lessons: [
+            "25. (8 Temmuz) Kabalistik Gelenek I: 72 Kutsal İsim (Şem HaMeforaş) Kökeni, İbranice Üçlü Harf Yapısı ve İlk 36 İsmin Frekans Haritası.",
+            "26. (15 Temmuz) Kabalistik Gelenek II: 72 Kutsal İsim (37–72. İsimler), Kişisel İsim Seçimi ve Günlük Meditatif Uygulama Protokolü.",
+            "27. (22 Temmuz) Dünya Gelenekleri I (Arınma, Korunma, Huzur ve Toplu Afet Meditasyonu): Eski Mısır (Anubis, İsis, Ra), İskandinav (Ægishjálmur, Svefnþorn), Kelt (Caim, Brigid), Mezopotamya (Šurpu, Şamaş), Greko-Mısır (PGM) ve Anadolu Halk Kültürü.",
+            "28. (29 Temmuz) Dünya Gelenekleri II (Bolluk, İlham, Kişisel Sistem Tasarımı ve Kapanış Sentezi): Antik Yunan (Hermes, Apollon, Tyche), Vedik (Lakshmi, Kubera Yage, Dzambhala, Klevet), İskandinav (Lukkustafur) ve Rönesans (Regulus, Süleyman’ın Aynası).",
+          ],
+        },
+      ],
+      en: [
+        {
+          title: "I. PREPARATION I: Hermetic Foundations, Sacred Space & Cosmology",
+          subtitle: "Lessons 01 – 04 · 21 Jan – 11 Feb 2027 · No Elemental Attunement Yet",
+          lessons: [
+            "1. (21 Jan) Esoteric Wisdom, the 7 Hermetic Laws (Kybalion), Double-Slit Observer Principle, and Free-Will Ethics.",
+            "2. (28 Jan) Altar Architecture, Wand-Chalice-Blade Tools, Circle Casting with Watchtowers, Tehuti Oath of Silence, and Basic Black Salt & Sacred Water Clearing.",
+            "3. (4 Feb) Brainwave Breathwork (Gamma, Alpha, Theta, Delta), Radiesthesia (Pendulum), and 72-Hour Space Energy Balancing.",
+            "4. (11 Feb) Four-Element Theory (Earth, Air, Water, Fire, Akasha) and the Kabbalistic Tree of Life (10 Sephiroth, 3 Pillars, 4 Worlds).",
+          ],
+        },
+        {
+          title: "II. PREPARATION II: Celestial Calendar, Planetary Squares & Fixed Stars",
+          subtitle: "Lessons 05 – 08 · 18 Feb – 11 Mar 2027 · No Elemental Attunement Yet",
+          lessons: [
+            "5. (18 Feb) Astrological Timing I: 10 Planetary Archetypes (Moon to Pluto), Mythic Correspondences, and Planetary Days/Hours.",
+            "6. (25 Feb) Astrological Timing II: 12 Zodiac Frequencies, Sun/Moon Transits, Lunar Phases, and Mercury Retrograde Transcendental Balancing (999 Hz).",
+            "7. (4 Mar) Ancient Planetary Squares (Kamea) and 7 Planetary Mantra Cycles (Saturn 9-Day to Moon 81-Day Systems).",
+            "8. (11 Mar) 15 Behenian Fixed Stars, 28 Lunar Mansions, and Preparatory Checklist for the Earth Cycle.",
+          ],
+        },
+        {
+          title: "III. ELEMENT CYCLE 1: EARTH + Energy Anatomy & Crystals",
+          subtitle: "Lessons 09 – 12 · 18 Mar – 8 Apr 2027 · 21-Day Earth Attunement",
+          lessons: [
+            "9. (18 Mar) EARTH ATTUNEMENT START (21 Days · North & 528 Hz) · 7 Chakras, Mudras, Mantras (LAM–AUM), Third Eye Meditation, and Aura Colors.",
+            "10. (25 Mar) (Earth Day 8) Clearing Energetic Cords (Herbs, Salt, 417 Hz) and Foundational Protective Space Architecture.",
+            "11. (1 Apr) (Earth Day 15) Kundalini Reiki (1–2–Master) and Money Reiki (1–2, Abundance Box & Focus Object).",
+            "12. (8 Apr) EARTH ELEMENT PRACTICE (21 Days Complete: Earth & Kubera Yantras, Intention Structuring) · Mineral Chemistry/Hz Frequencies and Tachyon Antennas.",
+          ],
+        },
+        {
+          title: "IV. ELEMENT CYCLE 2: AIR + Ethnobotany, Formulas & Sound",
+          subtitle: "Lessons 13 – 16 · 15 Apr – 6 May 2027 · 21-Day Air Attunement",
+          lessons: [
+            "13. (15 Apr) AIR ATTUNEMENT START (21 Days · East & Mercury/Venus Hour) · Paracelsian Ethnobotany and Personal Chart Element Balancing.",
+            "14. (22 Apr) (Air Day 8) 4-Element & Colored Salts, 7 Planetary Incenses, Botanical Oils, Moon/Sun/Storm Waters, and Traditional Inks.",
+            "15. (29 Apr) (Air Day 15) Sacred Symbol Geometry (1–8 Archetypes), Theban Script, and 7 Ancient Goddess Archetypes (Hecate, Isis, Artemis, Inanna, Demeter, Astarte, Kali).",
+            "16. (6 May) AIR ELEMENT PRACTICE (21 Days Complete) · Art of Vocal Resonance (Traditional Voice Tea, KUM Breath, and Ethical Tragna–Tisan Focus Mantras).",
+          ],
+        },
+        {
+          title: "V. ELEMENT CYCLE 3: WATER + Folklore, Dreams & Ancient Origins",
+          subtitle: "Lessons 17 – 20 · 13 May – 3 Jun 2027 · 21-Day Water Attunement",
+          lessons: [
+            "17. (13 May) WATER ATTUNEMENT START (21 Days · West & Water Breath) · Celtic Folklore (Tuatha Dé Danann) and Lower/Upper World Meditative Journeys.",
+            "18. (20 May) (Water Day 8) 7 Dream Recall Methods, 12 Lucid Dream Techniques, 13 Astral Awareness Techniques, and 7-Night Directional Practice.",
+            "19. (27 May) (Water Day 15) Ancient Origin Narratives, Star Lineages, Blavatsky’s Seven Root Races, and Seven Seals Meditation.",
+            "20. (3 Jun) WATER ELEMENT PRACTICE (21 Days Complete) · Water-Element Protocol, Water & Candle Image Reading, and Kozyrev Mirror Theory.",
+          ],
+        },
+        {
+          title: "VI. ELEMENT CYCLE 4: FIRE + Enochian & 50 Names of Marduk",
+          subtitle: "Lessons 21 – 24 · 10 Jun – 1 Jul 2027 · 21-Day Fire Attunement",
+          lessons: [
+            "21. (10 Jun) FIRE ATTUNEMENT START (21 Days · South & 832–999 Hz) · Introduction to the Enochian System, Preparation Rules, and Core Calls.",
+            "22. (17 Jun) (Fire Day 8) Enochian Mudras (21 Angelic Hand Postures) and Advanced Symbolic Focus.",
+            "23. (24 Jun) (Fire Day 15) Mesopotamian Tradition I: Sumero-Babylonian Cosmology, Enuma Elish / Necronomicon Corpus, and the 50 Names of Marduk (Names 1–25).",
+            "24. (1 Jul) FIRE ELEMENT PRACTICE (21 Days Complete — All 4 Elements Completed: Advanced Circle of Fire & Veil of Fire) · Mesopotamian Tradition II: 50 Names of Marduk (Names 26–50) & Safety Rules.",
+          ],
+        },
+        {
+          title: "VII. MASTERY: Kabbalistic 72 Sacred Names & World Traditions Corpus",
+          subtitle: "Lessons 25 – 28 · 8 Jul – 29 Jul 2027 · Post-4-Element Applied Stage",
+          lessons: [
+            "25. (8 Jul) Kabbalistic Tradition I: Origins of the 72 Sacred Names (Shem HaMephorash), Hebrew Triplet Structure, and Names 1–36.",
+            "26. (15 Jul) Kabbalistic Tradition II: 72 Sacred Names (37–72), Personal Name Selection, and Daily Meditative Protocol.",
+            "27. (22 Jul) World Traditions I (Purification, Protection, Peace & Collective Disaster Meditation): Egypt (Anubis, Isis, Ra), Nordic (Ægishjálmur, Svefnþorn), Celtic (Caim, Brigid), Mesopotamia (Šurpu, Shamash), PGM, and Anatolian Folk Heritage.",
+            "28. (29 Jul) World Traditions II (Abundance, Inspiration, Personal System Design & Synthesis): Greece (Hermes, Apollo, Tyche), Vedic (Lakshmi, Kubera Yage, Dzambhala, Klevet), Nordic (Lukkustafur), and Renaissance (Regulus, Mirror of Solomon).",
+          ],
+        },
+      ],
+      sv: [
+        {
+          title: "I. FÖRBEREDELSE I: Hermetisk Grund, Heligt Rum & Kosmologi",
+          subtitle: "Lektion 01 – 04 · 21 jan – 11 feb 2027 · Ingen Elementtoning Än",
+          lessons: [
+            "1. (21 jan) Esoterisk Visdom, de 7 Hermetiska Lagarna (Kybalion), Observatörsprincipen och Etik kring Fri Vilja.",
+            "2. (28 jan) Altarets Arkitektur, Cirkelöppning med De Fyra Väderstreckens Väktare, Tehutis Tystnadsed samt Svart Salt & Heligt Vatten.",
+            "3. (4 feb) Hjärnvågsandning (Gamma, Alpha, Theta, Delta), Pendelarbete och 72-timmars Rumsbalansering.",
+            "4. (11 feb) De Fyra Elementens Teori och Kabbalans Livets Träd (10 Sefirot, 3 Pelare och 4 Världar).",
+          ],
+        },
+        {
+          title: "II. FÖRBEREDELSE II: Himmelsk Kalender, Planetkvadrater & Fixstjärnor",
+          subtitle: "Lektion 05 – 08 · 18 feb – 11 mar 2027 · Ingen Elementtoning Än",
+          lessons: [
+            "5. (18 feb) Astrologisk Tajming I: 10 Planetarketyper (Månen till Pluto), Mytologi samt Planetdagar och Planettider.",
+            "6. (25 feb) Astrologisk Tajming II: 12 Zodiakfrekvenser, Sol/Mån-transiter, Månfaser och Merkurius Retrograd (999 Hz).",
+            "7. (4 mar) Uråldriga Planetkvadrater (Kamea) och 7 Mantracykler (Saturnus 9 dagar till Månen 81 dagar).",
+            "8. (11 mar) 15 Behenian-fixstjärnor, 28 Månhus samt Förberedelse inför Jordelementet.",
+          ],
+        },
+        {
+          title: "III. ELEMENTCYKEL 1: JORD + Energianatomi & Kristaller",
+          subtitle: "Lektion 09 – 12 · 18 mar – 8 apr 2027 · 21 Dagars Jordtoning",
+          lessons: [
+            "9. (18 mar) START JORDTONING (21 Dagar · Norr & 528 Hz) · 7 Chakran, Mudror, Mantran (LAM–AUM), Tredje Ögat och Aurafärger.",
+            "10. (25 mar) (Jord Dag 8) Rening av Energetiska Band (Örter, Salt, 417 Hz) och Grundläggande Skyddscirkel.",
+            "11. (1 apr) (Jord Dag 15) Kundalini Reiki (1–2–Master) och Överflödsfrekvens (Money Reiki 1–2).",
+            "12. (8 apr) JORDELEMENTETS PRAKTIK (21 Dagar Slutförda: Jord- & Kubera-yantra) · Kristallers Mineralogi/Hz och Tachyon-antenner.",
+          ],
+        },
+        {
+          title: "IV. ELEMENTCYKEL 2: LUFT + Etnobotanik, Recept & Ljud",
+          subtitle: "Lektion 13 – 16 · 15 apr – 6 maj 2027 · 21 Dagars Lufttoning",
+          lessons: [
+            "13. (15 apr) START LUFTTONING (21 Dagar · Öster & Merkurius/Venus-timme) · Paracelsus Etnobotanik och Elementbalans i Födelsekartan.",
+            "14. (22 apr) (Luft Dag 8) 4-Elementsalt & Färgade Salter, 7 Planetrökelser, Oljor, Mån/Sol/Stormvatten och Traditionellt Bläck.",
+            "15. (29 apr) (Luft Dag 15) Helig Symbolgeometri (1–8), Thebanska Alfabetet och 7 Gudinnearketyper (Hekate, Isis, Artemis, Inanna, Demeter, Astarte, Kali).",
+            "16. (6 maj) LUFTELEMENTETS PRAKTIK (21 Dagar Slutförda) · Röstklang, KUM-andning och Etiska Tragna–Tisan-mantran.",
+          ],
+        },
+        {
+          title: "V. ELEMENTCYKEL 3: VATTEN + Folklore, Drömmar & Ursprung",
+          subtitle: "Lektion 17 – 20 · 13 maj – 3 jun 2027 · 21 Dagars Vattentoning",
+          lessons: [
+            "17. (13 maj) START VATTENTONING (21 Dagar · Väster) · Keltisk Naturfolklore (Tuatha Dé Danann) samt Resor till Nedre och Övre Världen.",
+            "18. (20 maj) (Vatten Dag 8) 7 Drömminnesmetoder, 12 Klardrömstekniker, 13 Astraltekniker och 7 Nätters Riktad Övning.",
+            "19. (27 maj) (Vatten Dag 15) Uråldriga Ursprungsberättelser, Stjärnlinjer, Blavatskys Sju Rotraser och Sju Sigill.",
+            "20. (3 jun) VATTENELEMENTETS PRAKTIK (21 Dagar Slutförda) · Vatten- & Ljusbildsläsning samt Kozyrev-speglarnas Teori.",
+          ],
+        },
+        {
+          title: "VI. ELEMENTCYKEL 4: ELD + Enokiskt & Marduks 50 Namn",
+          subtitle: "Lektion 21 – 24 · 10 jun – 1 jul 2027 · 21 Dagars Eldtoning",
+          lessons: [
+            "21. (10 jun) START ELDTONING (21 Dagar · Söder & 832–999 Hz) · Introduktion till Enokiska Systemet, Förberedelse och Grundåkallelser.",
+            "22. (17 jun) (Eld Dag 8) Enokiska Mudror (21 Handpositioner) och Fördjupad Symbolisk Fokus.",
+            "23. (24 jun) (Eld Dag 15) Mesopotamisk Tradition I: Sumerisk-Babylonisk Kosmologi, Enuma Elish / Necronomicon och Marduks 50 Namn (1–25).",
+            "24. (1 jul) ELDELEMENTETS PRAKTIK (21 Dagar Slutförda — Alla 4 Element Klara) · Mesopotamisk Tradition II: Marduks 50 Namn (26–50) och Eldslöjan.",
+          ],
+        },
+        {
+          title: "VII. MÄSTERSKAP: 72 Heliga Namn & Världstraditionernas Korpus",
+          subtitle: "Lektion 25 – 28 · 8 jul – 29 jul 2027 · Efter Slutförda Element",
+          lessons: [
+            "25. (8 jul) Kabbalistisk Tradition I: De 72 Heliga Namnen (Shem HaMephorash), Hebreiska Trebokstavsstrukturer och Namn 1–36.",
+            "26. (15 jul) Kabbalistisk Tradition II: 72 Heliga Namn (37–72), Personligt Namnval och Dagligt Meditationsprotokoll.",
+            "27. (22 jul) Världstraditioner I (Rening, Skydd, Frid & Kollektiv Katastrofmeditation): Egypten (Anubis, Isis, Ra), Norden (Ægishjálmur, Svefnþorn), Keltiskt (Caim, Brigid), Mesopotamien (Šurpu, Shamash), PGM och Anatolisk Folktro.",
+            "28. (29 jul) Världstraditioner II (Överflöd, Inspiration & Personligt System): Grekland (Hermes, Apollon, Tyche), Vediskt (Lakshmi, Kubera Yage, Dzambhala, Klevet), Norden (Lukkustafur) och Renässansen (Regulus, Salomos Spegel).",
+          ],
+        },
+      ],
+    },
+    closing: {
+      tr: [
+        "Bu program; önce sağlam bir zihinsel ve kozmik zemin kurmak, ardından dört elementle acele etmeden sırayla derinleşmek ve kadim gelenekleri etik bir farkındalıkla yaşam pratiğine dönüştürmek isteyenler için hazırlanmıştır.",
+        "Tüm dersler canlı Zoom oturumu olarak işlenir ve her oturumun video kaydı katılımcılarla paylaşılır.",
+      ],
+      en: [
+        "This program is crafted for those who wish to lay a solid philosophical and cosmic foundation first, deepen through the four elements sequentially without haste, and bring ancient traditions into ethical daily practice.",
+        "Every session is held live on Zoom, and full video recordings are shared with all participants.",
+      ],
+      sv: [
+        "Detta program är utformat för dig som först vill lägga en stadig filosofisk och kosmisk grund, fördjupa dig sekventiellt i de fyra elementen utan brådska och föra in uråldriga traditioner i ett etiskt vardagsliv.",
+        "Alla lektioner hålls live på Zoom och varje inspelning delas med deltagarna.",
+      ],
+    },
+    facts: {
+      tr: [
+        ["Başlangıç", "21 Ocak Perşembe"],
+        ["Süre", "7 Ay · 28 Ders"],
+        ["Saat", "20:30–22:00"],
+        ["Ücret", "3.450 TL / ay"],
+        ["Sıklık", "Haftada bir (Perşembe)"],
+        ["Yer", "Zoom"],
+        ["Kayıt", "Tüm ders kayıtları paylaşılır"],
+        ["İletişim", "0545 564 21 64"],
+      ],
+      en: [
+        ["Start", "21 January, Thursday"],
+        ["Duration", "7 Months · 28 Lessons"],
+        ["Time", "20:30–22:00"],
+        ["Fee", "3.450 TL / month"],
+        ["Rhythm", "Once a week (Thursday)"],
+        ["Place", "Zoom"],
+        ["Recording", "Full video archive shared"],
+        ["Contact", "0545 564 21 64"],
+      ],
+      sv: [
+        ["Start", "21 januari, torsdag"],
+        ["Omfattning", "7 månader · 28 lektioner"],
+        ["Tid", "20:30–22:00"],
+        ["Avgift", "3.450 TL / mån"],
+        ["Takt", "En gång i veckan (torsdag)"],
+        ["Plats", "Zoom"],
+        ["Inspelning", "Fullt videoarkiv delas"],
+        ["Kontakt", "0545 564 21 64"],
       ],
     },
   },

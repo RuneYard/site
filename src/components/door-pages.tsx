@@ -345,7 +345,7 @@ export function EducationCourseDoor({ slug }: { slug: string }) {
 
         {/* Other Academy Courses + Back Navigation */}
         <nav className="mt-12 border-t border-chalk/15 pt-8">
-          <div className="grid gap-3 sm:grid-cols-2">
+          <div className="grid gap-3 sm:grid-cols-3">
             {otherCourses.map((other) => (
               <Link
                 key={other.slug}

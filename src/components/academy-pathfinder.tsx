@@ -5,13 +5,17 @@ import { useState } from "react";
 import { useLanguage } from "@/components/language";
 import { findEducationCourse } from "@/content/education";
 
-type PathChoice = "el-yuz-element" | "rune-bilgeligi" | "samanizm";
+type PathChoice =
+  | "el-yuz-element"
+  | "rune-bilgeligi"
+  | "samanizm"
+  | "okult-sanatlar-witchcraft";
 
 const UI = {
   tr: {
     badge: "RuneYard Akademi · Kişisel Müfredat Rehberi",
     title: "Akademi Yol Pusulası: Hangi Eğitim Senin İçin?",
-    lead: "Üç eğitimimiz de farklı bir okuma katmanını açar. Şu an hayatında ve pratiğinde en çok hangi kapıyı aralamak istediğini seç; senin için en doğru başlangıç kürsüsünü ve müfredat adımını görelim.",
+    lead: "Dört eğitimimiz de farklı bir okuma ve uygulama katmanını açar. Şu an hayatında ve pratiğinde en çok hangi kapıyı aralamak istediğini seç; senin için en doğru başlangıç kürsüsünü ve müfredat adımını görelim.",
     options: [
       {
         slug: "el-yuz-element" as PathChoice,
@@ -34,6 +38,13 @@ const UI = {
         why: "Şamanizm Eğitimi (24–25 Kasım); Alt, Orta ve Üst Dünya haritasını, güvenli trans ve nefes tekniklerini, köklerle bağ kurmayı ve enerji sağaltımını pratik uygulamalarla öğretir.",
         waText: "Merhaba Mehmet Bey, Şamanizm Eğitimi hakkında bilgi almak ve kayıt olmak istiyorum.",
       },
+      {
+        slug: "okult-sanatlar-witchcraft" as PathChoice,
+        tag: "IV · HERMETİK HAZIRLIK, ELEMENTLER & KUTSAL İSİMLER",
+        prompt: "“İlk 2 ay hazırlıkla temel kurup Toprak, Hava, Su ve Ateş elementlerine sırayla 21’er gün uyumlanarak kadim disiplinleri öğrenmek istiyorum.”",
+        why: "Okült Sanatlar & Witchcraft Eğitimi (21 Ocak Perşembe · 7 Ay / 28 Ders · Aylık 3.450 TL); 7 Hermetik Yasa ve gökyüzü takvimiyle 2 aylık hazırlık sonrası dört elementi iç içe geçirmeden sırayla işler; etnobotanik, Enokyan, Marduk’un 50 İsmi ve 72 Kutsal İsim ile bütünlenir.",
+        waText: "Merhaba Mehmet Bey, 21 Ocak Perşembe başlayacak Okült Sanatlar & Witchcraft Eğitimi hakkında bilgi almak ve ön kayıt yaptırmak istiyorum.",
+      },
     ],
     openRoomBtn: "Eğitim Müfredatını İncele →",
     waEnrollBtn: "WhatsApp ile Ön Kayıt & Bilgi Al →",
@@ -41,7 +52,7 @@ const UI = {
   en: {
     badge: "RuneYard Academy · Personal Curriculum Guide",
     title: "Academy Pathfinder: Which Course Fits Your Calling?",
-    lead: "Each of our three courses opens a distinct layer of reading. Select the threshold that speaks most directly to your current study and practice.",
+    lead: "Each of our four courses opens a distinct layer of reading and practice. Select the threshold that speaks most directly to your current study.",
     options: [
       {
         slug: "el-yuz-element" as PathChoice,
@@ -64,6 +75,13 @@ const UI = {
         why: "Shamanism (24–25 Nov) transmits the map of the Lower, Middle, and Upper Worlds, grounded trance and breath discipline, ancestral rooting, and energetic restoration.",
         waText: "Hello Mehmet, I would like to get information and enroll in the Shamanism Course.",
       },
+      {
+        slug: "okult-sanatlar-witchcraft" as PathChoice,
+        tag: "IV · HERMETIC PREP, ELEMENTS & SACRED NAMES",
+        prompt: "“I want 2 months of foundation followed by sequential 21-day Earth, Air, Water, and Fire cycles through sacred traditions.”",
+        why: "Occult Arts & Witchcraft Training (Starts 21 Jan · 7 Months / 28 Lessons · 3,450 TL/mo) establishes 2 months of Hermetic and celestial groundwork before moving sequentially through all four elements, ethnobotany, Enochian, 50 Names of Marduk, and 72 Sacred Names.",
+        waText: "Hello Mehmet, I would like to get information and pre-enroll in the Occult Arts & Witchcraft Training starting 21 January.",
+      },
     ],
     openRoomBtn: "Inspect Full Syllabus →",
     waEnrollBtn: "Pre-Enroll via WhatsApp →",
@@ -71,7 +89,7 @@ const UI = {
   sv: {
     badge: "RuneYard Akademi · Personlig Kursguide",
     title: "Akademins Vägvisare: Vilken Kurs Passar Dig?",
-    lead: "Var och en av våra tre kurser öppnar ett eget skikt av kunskap. Välj den tröskel som talar starkast till ditt nuvarande sökande.",
+    lead: "Var och en av våra fyra kurser öppnar ett eget skikt av kunskap och praktik. Välj den tröskel som talar starkast till ditt nuvarande sökande.",
     options: [
       {
         slug: "el-yuz-element" as PathChoice,
@@ -94,6 +112,13 @@ const UI = {
         why: "Schamanism (24–25 nov) förmedlar kartan över Under-, Mellan- och Övervärlden, trygga trans- och andningstekniker samt energetisk läkedom.",
         waText: "Hej Mehmet, jag vill gärna få information och anmäla mig till kursen i Schamanism.",
       },
+      {
+        slug: "okult-sanatlar-witchcraft" as PathChoice,
+        tag: "IV · HERMETISK GRUND, ELEMENT & HELIGA NAMN",
+        prompt: "”Jag vill börja med 2 månaders förberedelse och därefter följa Jord, Luft, Vatten och Eld i 21-dagarscykler.”",
+        why: "Utbildning i ockulta konster & witchcraft (Start 21 jan · 7 mån / 28 lektioner · 3 450 TL/mån) lägger 2 månaders hermetisk grund innan elementen följer i tur och ordning tillsammans med etnobotanik, enokiskt, Marduks 50 namn och 72 heliga namn.",
+        waText: "Hej Mehmet, jag vill gärna få information och förhandsanmäla mig till utbildningen som startar 21 januari.",
+      },
     ],
     openRoomBtn: "Se Hela Kursplanen →",
     waEnrollBtn: "Förhandsanmälan via WhatsApp →",
@@ -103,7 +128,7 @@ const UI = {
 export function AcademyPathfinder() {
   const { lang } = useLanguage();
   const ui = UI[lang];
-  const [selectedSlug, setSelectedSlug] = useState<PathChoice>("rune-bilgeligi");
+  const [selectedSlug, setSelectedSlug] = useState<PathChoice>("okult-sanatlar-witchcraft");
 
   const activeOpt =
     ui.options.find((o) => o.slug === selectedSlug) ?? ui.options[0];
@@ -121,7 +146,7 @@ export function AcademyPathfinder() {
         {ui.lead}
       </p>
 
-      <div className="mt-6 grid gap-3 lg:grid-cols-3">
+      <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {ui.options.map((opt) => {
           const isSelected = opt.slug === selectedSlug;
           return (

@@ -123,6 +123,7 @@ const copy = {
       status: "başladı",
       soon: "Yeni eğitim duyuruları yakında.",
       items: [
+        { name: "Okült Sanatlar & Witchcraft Eğitimi", href: "/egitim/okult-sanatlar-witchcraft" },
         { name: "Şamanizm Eğitimi", href: "/egitim/samanizm" },
         { name: "Rune Bilgeliği Eğitimi", href: "/egitim/rune-bilgeligi" },
         { name: "El, Yüz ve Element Okuma Teknikleri", href: "/egitim/el-yuz-element" },
@@ -269,6 +270,7 @@ const copy = {
       status: "has begun",
       soon: "New course announcements soon.",
       items: [
+        { name: "Occult Arts & Witchcraft Training", href: "/egitim/okult-sanatlar-witchcraft" },
         { name: "Shamanism Training", href: "/egitim/samanizm" },
         { name: "Rune Wisdom Training", href: "/egitim/rune-bilgeligi" },
         { name: "Hand, Face, and Element Reading Techniques", href: "/egitim/el-yuz-element" },
@@ -415,6 +417,7 @@ const copy = {
       status: "har börjat",
       soon: "Nya utbildningsbesked kommer snart.",
       items: [
+        { name: "Utbildning i ockulta konster & witchcraft", href: "/egitim/okult-sanatlar-witchcraft" },
         { name: "Schamanismutbildning", href: "/egitim/samanizm" },
         { name: "Utbildning i runvisdom", href: "/egitim/rune-bilgeligi" },
         { name: "Tekniker för hand-, ansikts- och elementläsning", href: "/egitim/el-yuz-element" },
