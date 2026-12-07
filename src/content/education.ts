@@ -104,7 +104,6 @@ export const educationHall = {
       factsHeading: "Eğitim Künyesi ve Kayıt Bilgileri",
       questionsHeading: "Bu Yolculukta Yanıt Aradığımız Sorular",
       enrollCta: "WhatsApp ile Bilgi ve Kayıt",
-      callCta: "Telefon ile Ara",
       backToEducation: "← Tüm Eğitimlere Dön",
       openCourse: "Müfredatı İncele →",
       upcomingNotice:
@@ -116,7 +115,6 @@ export const educationHall = {
       factsHeading: "Course Details & Enrollment",
       questionsHeading: "Questions Explored on This Journey",
       enrollCta: "Inquire & Enroll via WhatsApp",
-      callCta: "Call by Phone",
       backToEducation: "← Back to All Trainings",
       openCourse: "View Curriculum →",
       upcomingNotice:
@@ -128,7 +126,6 @@ export const educationHall = {
       factsHeading: "Kursfakta & Anmälan",
       questionsHeading: "Frågor Vi Utforskar Under Resan",
       enrollCta: "Fråga & Anmäl via WhatsApp",
-      callCta: "Ring via Telefon",
       backToEducation: "← Tillbaka till Alla Utbildningar",
       openCourse: "Se Läroplan →",
       upcomingNotice:

@@ -247,12 +247,6 @@ export function EducationRoom() {
               >
                 {ui.enrollCta} · 0545 564 21 64
               </a>
-              <a
-                href="tel:+905455642164"
-                className="inline-block border border-chalk/25 px-5 py-2.5 font-display text-xs tracking-[0.16em] text-chalk/80 uppercase transition-colors hover:border-chalk/55"
-              >
-                {ui.callCta}
-              </a>
             </div>
           </section>
         </div>
@@ -419,12 +413,6 @@ export function EducationCourseDoor({ slug }: { slug: string }) {
               className="inline-block border border-chalk/50 bg-chalk/[0.08] px-6 py-3 font-display text-xs tracking-[0.16em] text-chalk uppercase transition-colors hover:border-chalk/90"
             >
               {ui.enrollCta} ({course.phone})
-            </a>
-            <a
-              href="tel:+905455642164"
-              className="inline-block border border-chalk/25 px-5 py-3 font-display text-xs tracking-[0.16em] text-chalk/80 uppercase transition-colors hover:border-chalk/60"
-            >
-              {ui.callCta}
             </a>
           </div>
         </section>
