@@ -10,17 +10,28 @@ import {
 } from "firebase/auth";
 import type { Lang } from "@/lib/copy";
 
-const firebaseConfig = {
-  apiKey:
-    process.env.NEXT_PUBLIC_FIREBASE_API_KEY ||
-    "AIzaSyDTcinX60IQ7Vsg7HsciJsT44pvMymvXzY",
-  authDomain:
-    process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN ||
-    "runeyard-8f068.firebaseapp.com",
-  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID || "runeyard-8f068",
-};
+function getAuthDomain(): string {
+  if (process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN) {
+    return process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN;
+  }
+  if (
+    typeof window !== "undefined" &&
+    (window.location.hostname === "www.runeyard.net" ||
+      window.location.hostname === "runeyard.net")
+  ) {
+    return window.location.hostname;
+  }
+  return "runeyard-8f068.firebaseapp.com";
+}
 
 function getClientAuth() {
+  const firebaseConfig = {
+    apiKey:
+      process.env.NEXT_PUBLIC_FIREBASE_API_KEY ||
+      "AIzaSyDTcinX60IQ7Vsg7HsciJsT44pvMymvXzY",
+    authDomain: getAuthDomain(),
+    projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID || "runeyard-8f068",
+  };
   const app = getApps().length > 0 ? getApp() : initializeApp(firebaseConfig);
   return getAuth(app);
 }
