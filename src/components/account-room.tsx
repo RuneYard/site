@@ -19,6 +19,113 @@ import { useLanguage } from "@/components/language";
 import { toggleSavedSeal } from "@/components/saved-seals";
 import { runes } from "@/content/runes";
 import { parseBirthDateString } from "@/lib/birth-date";
+import {
+  signInWithProvider,
+  type SocialProviderName,
+} from "@/lib/firebase-client";
+import type { Lang } from "@/lib/copy";
+
+function GoogleMark() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className="h-4 w-4 shrink-0"
+      aria-hidden="true"
+      fill="none"
+    >
+      <path
+        d="M21.8 12.23c0-.68-.06-1.36-.18-2.02H12v3.83h5.5a4.7 4.7 0 0 1-2.04 3.09v2.56h3.3c1.93-1.78 3.04-4.4 3.04-7.46Z"
+        fill="currentColor"
+        opacity="0.92"
+      />
+      <path
+        d="M12 22c2.76 0 5.08-.91 6.77-2.47l-3.3-2.56c-.92.62-2.09.98-3.47.98-2.67 0-4.93-1.8-5.74-4.22H2.85v2.64A10 10 0 0 0 12 22Z"
+        fill="currentColor"
+        opacity="0.72"
+      />
+      <path
+        d="M6.26 13.73a6.03 6.03 0 0 1 0-3.46V7.63H2.85a10 10 0 0 0 0 8.74l3.41-2.64Z"
+        fill="currentColor"
+        opacity="0.58"
+      />
+      <path
+        d="M12 6.05c1.5 0 2.85.52 3.91 1.53l2.93-2.93C17.07 2.99 14.76 2 12 2A10 10 0 0 0 2.85 7.63l3.41 2.64C7.07 7.85 9.33 6.05 12 6.05Z"
+        fill="currentColor"
+        opacity="0.82"
+      />
+    </svg>
+  );
+}
+
+function AppleMark() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      className="h-4 w-4 shrink-0"
+      aria-hidden="true"
+      fill="currentColor"
+    >
+      <path d="M16.36 12.78c.02 2.38 2.09 3.17 2.11 3.18-.02.06-.33 1.13-1.09 2.24-.66.96-1.35 1.92-2.42 1.94-1.06.02-1.4-.63-2.61-.63-1.22 0-1.59.61-2.59.65-1.04.04-1.83-1.04-2.5-2-1.36-1.97-2.4-5.56-1-7.98.69-1.2 1.93-1.96 3.27-1.98 1.02-.02 1.99.69 2.61.69.62 0 1.79-.85 3.02-.72.51.02 1.96.21 2.89 1.56-.07.05-1.72 1-1.7 2.98v.07ZM14.43 6.67c.55-.67.92-1.6.82-2.53-.8.03-1.76.53-2.33 1.2-.51.59-.96 1.54-.84 2.45.89.07 1.8-.45 2.35-1.12Z" />
+    </svg>
+  );
+}
+
+function translateSocialError(
+  code: string | undefined,
+  fallback: string,
+  lang: Lang,
+  provider: SocialProviderName,
+): string {
+  if (code === "auth/popup-blocked") {
+    return lang === "en"
+      ? "The sign-in popup was blocked by your browser. Please allow popups for this site and try again."
+      : lang === "sv"
+        ? "Inloggningsfönstret blockerades av webbläsaren. Tillåt popup-fönster och försök igen."
+        : "Giriş penceresi tarayıcı tarafından engellendi. Lütfen açılır pencerelere izin verip tekrar deneyin.";
+  }
+  if (code === "auth/unauthorized-domain") {
+    return lang === "en"
+      ? "This domain is not yet authorized in Firebase Authentication. Add runeyard.net and www.runeyard.net to Authorized Domains."
+      : lang === "sv"
+        ? "Den här domänen är ännu inte godkänd i Firebase Authentication. Lägg till runeyard.net i godkända domäner."
+        : "Bu alan adı Firebase Authentication ayarlarında henüz yetkili değil. Firebase Console üzerinden runeyard.net ve www.runeyard.net adreslerini yetkili alan adlarına ekleyin.";
+  }
+  if (code === "auth/operation-not-allowed") {
+    if (provider === "apple") {
+      return lang === "en"
+        ? "Apple Sign-In works natively in the iOS app. Web Sign-In requires enabling Apple OAuth code flow (Services ID and .p8 key) in Firebase Console."
+        : lang === "sv"
+          ? "Apple-inloggning fungerar i iOS-appen. Webb-inloggning kräver att OAuth-kodflödet aktiveras i Firebase Console."
+          : "Apple ile giriş iOS uygulamasında aktif olarak çalışıyor. Web üzerinden Apple girişi için Firebase Console'da OAuth code flow (Services ID ve .p8 anahtarı) etkinleştirilmelidir.";
+    }
+    return lang === "en"
+      ? "This sign-in provider is not enabled yet in Firebase Console."
+      : lang === "sv"
+        ? "Den här inloggningsmetoden är ännu inte aktiverad i Firebase Console."
+        : "Bu giriş yöntemi Firebase Console üzerinde henüz etkinleştirilmemiş.";
+  }
+  if (code === "auth/network-request-failed") {
+    return lang === "en"
+      ? "Network error while contacting authentication service. Please try again."
+      : lang === "sv"
+        ? "Nätverksfel vid inloggning. Försök igen."
+        : "Kimlik doğrulama servisine bağlanırken ağ hatası oluştu. Lütfen tekrar deneyin.";
+  }
+  if (code === "auth/account-exists-with-different-credential") {
+    return lang === "en"
+      ? "An account already exists with this email using a different sign-in method."
+      : lang === "sv"
+        ? "Det finns redan ett konto med denna e-postadress via en annan inloggningsmetod."
+        : "Bu e-posta adresi farklı bir giriş yöntemiyle zaten kayıtlı.";
+  }
+  return fallback || (
+    lang === "en"
+      ? "Could not complete social sign-in. Please try again."
+      : lang === "sv"
+        ? "Kunde inte slutföra inloggningen. Försök igen."
+        : "Sosyal giriş tamamlanamadı. Lütfen tekrar deneyin."
+  );
+}
 
 type AuthTab = "login" | "register" | "reset";
 
@@ -61,9 +168,12 @@ const COPY = {
     badge: "runeyard.net · Üyelik & Bulut Çalışma Defteri",
     guestTitle: "Kış Odası Hesabı",
     guestSub:
-      "Rune Yard mobil uygulamasındaki hesabınla aynı e-posta ve şifreyle giriş yapabilir; Çalışma Defterini, Doğum Mührünü ve bülten tercihlerini tüm cihazlarında ortak kullanabilirsin.",
+      "Rune Yard mobil uygulamasındaki Google, Apple veya e-posta hesabınla giriş yapabilir; Çalışma Defterini, Doğum Mührünü ve bülten tercihlerini tüm cihazlarında ortak kullanabilirsin.",
     sharedNote:
       "Tek Hesap · Web + Mobil Uygulama (Firebase): Hesabın iOS/Android Rune Yard uygulamasıyla doğrudan ortaktır.",
+    googleBtn: "Google ile Devam Et",
+    appleBtn: "Apple ile Devam Et",
+    orDivider: "veya e-posta ve şifre ile",
     tabs: {
       login: "Giriş Yap",
       register: "Üye Ol",
@@ -112,6 +222,9 @@ const COPY = {
     deleteWarn:
       "Bu işlem buluttaki profilini, Çalışma Defterini ve Firebase hesabını kalıcı olarak siler. Mobil uygulamada aktif bir VIP aboneliğin varsa ayrıca Google Play / App Store'dan iptal edilmelidir.",
     deletePwdPlaceholder: "Onaylamak için şifreni gir",
+    deleteSocialHint: "Google veya Apple ile giriş yaptıysan aşağıdan doğrulayıp silebilirsin:",
+    deleteGoogleBtn: "Google ile Doğrulayıp Sil",
+    deleteAppleBtn: "Apple ile Doğrulayıp Sil",
     deleteConfirmBtn: "Evet, Hesabımı Kalıcı Sil",
     cancelBtn: "Vazgeç",
   },
@@ -119,9 +232,12 @@ const COPY = {
     badge: "runeyard.net · Account & Cloud Study Book",
     guestTitle: "Winter Hall Account",
     guestSub:
-      "Sign in with the same email and password used in the Rune Yard mobile app to sync your Study Book, Birth Seal, and dispatch preferences across devices.",
+      "Sign in with the same Google, Apple, or email account used in the Rune Yard mobile app to sync your Study Book, Birth Seal, and dispatch preferences across devices.",
     sharedNote:
       "One Account · Web + Mobile App (Firebase): Shared directly with the iOS/Android Rune Yard app.",
+    googleBtn: "Continue with Google",
+    appleBtn: "Continue with Apple",
+    orDivider: "or with email and password",
     tabs: {
       login: "Sign In",
       register: "Create Account",
@@ -170,6 +286,9 @@ const COPY = {
     deleteWarn:
       "This permanently deletes your cloud profile, Study Book, and Firebase account. Any active VIP subscription on Google Play or the App Store must be cancelled separately.",
     deletePwdPlaceholder: "Enter password to confirm",
+    deleteSocialHint: "If you signed in with Google or Apple, verify below to delete:",
+    deleteGoogleBtn: "Verify with Google & Delete",
+    deleteAppleBtn: "Verify with Apple & Delete",
     deleteConfirmBtn: "Confirm Permanent Deletion",
     cancelBtn: "Cancel",
   },
@@ -177,9 +296,12 @@ const COPY = {
     badge: "runeyard.net · Konto & Molnstudiebok",
     guestTitle: "Vinterrummets Konto",
     guestSub:
-      "Logga in med samma e-post och lösenord som i mobilappen Rune Yard för att synka din Studiebok, ditt födelsesigill och dina brevval.",
+      "Logga in med samma Google-, Apple- eller e-postkonto som i mobilappen Rune Yard för att synka din Studiebok, ditt födelsesigill och dina brevval.",
     sharedNote:
       "Ett Konto · Webb + Mobilapp (Firebase): Delas direkt med Rune Yard på iOS och Android.",
+    googleBtn: "Fortsätt med Google",
+    appleBtn: "Fortsätt med Apple",
+    orDivider: "eller med e-post och lösenord",
     tabs: {
       login: "Logga In",
       register: "Skapa Konto",
@@ -228,6 +350,9 @@ const COPY = {
     deleteWarn:
       "Detta raderar din molnprofil, Studiebok och ditt Firebase-konto permanent. Eventuell VIP-prenumeration måste avslutas i butiken separat.",
     deletePwdPlaceholder: "Ange lösenord för att bekräfta",
+    deleteSocialHint: "Om du loggade in med Google eller Apple, verifiera nedan:",
+    deleteGoogleBtn: "Verifiera med Google & Radera",
+    deleteAppleBtn: "Verifiera med Apple & Radera",
     deleteConfirmBtn: "Bekräfta Permanent Radering",
     cancelBtn: "Avbryt",
   },
@@ -250,6 +375,7 @@ function LoggedInPanel() {
   const [deletePassword, setDeletePassword] = useState("");
   const [deleteError, setDeleteError] = useState<string | null>(null);
   const [deleting, setDeleting] = useState(false);
+  const [socialDeleting, setSocialDeleting] = useState<SocialProviderName | null>(null);
 
   if (!user || !profile) return null;
 
@@ -328,6 +454,37 @@ function LoggedInPanel() {
     } catch {
       setDeleteError("Bağlantı hatası.");
       setDeleting(false);
+    }
+  }
+
+  async function handleSocialDelete(provider: SocialProviderName) {
+    setSocialDeleting(provider);
+    setDeleteError(null);
+    const social = await signInWithProvider(provider, lang);
+    if (!social.ok) {
+      if (!social.cancelled) {
+        setDeleteError(translateSocialError(social.code, "", lang, provider));
+      }
+      setSocialDeleting(null);
+      return;
+    }
+
+    try {
+      const res = await fetch("/api/auth/delete", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ freshIdToken: social.idToken, lang }),
+      });
+      const data = (await res.json()) as { ok?: boolean; error?: string };
+      if (!res.ok || !data.ok) {
+        setDeleteError(data.error ?? "Hesap silinemedi.");
+        setSocialDeleting(null);
+        return;
+      }
+      await refresh();
+    } catch {
+      setDeleteError("Bağlantı hatası.");
+      setSocialDeleting(null);
     }
   }
 
@@ -613,7 +770,7 @@ function LoggedInPanel() {
               />
               <button
                 type="submit"
-                disabled={deleting}
+                disabled={deleting || socialDeleting !== null}
                 className="h-10 border border-red-400 bg-red-700/80 px-4 text-xs font-semibold tracking-[0.12em] text-white uppercase hover:bg-red-600 disabled:opacity-60"
               >
                 {deleting ? "..." : c.deleteConfirmBtn}
@@ -630,6 +787,29 @@ function LoggedInPanel() {
                 {c.cancelBtn}
               </button>
             </div>
+            <div className="border-t border-red-400/20 pt-3">
+              <p className="text-[11px] text-chalk/65">{c.deleteSocialHint}</p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  disabled={deleting || socialDeleting !== null}
+                  onClick={() => void handleSocialDelete("google")}
+                  className="inline-flex h-9 items-center gap-2 border border-chalk/25 bg-black/50 px-3 text-[11px] tracking-[0.08em] text-chalk/85 uppercase transition hover:border-red-300 hover:text-red-200 disabled:opacity-60"
+                >
+                  <GoogleMark />
+                  <span>{socialDeleting === "google" ? "…" : c.deleteGoogleBtn}</span>
+                </button>
+                <button
+                  type="button"
+                  disabled={deleting || socialDeleting !== null}
+                  onClick={() => void handleSocialDelete("apple")}
+                  className="inline-flex h-9 items-center gap-2 border border-chalk/25 bg-black/50 px-3 text-[11px] tracking-[0.08em] text-chalk/85 uppercase transition hover:border-red-300 hover:text-red-200 disabled:opacity-60"
+                >
+                  <AppleMark />
+                  <span>{socialDeleting === "apple" ? "…" : c.deleteAppleBtn}</span>
+                </button>
+              </div>
+            </div>
             {deleteError ? <p className="text-xs text-red-300">{deleteError}</p> : null}
           </form>
         )}
@@ -640,7 +820,7 @@ function LoggedInPanel() {
 
 export function AccountRoom() {
   const { lang, localizeHref } = useLanguage();
-  const { user, profile, loading, login, register } = useAuth();
+  const { user, profile, loading, login, loginWithProvider, register } = useAuth();
   const c = COPY[lang];
 
   const [tab, setTab] = useState<AuthTab>("login");
@@ -651,8 +831,20 @@ export function AccountRoom() {
   const [bultenOnayi, setBultenOnayi] = useState(true);
   const [kvkkOnayi, setKvkkOnayi] = useState(false);
   const [pending, setPending] = useState(false);
+  const [socialPending, setSocialPending] = useState<SocialProviderName | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [resetSent, setResetSent] = useState(false);
+
+  async function handleSocialAuth(provider: SocialProviderName) {
+    setError(null);
+    setResetSent(false);
+    setSocialPending(provider);
+    const res = await loginWithProvider(provider, lang);
+    if (!res.ok && !res.cancelled) {
+      setError(translateSocialError(res.code, res.error, lang, provider));
+    }
+    setSocialPending(null);
+  }
 
   // Safely read optional ?tab= query param on client without breaking static prerender.
   useEffect(() => {
@@ -755,7 +947,39 @@ export function AccountRoom() {
                 ))}
               </div>
 
-              <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              {tab !== "reset" && (
+                <div className="mt-6">
+                  <div className="space-y-2.5">
+                    <button
+                      type="button"
+                      disabled={pending || socialPending !== null}
+                      onClick={() => void handleSocialAuth("google")}
+                      className="inline-flex h-11 w-full items-center justify-center gap-2.5 border border-chalk/25 bg-[#0a0e0c] px-4 text-xs font-medium tracking-[0.12em] text-chalk uppercase transition hover:border-amber hover:bg-amber/10 hover:text-amber disabled:opacity-60"
+                    >
+                      <GoogleMark />
+                      <span>{socialPending === "google" ? "…" : c.googleBtn}</span>
+                    </button>
+                    <button
+                      type="button"
+                      disabled={pending || socialPending !== null}
+                      onClick={() => void handleSocialAuth("apple")}
+                      className="inline-flex h-11 w-full items-center justify-center gap-2.5 border border-chalk/25 bg-[#0a0e0c] px-4 text-xs font-medium tracking-[0.12em] text-chalk uppercase transition hover:border-amber hover:bg-amber/10 hover:text-amber disabled:opacity-60"
+                    >
+                      <AppleMark />
+                      <span>{socialPending === "apple" ? "…" : c.appleBtn}</span>
+                    </button>
+                  </div>
+                  <div className="my-5 flex items-center gap-3">
+                    <span className="h-px flex-1 bg-chalk/15" aria-hidden="true" />
+                    <span className="text-[10px] tracking-[0.14em] text-chalk/55 uppercase">
+                      {c.orDivider}
+                    </span>
+                    <span className="h-px flex-1 bg-chalk/15" aria-hidden="true" />
+                  </div>
+                </div>
+              )}
+
+              <form onSubmit={handleSubmit} className={`${tab === "reset" ? "mt-6" : ""} space-y-4`}>
                 <div>
                   <label htmlFor="auth-email" className="block text-[10px] tracking-[0.16em] text-amber uppercase">
                     {c.emailLabel}
@@ -881,7 +1105,7 @@ export function AccountRoom() {
 
                 <button
                   type="submit"
-                  disabled={pending}
+                  disabled={pending || socialPending !== null}
                   className="h-11 w-full border border-[#e5be73] bg-[#d4a857] font-display text-xs font-bold tracking-[0.18em] text-[#141a1c] uppercase transition hover:bg-[#e5be73] disabled:opacity-60"
                 >
                   {pending

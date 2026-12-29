@@ -9,6 +9,10 @@ import {
   useState,
 } from "react";
 import type { Lang } from "@/lib/copy";
+import {
+  signInWithProvider,
+  type SocialProviderName,
+} from "@/lib/firebase-client";
 import type { SavedSealItem, UserProfile } from "@/lib/firebase-rest";
 
 export type AuthUser = {
@@ -19,7 +23,7 @@ export type AuthUser = {
 
 type AuthResult =
   | { ok: true }
-  | { ok: false; error: string };
+  | { ok: false; error: string; code?: string; cancelled?: boolean };
 
 type RegisterInput = {
   email: string;
@@ -46,6 +50,10 @@ type AuthContextValue = {
   profile: UserProfile | null;
   loading: boolean;
   login: (email: string, password: string, lang: Lang) => Promise<AuthResult>;
+  loginWithProvider: (
+    provider: SocialProviderName,
+    lang: Lang,
+  ) => Promise<AuthResult>;
   register: (input: RegisterInput) => Promise<AuthResult>;
   logout: () => Promise<void>;
   refresh: () => Promise<void>;
@@ -255,6 +263,57 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     [syncAfterAuth],
   );
 
+  const loginWithProvider = useCallback(
+    async (
+      provider: SocialProviderName,
+      lang: Lang,
+    ): Promise<AuthResult> => {
+      const social = await signInWithProvider(provider, lang);
+      if (!social.ok) {
+        if (social.cancelled) {
+          return { ok: false, error: "", code: social.code, cancelled: true };
+        }
+        return { ok: false, error: social.code, code: social.code };
+      }
+
+      try {
+        const res = await fetch("/api/auth/social", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            idToken: social.idToken,
+            refreshToken: social.refreshToken,
+            displayName: social.displayName,
+            provider,
+            lang,
+          }),
+        });
+        const data = (await res.json()) as {
+          ok?: boolean;
+          error?: string;
+          user?: AuthUser;
+          profile?: UserProfile;
+        };
+        if (!res.ok || !data.ok || !data.user || !data.profile) {
+          return { ok: false, error: data.error || "Giriş yapılamadı." };
+        }
+        await syncAfterAuth(data.user, data.profile);
+        return { ok: true };
+      } catch {
+        return {
+          ok: false,
+          error:
+            lang === "en"
+              ? "Connection error. Please try again."
+              : lang === "sv"
+                ? "Anslutningsfel. Försök igen."
+                : "Bağlantı hatası. Lütfen tekrar deneyin.",
+        };
+      }
+    },
+    [syncAfterAuth],
+  );
+
   const register = useCallback(
     async (input: RegisterInput): Promise<AuthResult> => {
       try {
@@ -326,6 +385,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         profile,
         loading,
         login,
+        loginWithProvider,
         register,
         logout,
         refresh,

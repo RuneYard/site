@@ -33,6 +33,18 @@ body {
   font-family: var(--font-body);
 }
 
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: #efe8d8;
+  -webkit-box-shadow: 0 0 0 1000px #0a0e0c inset;
+  box-shadow: 0 0 0 1000px #0a0e0c inset;
+  caret-color: #efe8d8;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
 html.candlelight-mode body {
   filter: sepia(0.22) saturate(1.08) brightness(0.95);
   background-color: #110e0a;
