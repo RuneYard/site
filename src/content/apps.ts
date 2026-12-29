@@ -311,7 +311,7 @@ export const apps: ShelfApp[] = [
   {
     slug: "witch-yard",
     glyph: "⚝",
-    image: "/portrait/still-apothecary-cauldron.jpg",
+    image: "/apps/witchyard.jpg",
     name: "Witch Yard",
     badge: {
       tr: "Okült Botanik · Kristal Güvenliği · Sabbat & Davul",
@@ -471,7 +471,7 @@ export const apps: ShelfApp[] = [
   {
     slug: "granhult",
     glyph: "ᛉ",
-    image: "/portrait/still-sky-pines.jpg",
+    image: "/apps/granhult.jpg",
     name: "Granhult: The Gate Watch",
     badge: {
       tr: "Kuzey Kış Oyunu · Karar & Hikâye · Strateji",
