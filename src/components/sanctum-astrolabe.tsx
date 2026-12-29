@@ -1,111 +1,100 @@
 "use client";
 
+import { Dices, Image as ImageIcon, Sparkles, Volume2 } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { useLanguage } from "@/components/language";
 import { PortraitMark } from "@/components/portrait-mark";
+import {
+  PlanetIcon,
+  ZODIAC_ORDER,
+  ZODIAC_SVG_PATHS,
+} from "@/components/sacred-icons";
 import { runes, type Rune } from "@/content/runes";
-
-const ZODIAC_GLYPHS = [
-  "♈",
-  "♉",
-  "♊",
-  "♋",
-  "♌",
-  "♍",
-  "♎",
-  "♏",
-  "♐",
-  "♑",
-  "♒",
-  "♓",
-] as const;
+import {
+  DEFAULT_SEASONAL_RITUAL,
+  getSeasonalRitual,
+  type SeasonalRitual,
+} from "@/lib/seasonal-ritual";
 
 const UI = {
   tr: {
     badge: "CANLI RÜN ÇARKI & GÖKYÜZÜ PUSULASI · 24 RÜN",
-    viewAstrolabe: "✦ Rün Çarkı",
-    viewGallery: "🖼 Galeri",
-    drawBtn: "🎲 Keseden Rün Çek",
+    viewAstrolabe: "Rün Çarkı",
+    viewGallery: "Galeri",
+    drawBtn: "Keseden Rün Çek",
     drawingBtn: "Rünler Karışıyor...",
-    galdrBtn: "🔊 Sesi Dinle",
+    galdrBtn: "Sesi Dinle",
     openRune: "Anlamını Oku →",
     hint: "Çarktaki 24 ründen birine dokun veya «Keseden Rün Çek»e bas",
-    ritualBadge: "GÜNÜN RİTÜELİ · WITCHCRAFT",
-    ritualTitle: "Samhain: Sessiz Ata Sofrası ve Eşik Ritüeli",
-    ritualDesc:
-      "Evde uygulanabilir geleneksel tuz-demir eşik koruması, pencere mumu ve 15 dakikalık sessiz sofra.",
     ritualCta: "Ritüeli Oku →",
     shopBadge: "ATÖLYE & MAĞAZA · SHOPIER",
     shopTitle: "Yeşil Ahit e-Kitap & Ritüel İksirleri",
     shopDesc:
       "Kadim Bitkilerle Çalışma Sanatı (485 TL) ve kişiye özel kodlanan %100 doğal yağlar, iksirler ve danışmanlıklar.",
     shopAll: "Mağaza (19)",
-    shopBuy: "Shopier ile Al →",
+    shopBuyPrefix: "SHOPIER",
+    shopBuySuffix: "ile Al →",
   },
   en: {
     badge: "LIVE RUNE WHEEL & SKY COMPASS · 24 RUNES",
-    viewAstrolabe: "✦ Rune Wheel",
-    viewGallery: "🖼 Gallery",
-    drawBtn: "🎲 Draw a Rune",
+    viewAstrolabe: "Rune Wheel",
+    viewGallery: "Gallery",
+    drawBtn: "Draw a Rune",
     drawingBtn: "Drawing Stone...",
-    galdrBtn: "🔊 Listen",
+    galdrBtn: "Listen",
     openRune: "Read Meaning →",
     hint: "Tap any of the 24 runes on the wheel or click 'Draw a Rune'",
-    ritualBadge: "FEATURED RITUAL · WITCHCRAFT",
-    ritualTitle: "Samhain: The Dumb Supper & Threshold Rite",
-    ritualDesc:
-      "Practical traditional hearth rite: salt-and-iron doorway warding, window candle, and the 15-minute silent table.",
     ritualCta: "Read Ritual →",
     shopBadge: "WORKSHOP & STORE · SHOPIER",
     shopTitle: "The Green Covenant e-Book & Ritual Elixirs",
     shopDesc:
       "Art of Working with Ancient Plants (485 TL) plus personally encoded botanical oils, salts, and consultations.",
     shopAll: "Shop (19)",
-    shopBuy: "Buy via Shopier →",
+    shopBuyPrefix: "SHOPIER",
+    shopBuySuffix: "→",
   },
   sv: {
     badge: "LEVANDE RUNHJUL & HIMMELSKOMPASS · 24 RUNOR",
-    viewAstrolabe: "✦ Runhjul",
-    viewGallery: "🖼 Galleri",
-    drawBtn: "🎲 Dra en Runa",
+    viewAstrolabe: "Runhjul",
+    viewGallery: "Galleri",
+    drawBtn: "Dra en Runa",
     drawingBtn: "Blandar Runor...",
-    galdrBtn: "🔊 Lyssna",
+    galdrBtn: "Lyssna",
     openRune: "Läs Betydelse →",
     hint: "Tryck på valfri runa i hjulet eller klicka på 'Dra en Runa'",
-    ritualBadge: "AKTUELL RITUAL · WITCHCRAFT",
-    ritualTitle: "Samhain: Det Tysta Gästabudet & Tröskelriten",
-    ritualDesc:
-      "Praktisk traditionell härdrit: salt-och-järnskydd vid tröskeln, fönsterljus och 15 minuters tyst bord.",
     ritualCta: "Läs Ritual →",
     shopBadge: "ATELJÉ & BUTIK · SHOPIER",
     shopTitle: "Det Gröna Förbundets e-Bok & Elixir",
     shopDesc:
       "Konsten att arbeta med forntida växter (485 TL) samt personligt kodade oljor, salter och konsultationer.",
     shopAll: "Butik (19)",
-    shopBuy: "Köp via Shopier →",
+    shopBuyPrefix: "SHOPIER",
+    shopBuySuffix: "→",
   },
 } as const;
+
+const noopAstrolabeSub = () => () => {};
+function clientDaySeed(): number {
+  const now = new Date();
+  return now.getUTCFullYear() * 366 + now.getUTCMonth() * 31 + now.getUTCDate();
+}
 
 export function SanctumAstrolabe() {
   const { lang } = useLanguage();
   const ui = UI[lang];
 
   const [viewMode, setViewMode] = useState<"astrolabe" | "gallery">(
-    "astrolabe"
+    "astrolabe",
   );
-  const [selectedIdx, setSelectedIdx] = useState<number>(0);
+  const daySeed = useSyncExternalStore(noopAstrolabeSub, clientDaySeed, () => null);
+  const [overrideIdx, setOverrideIdx] = useState<number | null>(null);
   const [isCasting, setIsCasting] = useState(false);
 
-  // Set initial rune to today's solar/day rune on mount
-  useEffect(() => {
-    const now = new Date();
-    const seed =
-      now.getUTCFullYear() * 366 +
-      now.getUTCMonth() * 31 +
-      now.getUTCDate();
-    setSelectedIdx(seed % runes.length);
-  }, []);
+  const selectedIdx = overrideIdx ?? (daySeed !== null ? daySeed % runes.length : 0);
+  const ritual: SeasonalRitual =
+    daySeed !== null ? getSeasonalRitual(new Date()) : DEFAULT_SEASONAL_RITUAL;
 
   const activeRune: Rune = runes[selectedIdx] ?? runes[0];
 
@@ -123,7 +112,7 @@ export function SanctumAstrolabe() {
     let ticks = 0;
     const interval = window.setInterval(() => {
       ticks += 1;
-      setSelectedIdx(Math.floor(Math.random() * runes.length));
+      setOverrideIdx(Math.floor(Math.random() * runes.length));
       if (ticks >= 9) {
         window.clearInterval(interval);
         setIsCasting(false);
@@ -142,25 +131,27 @@ export function SanctumAstrolabe() {
 
   if (viewMode === "gallery") {
     return (
-      <div className="flex h-full flex-col justify-between gap-3">
-        <div className="flex items-center justify-between border border-chalk/12 bg-soot/75 px-3.5 py-2">
-          <span className="text-[10px] tracking-[0.2em] text-amber uppercase">
+      <div className="flex h-full min-w-0 flex-col justify-between gap-3">
+        <div className="flex flex-wrap items-center justify-between gap-2 border border-chalk/12 bg-soot/75 px-3.5 py-2">
+          <span className="text-[10px] tracking-[0.18em] text-amber uppercase">
             {ui.badge}
           </span>
           <div className="flex gap-1.5">
             <button
               type="button"
               onClick={() => setViewMode("astrolabe")}
-              className="border border-chalk/20 bg-ink/70 px-2.5 py-1 text-[10px] tracking-[0.15em] text-chalk/75 uppercase hover:border-amber hover:text-amber"
+              className="inline-flex items-center gap-1.5 border border-chalk/20 bg-ink/70 px-2.5 py-1 text-[10px] tracking-[0.14em] text-chalk/75 uppercase hover:border-amber hover:text-amber"
             >
-              {ui.viewAstrolabe}
+              <Sparkles className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{ui.viewAstrolabe}</span>
             </button>
             <button
               type="button"
               onClick={() => setViewMode("gallery")}
-              className="border border-[#e5be73] bg-[#d4a857] px-2.5 py-1 text-[10px] font-bold tracking-[0.15em] text-[#141a1c] uppercase"
+              className="inline-flex items-center gap-1.5 border border-[#e5be73] bg-[#d4a857] px-2.5 py-1 text-[10px] font-bold tracking-[0.14em] text-[#141a1c] uppercase"
             >
-              {ui.viewGallery}
+              <ImageIcon className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{ui.viewGallery}</span>
             </button>
           </div>
         </div>
@@ -179,13 +170,11 @@ export function SanctumAstrolabe() {
   const rZodiac = 142;
   const rInner = 106;
 
-  // Selected rune angle in radians
   const selAngleDeg = -90 + selectedIdx * 15;
   const selAngleRad = (selAngleDeg * Math.PI) / 180;
   const selX = cx + rRune * Math.cos(selAngleRad);
   const selY = cy + rRune * Math.sin(selAngleRad);
 
-  // 8-pointed Wheel of the Year star vertices on rMid
   const octagramPtsA = Array.from({ length: 4 }, (_, i) => {
     const a = ((i * 90 - 90) * Math.PI) / 180;
     return `${(cx + rMid * Math.cos(a)).toFixed(1)},${(
@@ -206,26 +195,28 @@ export function SanctumAstrolabe() {
     activeRune.text[lang][0].split(". ").slice(0, 2).join(". ") + ".";
 
   return (
-    <div className="wet-ink bronze-frame flex h-full flex-col justify-between p-4 sm:p-6">
+    <div className="wet-ink bronze-frame flex h-full min-w-0 flex-col justify-between p-4 sm:p-6">
       {/* Top Header & Mode Switch */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-chalk/12 pb-3">
-        <span className="text-[10px] font-medium tracking-[0.2em] text-amber uppercase">
+        <span className="text-[10px] font-medium tracking-[0.18em] text-amber uppercase">
           {ui.badge}
         </span>
         <div className="flex items-center gap-1.5">
           <button
             type="button"
             onClick={() => setViewMode("astrolabe")}
-            className="border border-[#e5be73] bg-[#d4a857] px-2.5 py-1 text-[10px] font-bold tracking-[0.15em] text-[#141a1c] uppercase"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap border border-[#e5be73] bg-[#d4a857] px-2.5 py-1 text-[10px] font-bold tracking-[0.14em] text-[#141a1c] uppercase"
           >
-            {ui.viewAstrolabe}
+            <Sparkles className="h-3 w-3 shrink-0" aria-hidden="true" />
+            <span>{ui.viewAstrolabe}</span>
           </button>
           <button
             type="button"
             onClick={() => setViewMode("gallery")}
-            className="border border-chalk/20 bg-soot/80 px-2.5 py-1 text-[10px] tracking-[0.15em] text-chalk/75 uppercase hover:border-amber hover:text-amber transition"
+            className="inline-flex items-center gap-1.5 whitespace-nowrap border border-chalk/20 bg-soot/80 px-2.5 py-1 text-[10px] tracking-[0.14em] text-chalk/75 uppercase transition hover:border-amber hover:text-amber"
           >
-            {ui.viewGallery}
+            <ImageIcon className="h-3 w-3 shrink-0" aria-hidden="true" />
+            <span>{ui.viewGallery}</span>
           </button>
         </div>
       </div>
@@ -246,7 +237,6 @@ export function SanctumAstrolabe() {
             </radialGradient>
           </defs>
 
-          {/* Outer Sanctuary Rings */}
           <circle
             cx={cx}
             cy={cy}
@@ -266,7 +256,6 @@ export function SanctumAstrolabe() {
             strokeOpacity="0.18"
           />
 
-          {/* 72 Degree Ticks around Outer Rim */}
           {Array.from({ length: 72 }, (_, i) => {
             const deg = i * 5;
             const rad = (deg * Math.PI) / 180;
@@ -287,7 +276,6 @@ export function SanctumAstrolabe() {
             );
           })}
 
-          {/* Three Aettir Sector Dividers (Every 8 Runes = 120 deg) */}
           {[0, 120, 240].map((deg) => {
             const rad = ((deg - 97.5) * Math.PI) / 180;
             return (
@@ -305,7 +293,6 @@ export function SanctumAstrolabe() {
             );
           })}
 
-          {/* Middle Sacred Octagram (Wheel of the Year) */}
           <circle
             cx={cx}
             cy={cy}
@@ -330,7 +317,7 @@ export function SanctumAstrolabe() {
             strokeOpacity="0.22"
           />
 
-          {/* 12 Zodiac Ring */}
+          {/* 12 Monochrome Gold Zodiac Vector Paths */}
           <circle
             cx={cx}
             cy={cy}
@@ -340,23 +327,25 @@ export function SanctumAstrolabe() {
             strokeWidth="0.6"
             strokeOpacity="0.16"
           />
-          {ZODIAC_GLYPHS.map((zGlyph, idx) => {
+          {ZODIAC_ORDER.map((sign, idx) => {
             const rad = ((-90 + idx * 30 + 15) * Math.PI) / 180;
             const zx = cx + rZodiac * Math.cos(rad);
             const zy = cy + rZodiac * Math.sin(rad);
             return (
-              <text
-                key={idx}
-                x={zx}
-                y={zy}
-                textAnchor="middle"
-                dominantBaseline="central"
-                fill="#efe8d8"
-                fillOpacity="0.45"
-                fontSize="12"
+              <g
+                key={sign}
+                transform={`translate(${zx.toFixed(1)}, ${zy.toFixed(1)}) scale(0.58) translate(-12, -12)`}
               >
-                {zGlyph}
-              </text>
+                <path
+                  d={ZODIAC_SVG_PATHS[sign]}
+                  fill="none"
+                  stroke="#d8ae5e"
+                  strokeOpacity="0.68"
+                  strokeWidth="1.9"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </g>
             );
           })}
 
@@ -371,7 +360,6 @@ export function SanctumAstrolabe() {
             strokeOpacity="0.75"
           />
 
-          {/* 24 Interactive Elder Futhark Rune Medallions */}
           {runes.map((rItem, idx) => {
             const deg = -90 + idx * 15;
             const rad = (deg * Math.PI) / 180;
@@ -382,7 +370,7 @@ export function SanctumAstrolabe() {
             return (
               <g
                 key={rItem.slug}
-                onClick={() => setSelectedIdx(idx)}
+                onClick={() => setOverrideIdx(idx)}
                 className="cursor-pointer"
               >
                 {isSelected && (
@@ -421,7 +409,6 @@ export function SanctumAstrolabe() {
             );
           })}
 
-          {/* Inner Sanctum Core Hub */}
           <circle
             cx={cx}
             cy={cy}
@@ -440,7 +427,6 @@ export function SanctumAstrolabe() {
             strokeOpacity="0.5"
           />
 
-          {/* Active Rune Inside Center Hub */}
           <text
             x={cx}
             y={cy - 64}
@@ -491,7 +477,7 @@ export function SanctumAstrolabe() {
           </text>
         </svg>
 
-        <p className="mt-1 text-center text-[11px] tracking-[0.14em] text-chalk/55">
+        <p className="mt-1 text-center text-[11px] tracking-[0.12em] text-chalk/55">
           {ui.hint}
         </p>
       </div>
@@ -499,13 +485,13 @@ export function SanctumAstrolabe() {
       {/* Selected Rune Action & Reading Box */}
       <div className="border border-amber/35 bg-soot/80 p-4">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-chalk/12 pb-3">
-          <div>
-            <span className="text-[10px] tracking-[0.18em] text-amber uppercase">
+          <div className="min-w-0">
+            <span className="text-[10px] tracking-[0.16em] text-amber uppercase">
               {activeRune.element[lang]} · {activeRune.deities.join(" · ")}
             </span>
             <h3 className="font-display text-xl text-chalk">
               {activeRune.glyph} {activeRune.name} —{" "}
-              <span className="text-amber/90 italic font-normal text-base">
+              <span className="text-base font-normal text-amber/90 italic">
                 {activeRune.subtitle[lang]}
               </span>
             </h3>
@@ -515,74 +501,107 @@ export function SanctumAstrolabe() {
             <button
               type="button"
               onClick={handleCastStone}
-              className="border border-[#e5be73] bg-[#d4a857] px-3.5 py-1.5 text-[11px] font-bold tracking-[0.15em] text-[#141a1c] uppercase shadow-[0_2px_12px_rgba(212,168,87,0.3)] hover:bg-[#e5be73] transition"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap border border-[#e5be73] bg-[#d4a857] px-3 py-1.5 text-[11px] font-bold tracking-[0.12em] text-[#141a1c] uppercase shadow-[0_2px_12px_rgba(212,168,87,0.3)] transition hover:bg-[#e5be73]"
             >
-              {isCasting ? ui.drawingBtn : ui.drawBtn}
+              <Dices className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>{isCasting ? ui.drawingBtn : ui.drawBtn}</span>
             </button>
             <button
               type="button"
               onClick={() => handlePlayGaldr(activeRune)}
-              className="border border-chalk/25 bg-ink/80 px-2.5 py-1.5 text-[11px] tracking-[0.14em] text-chalk/90 uppercase hover:border-amber hover:text-amber transition"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap border border-chalk/25 bg-ink/80 px-2.5 py-1.5 text-[11px] tracking-[0.12em] text-chalk/90 uppercase transition hover:border-amber hover:text-amber"
             >
-              {ui.galdrBtn} [{activeRune.phoneme}]
+              <Volume2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>
+                {ui.galdrBtn} [{activeRune.phoneme}]
+              </span>
             </button>
             <Link
               href={`/runler/${activeRune.slug}`}
-              className="border border-amber/50 bg-amber/12 px-3 py-1.5 text-[11px] font-semibold tracking-[0.14em] text-amber uppercase hover:bg-amber hover:text-ink transition"
+              className="whitespace-nowrap border border-amber/50 bg-amber/12 px-3 py-1.5 text-[11px] font-semibold tracking-[0.12em] text-amber uppercase transition hover:bg-amber hover:text-ink"
             >
               {ui.openRune}
             </Link>
           </div>
         </div>
 
-        <p className="mt-3 text-xs sm:text-[13px] leading-6 text-chalk/80 line-clamp-2">
+        <p className="mt-3 line-clamp-2 text-xs leading-6 text-chalk/80 sm:text-[13px]">
           {firstSentence}
         </p>
       </div>
 
-      {/* Bottom 2-Column Spotlight: Active Samhain Ritual + Shopier Workshop */}
+      {/* Bottom 2-Column Spotlight: Seasonal Ritual + Shopier Workshop with Real Thumbnails */}
       <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
         <Link
-          href="/witchcraft/samhain-esik-ve-ata-ocagi"
-          className="card-slate group flex flex-col justify-between border border-chalk/14 p-3.5 transition hover:border-amber/55"
+          href={ritual.href}
+          className="card-slate group flex min-w-0 flex-col justify-between border border-chalk/14 p-3.5 transition hover:border-amber/55"
         >
-          <div>
-            <span className="text-[9px] font-semibold tracking-[0.18em] text-amber uppercase">
-              ⚝ {ui.ritualBadge}
-            </span>
-            <h4 className="mt-1 font-display text-base text-chalk group-hover:text-amber transition-colors">
-              {ui.ritualTitle}
-            </h4>
-            <p className="mt-1 text-xs leading-5 text-chalk/70 line-clamp-2">
-              {ui.ritualDesc}
-            </p>
+          <div className="flex items-start gap-3">
+            <div className="relative h-14 w-14 shrink-0 overflow-hidden border border-amber/30 bg-ink sm:h-16 sm:w-16">
+              <Image
+                src={ritual.image}
+                alt={ritual.title[lang]}
+                fill
+                sizes="64px"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+            </div>
+            <div className="min-w-0 flex-1">
+              <span className="block text-[9px] font-semibold tracking-[0.16em] text-amber uppercase">
+                ⚝ {ritual.badge[lang]}
+              </span>
+              <h4 className="mt-1 font-display text-base leading-snug text-chalk transition-colors group-hover:text-amber">
+                {ritual.title[lang]}
+              </h4>
+            </div>
           </div>
-          <span className="mt-2.5 inline-block text-[10px] font-medium tracking-[0.18em] text-amber uppercase">
+          <p className="mt-2 line-clamp-2 text-xs leading-5 text-chalk/70">
+            {ritual.desc[lang]}
+          </p>
+          <span className="mt-2.5 inline-block text-[10px] font-medium tracking-[0.16em] text-amber uppercase">
             {ui.ritualCta}
           </span>
         </Link>
 
-        <div className="card-slate flex flex-col justify-between border border-chalk/14 p-3.5">
-          <div>
-            <span className="text-[9px] font-semibold tracking-[0.18em] text-amber uppercase">
-              ⚱ {ui.shopBadge}
-            </span>
-            <h4 className="mt-1 font-display text-base text-chalk">
-              <Link
-                href="/shop/yesil-ahit-ekitap"
-                className="hover:text-amber transition-colors"
+        <div className="card-slate flex min-w-0 flex-col justify-between border border-chalk/14 p-3.5">
+          <div className="flex items-start gap-3">
+            <Link
+              href="/shop/yesil-ahit-ekitap"
+              className="relative h-14 w-14 shrink-0 overflow-hidden border border-amber/30 bg-ink sm:h-16 sm:w-16"
+            >
+              <Image
+                src="/shop/yesil-ahit-ekitap.jpg"
+                alt={ui.shopTitle}
+                fill
+                sizes="64px"
+                className="object-cover transition-transform duration-500 hover:scale-105"
+              />
+            </Link>
+            <div className="min-w-0 flex-1">
+              <span
+                lang="en"
+                className="inline-flex items-center gap-1 text-[9px] font-semibold tracking-[0.16em] text-amber uppercase"
               >
-                {ui.shopTitle}
-              </Link>
-            </h4>
-            <p className="mt-1 text-xs leading-5 text-chalk/70 line-clamp-2">
-              {ui.shopDesc}
-            </p>
+                <PlanetIcon kind="urn" className="h-3 w-3 shrink-0" />
+                <span>{ui.shopBadge}</span>
+              </span>
+              <h4 className="mt-1 font-display text-base leading-snug text-chalk">
+                <Link
+                  href="/shop/yesil-ahit-ekitap"
+                  className="transition-colors hover:text-amber"
+                >
+                  {ui.shopTitle}
+                </Link>
+              </h4>
+            </div>
           </div>
-          <div className="mt-2.5 flex items-center gap-2">
+          <p className="mt-2 line-clamp-2 text-xs leading-5 text-chalk/70">
+            {ui.shopDesc}
+          </p>
+          <div className="mt-2.5 flex flex-wrap items-center gap-2">
             <Link
               href="/shop"
-              className="border border-chalk/25 bg-ink/70 px-2.5 py-1 text-[10px] tracking-[0.15em] text-chalk/85 uppercase hover:border-amber hover:text-amber transition"
+              className="whitespace-nowrap border border-chalk/25 bg-ink/70 px-2.5 py-1 text-[10px] tracking-[0.14em] text-chalk/85 uppercase transition hover:border-amber hover:text-amber"
             >
               {ui.shopAll}
             </Link>
@@ -590,9 +609,10 @@ export function SanctumAstrolabe() {
               href="https://www.shopier.com/runeyard/43358059"
               target="_blank"
               rel="noopener noreferrer"
-              className="border border-[#e5be73] bg-[#d4a857] px-3 py-1 text-[10px] font-bold tracking-[0.15em] text-[#141a1c] uppercase hover:bg-[#e5be73] transition"
+              className="inline-flex items-center gap-1 whitespace-nowrap border border-[#e5be73] bg-[#d4a857] px-3 py-1 text-[10px] font-bold tracking-[0.12em] text-[#141a1c] uppercase transition hover:bg-[#e5be73]"
             >
-              {ui.shopBuy}
+              <span lang="en">{ui.shopBuyPrefix}</span>
+              <span>{ui.shopBuySuffix}</span>
             </a>
           </div>
         </div>

@@ -11,7 +11,7 @@ import {
 
 const UI = {
   tr: {
-    badge: "📖 KIŞ ODASI BAŞUCU KAYNAĞI · KADİM DİLLER VE KAVRAMLAR",
+    badge: "✦ KIŞ ODASI BAŞUCU KAYNAĞI · KADİM DİLLER VE KAVRAMLAR",
     title: "Kadim Terimler Sözlüğü",
     sub: "Sümer ve Babil çivi yazısından (Enki, Marduk, Abzu, Me), Kuzey’in Elder Futhark taşlarına (Galdr, Stöðul, Wyrd, Útiseta), Kelt Ogham korularından Altay ocağına ve Hellenistik gökbilime uzanan temel kavramların telaffuzu, kökeni ve odası.",
     searchPlaceholder: "Terim, köken veya anlam ara... (Örn: Enki, Marduk, Galdr, Abzu, Cazimi)",
@@ -29,7 +29,7 @@ const UI = {
     },
   },
   en: {
-    badge: "📖 WINTER HALL LEXICON · ANCIENT TONGUES & CONCEPTS",
+    badge: "✦ WINTER HALL LEXICON · ANCIENT TONGUES & CONCEPTS",
     title: "Lexicon of Ancient Terms",
     sub: "Pronunciation, etymology, and room references for foundational concepts spanning Sumerian/Babylonian tablets (Enki, Marduk, Abzu, Me), Elder Futhark runes, Celtic Ogham, Altai hearth lore, and Hellenistic astrology.",
     searchPlaceholder: "Search term, origin, or meaning... (e.g. Enki, Marduk, Galdr, Abzu, Cazimi)",
@@ -47,7 +47,7 @@ const UI = {
     },
   },
   sv: {
-    badge: "📖 VINTERRUMMETS UPPSLAGSVERK · FORNTIDA BEGREPP",
+    badge: "✦ VINTERRUMMETS UPPSLAGSVERK · FORNTIDA BEGREPP",
     title: "Ordbok över Forntida Begrepp",
     sub: "Uttal, ursprung och rumsreferenser för grundbegrepp från sumeriska tavlor (Enki, Marduk, Abzu, Me), nordiska runor, keltisk Ogham, altajsk härdkult och klassisk astrologi.",
     searchPlaceholder: "Sök begrepp, ursprung eller betydelse... (t.ex. Enki, Marduk, Galdr, Abzu)",

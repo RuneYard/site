@@ -52,7 +52,7 @@ const PLANET_LORE: Record<Planet, PlanetLore> = {
   },
   mars: {
     key: "mars",
-    glyph: "♂",
+    glyph: "Δ",
     chaldeanRank: 3,
     babylonian: "Nergal · Salbatanu",
     name: { tr: "Mars (Merih)", en: "Mars", sv: "Mars" },
@@ -86,7 +86,7 @@ const PLANET_LORE: Record<Planet, PlanetLore> = {
   },
   venus: {
     key: "venus",
-    glyph: "♀",
+    glyph: "◈",
     chaldeanRank: 5,
     babylonian: "Inanna · Ištar",
     name: { tr: "Venüs (Zühre)", en: "Venus", sv: "Venus" },
@@ -139,7 +139,7 @@ const PLANET_LORE: Record<Planet, PlanetLore> = {
 
 const UI = {
   tr: {
-    badge: "Babil & Keldani Dizilimi (♄ · ♃ · ♂ · ☉ · ♀ · ☿ · ☽)",
+    badge: "Babil & Keldani Dizilimi (Satürn · Jüpiter · Mars · Güneş · Venüs · Merkür · Ay)",
     title: "Canlı Keldani Gezegen Saati Pusulası",
     lead: "Mezopotamya zigguratlarından Helenistik astrolojiye miras kalan Keldani Sırası, gündüzü (gün doğumundan gün batımına) ve geceyi 12’şer eşit gezegen saatine böler. Şu an İstanbul ufkunda aktif olan gezegen saatini aşağıda görebilir veya diğer 6 küreyi inceleyebilirsin.",
     activeNowBadge: "ŞU AN AKTİF GEZEGEN SAATİ",
@@ -149,7 +149,7 @@ const UI = {
     moonYardBridge: "Moon Yard Uygulamasıyla Takip Et →",
   },
   en: {
-    badge: "Babylonian & Chaldean Order (♄ · ♃ · ♂ · ☉ · ♀ · ☿ · ☽)",
+    badge: "Babylonian & Chaldean Order (Satürn · Jüpiter · Mars · Güneş · Venüs · Merkür · Ay)",
     title: "Live Chaldean Planetary Hour Compass",
     lead: "Inherited from Mesopotamian ziggurats into classical astrology, the Chaldean Order divides daylight (sunrise to sunset) and night into twelve planetary hours each. Below is the currently active planetary hour alongside all seven spheres.",
     activeNowBadge: "CURRENTLY ACTIVE PLANETARY HOUR",
@@ -159,7 +159,7 @@ const UI = {
     moonYardBridge: "Track Daily in Moon Yard App →",
   },
   sv: {
-    badge: "Babylonisk & Kaldeisk Ordning (♄ · ♃ · ♂ · ☉ · ♀ · ☿ · ☽)",
+    badge: "Babylonisk & Kaldeisk Ordning (Satürn · Jüpiter · Mars · Güneş · Venüs · Merkür · Ay)",
     title: "Levande Kaldeisk Planettimmekompass",
     lead: "Ärvd från Mesopotamiens ziggurater delar den kaldeiska ordningen dagen (soluppgång till solnedgång) och natten i tolv planettimmar vardera. Nedan visas den nu aktiva planettimmen samt alla sju sfärer.",
     activeNowBadge: "NU AKTIV PLANETTIMME",
@@ -175,23 +175,27 @@ function subscribe(onChange: () => void) {
   return () => clearInterval(id);
 }
 
-function minuteBucket() {
+function minuteBucket(): number {
   return Math.floor(Date.now() / 30000);
+}
+
+function serverBucketSnapshot(): null {
+  return null;
 }
 
 export function PlanetaryHoursCompass() {
   const { lang } = useLanguage();
   const ui = UI[lang];
-  const bucket = useSyncExternalStore(subscribe, minuteBucket, minuteBucket);
-  const sky = readSky(new Date(bucket * 30000));
+  const bucket = useSyncExternalStore(subscribe, minuteBucket, serverBucketSnapshot);
+  const sky = bucket !== null ? readSky(new Date(bucket * 30000)) : null;
   const [selectedPlanet, setSelectedPlanet] = useState<Planet | null>(null);
 
-  const activePlanet = selectedPlanet ?? sky.hour;
+  const activePlanet = selectedPlanet ?? sky?.hour ?? "sun";
   const lore = PLANET_LORE[activePlanet];
-  const isLive = activePlanet === sky.hour;
+  const isLive = sky !== null && activePlanet === sky.hour;
 
   return (
-    <section className="mt-10 border border-chalk/20 bg-chalk/[0.025] p-6 sm:p-8" suppressHydrationWarning>
+    <section className="mt-10 border border-chalk/20 bg-chalk/[0.025] p-6 sm:p-8">
       <p className="text-[10px] tracking-[0.22em] text-chalk/55 uppercase">
         {ui.badge}
       </p>
@@ -208,7 +212,7 @@ export function PlanetaryHoursCompass() {
       <div className="mt-2.5 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-7">
         {planets.map((pKey) => {
           const item = PLANET_LORE[pKey];
-          const isCurrentHour = pKey === sky.hour;
+          const isCurrentHour = sky !== null && pKey === sky.hour;
           const isSelected = pKey === activePlanet;
           return (
             <button

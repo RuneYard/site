@@ -15,12 +15,10 @@ export function VenusNote() {
     <HallShell>
       <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-3xl px-6 py-16 sm:px-8 sm:py-20">
         <p className="text-[10px] tracking-[0.22em] text-chalk/60 uppercase">
-          runeyard.net · Gökyüzü Notu · ♀ ℞
+          runeyard.net · Gökyüzü Notu · ℞
         </p>
         <h1 className="mt-4 flex flex-wrap items-baseline gap-x-3 font-display text-5xl font-medium tracking-[-0.025em] sm:text-6xl">
-          <span aria-hidden className="text-[0.72em] text-chalk/65">
-            ♀
-          </span>
+          <span aria-hidden className="text-[0.72em] text-chalk/65">℞</span>
           {note.title}
           <span aria-hidden className="text-[0.38em] tracking-[0.14em] text-chalk/45">
             ℞
@@ -89,13 +87,13 @@ export function VenusNote() {
             href="/astroloji/terazi-yeniay"
             className="inline-block border border-chalk/20 px-6 py-3 font-display text-sm tracking-[0.14em] text-chalk/80 uppercase transition-colors hover:border-chalk/50"
           >
-            ♎ 10 Ekim Terazi Yeniayı →
+            10 Ekim Terazi Yeniayı →
           </Link>
           <Link
             href="/astroloji/boga-dolunayi"
             className="inline-block border border-chalk/20 px-6 py-3 font-display text-sm tracking-[0.14em] text-chalk/80 uppercase transition-colors hover:border-chalk/50"
           >
-            ♉ 26 Ekim Boğa Dolunayı →
+            26 Ekim Boğa Dolunayı →
           </Link>
         </div>
       </main>

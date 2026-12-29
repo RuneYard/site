@@ -203,7 +203,7 @@ const CLUSTERS: ArchetypeCluster[] = [
       },
       saman: {
         pillar: { tr: "Şamanik Kök İkizi", en: "Shamanic Root Twin", sv: "Schamanistisk Tvilling" },
-        glyph: "🔥",
+        glyph: "☉",
         title: {
           tr: "Od Ana (Ot Ene) & Düngürün Nefesi",
           en: "Od Ana (Mother Fire) & Breath of the Drum",
@@ -222,7 +222,7 @@ const CLUSTERS: ArchetypeCluster[] = [
           en: "Green Covenant Twin",
           sv: "Gröna Förbundets Tvilling",
         },
-        glyph: "🕯",
+        glyph: "☽",
         title: {
           tr: "Balmumu Mum, Reçineler ve Ateş Elementi",
           en: "Beeswax Candle, Resins & Element of Fire",
@@ -336,7 +336,7 @@ const CLUSTERS: ArchetypeCluster[] = [
           en: "Green Covenant Twin",
           sv: "Gröna Förbundets Tvilling",
         },
-        glyph: "🌿",
+        glyph: "◈",
         title: {
           tr: "Kır ve Aktar · Kökler, Tohumlar ve Hasat",
           en: "Wildcrafted Roots, Seeds & Seasonal Harvest",
@@ -355,7 +355,7 @@ const CLUSTERS: ArchetypeCluster[] = [
           en: "Classical Sky Twin",
           sv: "Klassisk Himmels-tvilling",
         },
-        glyph: "♉",
+        glyph: "⊕",
         title: {
           tr: "Boğa, Venüs & Jüpiter · Somut Değer ve Bereket",
           en: "Taurus, Venus & Jupiter · Tangible Worth",
@@ -431,7 +431,7 @@ const CLUSTERS: ArchetypeCluster[] = [
       },
       saman: {
         pillar: { tr: "Şamanik Kök İkizi", en: "Shamanic Root Twin", sv: "Schamanistisk Tvilling" },
-        glyph: "🦌",
+        glyph: "✦",
         title: {
           tr: "Seidr, 41 Kumalak ve Ruh Yolculuğu",
           en: "Seidr, 41 Kumalak & Soul Journeying",
@@ -450,7 +450,7 @@ const CLUSTERS: ArchetypeCluster[] = [
           en: "Green Covenant Twin",
           sv: "Gröna Förbundets Tvilling",
         },
-        glyph: "🌙",
+        glyph: "☾",
         title: {
           tr: "Ay Suları, Pelin Otu ve Eşik Rüyaları",
           en: "Lunar Waters, Mugwort & Threshold Dreams",
@@ -488,19 +488,19 @@ const CLUSTERS: ArchetypeCluster[] = [
 
 const UI = {
   tr: {
-    badge: "🔗 KARŞILAŞTIRMALI KADİM SEMBOL AĞI · 5 GELENEK KÖK BAĞLANTISI",
+    badge: "◈ KARŞILAŞTIRMALI KADİM SEMBOL AĞI · 5 GELENEK KÖK BAĞLANTISI",
     heading: "Bu Sembolün Diğer Kadim Geleneklerdeki Kök İkizleri",
     sub: "Farklı coğrafyalardaki bilgeler aynı doğa yasasını farklı sembollerle mühürlemiştir. Bu odanın diğer dört gelenekteki ve gökyüzündeki tam karşılıkları:",
     openBtn: "İkiz Odaya Geç →",
   },
   en: {
-    badge: "🔗 COMPARATIVE SYMBOL NETWORK · 5-TRADITION ROOT TWINS",
+    badge: "◈ COMPARATIVE SYMBOL NETWORK · 5-TRADITION ROOT TWINS",
     heading: "Root Twins of This Symbol Across Ancient Traditions",
     sub: "Sages across distant lands sealed the same natural law under different emblems. Explore the direct counterparts of this room across the other traditions:",
     openBtn: "Enter Twin Room →",
   },
   sv: {
-    badge: "🔗 JÄMFÖRANDE SYMBOLNÄTVERK · RÖTTER I 5 TRADITIONER",
+    badge: "◈ JÄMFÖRANDE SYMBOLNÄTVERK · RÖTTER I 5 TRADITIONER",
     heading: "Denna Symbols Rottvillingar i Andra Forntida Traditioner",
     sub: "Visa män och kvinnor i skilda kulturer förseglade samma naturlag under olika tecken. Utforska motsvarigheterna i de andra traditionerna:",
     openBtn: "Gå till Tvillingrummet →",

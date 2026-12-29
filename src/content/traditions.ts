@@ -907,7 +907,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Kuzey Kapısı: Gece yarısı, toprak elementi, kadim atalar, dayanıklılık ve kış bilgeliği.",
             "Ardıç ve Üzerlik: Anadolu ve Altay geleneğinin en güçlü iki eşik ve mekan arındırıcı bitkisi.",
             "Şamanizm Eğitimi: Sekiz haftalık canlı ders halkası; kozmoloji, ritim, yolculuk ve etik uygulama.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
             "East Gate: Dawn, the element of Air, mental clarity, and the high vision of the eagle.",
@@ -916,7 +916,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "North Gate: Midnight, the element of Earth, ancestors, endurance, and winter wisdom.",
             "Juniper & Wild Rue: The two cornerstone cleansing plants of Anatolian and Altai tradition.",
             "Shamanism Training: Eight-week live study circle covering cosmology, rhythm, journeying, and ethics.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
             "Östra Porten: Gryning, luftelementet, klarhet och örnens höga blick.",
@@ -925,7 +925,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Norra Porten: Midnatt, jordelementet, förfäder, uthållighet och vintervisdom.",
             "Enris & Harmelruta: De två främsta reningsväxterna i anatolisk och altaisk tradition.",
             "Schamanismutbildning: Åtta veckors levande studiecirkel i kosmologi, rytm och praktik.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -980,7 +980,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
       },
       {
         "slug": "demir-ocak-ve-merkut",
-        "glyph": "🦅",
+        "glyph": "◈",
         "image": "/saman/demir-ocak-merkut.jpg",
         "title": {
           "tr": "Demirci Ocağı, Kuş Donu ve Merküt (Kartal)",
@@ -1448,19 +1448,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Modern dilde ‘ruh’ kelimesini tekil kullanırız; oysa kadim şamanik kültürler insanın iç varlığını çok katmanlı bir ekosistem olarak gözlemlemiştir. Altay, Tuva ve Yakut (Saha) kamlarına göre insan dört temel ruhsal katmanın (Can) uyumuyla ayakta durur: Tın, Kut, Süne ve Yula (Çula).",
             "Birincisi ‘Tın’dır: Fiziksel nefes ve kalp atışıdır (İskandinav mitolojisinde Odin’in ilk insanlara üflediği ‘Önd’ bunun karşılığıdır). İkincisi ‘Kut’tur: Gökyüzünden ve Umay Ana’dan gelen yaşam neşesi, bereket mıknatısı ve direnç enerjisidir; İskandinavların ‘Hamingja’ (kişisel talih ve koruyucu kudret) dediği cevher tam olarak budur.",
             "Üçüncüsü ‘Süne’dir: Kemiklerle bağlı olan gölge-ruh ve karakter hafızasıdır. Dördüncüsü ise ‘Yula’dır (Çula): Uyku sırasında veya şok anında bedenden ayrılıp gezebilen ‘kuş-ruh’ veya rüya ikizidir (Kuzey geleneğindeki ‘Hugr’ ve ‘Hamr’ gibi). Şamanik çalışmada ‘ruh kaybı’, ağır bir korku veya yas sırasında ‘Yula’ veya ‘Kut’un bir parçasının o olay yerinde donup kalmasıdır.",
-            "⚠️ Tıbbi Uyarı: Geleneksel şamanizmdeki ‘Kut çağırma’ ve bütünlük çalışmaları sembolik, kültürel ve meditatif pratiklerdir; klinik depresyon, travma sonrası stres bozukluğu (TSSB) veya psikiyatrik rahatsızlıkların tıbbi/psikolojik tedavisinin yerine geçmez."
+            "Tıbbi Uyarı: Geleneksel şamanizmdeki ‘Kut çağırma’ ve bütünlük çalışmaları sembolik, kültürel ve meditatif pratiklerdir; klinik depresyon, travma sonrası stres bozukluğu (TSSB) veya psikiyatrik rahatsızlıkların tıbbi/psikolojik tedavisinin yerine geçmez."
           ],
           "en": [
             "Modern language speaks of 'the soul' in the singular, whereas ancient shamanic traditions observed the inner human being as a multi-layered ecosystem of four distinct soul-layers: Tın, Kut, Süne, and Yula.",
             "First is 'Tın': physical breath and heartbeat (parallel to the Norse 'Önd'). Second is 'Kut': vital radiance, sacred luck, and magnetic life-force bestowed from the Sky and Mother Umay—matching the Old Norse concept of 'Hamingja'.",
             "Third is 'Süne': the shadow-soul and ancestral memory bound to the bones. Fourth is 'Yula' (Chula): the free-wandering dream-double or 'bird-soul' that travels during sleep or shock (parallel to the Norse 'Hugr' and 'Hamr').",
-            "⚠️ Medical Disclaimer: Traditional shamanic concepts of 'calling back Kut' and soul-integration are cultural, symbolic, and meditative practices; they do not replace clinical psychotherapy, psychiatric care, or medical treatment."
+            "Medical Disclaimer: Traditional shamanic concepts of 'calling back Kut' and soul-integration are cultural, symbolic, and meditative practices; they do not replace clinical psychotherapy, psychiatric care, or medical treatment."
           ],
           "sv": [
             "I modernt språkbruk talar vi om 'själen' i singular, medan forntida schamanska traditioner betraktade människans inre som ett ekosystem av fyra själsskikt: Tın, Kut, Süne och Yula.",
             "Det första är 'Tın': den fysiska andedräkten och pulsen (nordiskans 'Önd'). Det andra är 'Kut': livsglädjen, välsignelsen och livskraften från Himlen och Moder Umay—besläktad med fornnordiskans 'Hamingja'.",
             "Det tredje är 'Süne': skuggsjälen och karaktärsminnet i benen. Det fjärde är 'Yula' (Tjula): den fria drömsjälen eller 'fågelsjälen' som färdas under sömn eller chock (likt nordiskans 'Hugr' och 'Hamr').",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Traditionella schamanska begrepp kring själsintegrering och 'Kut' är kulturella och meditativa praktiker; de ersätter aldrig klinisk psykoterapi eller medicinsk behandling."
+            "Medicinsk Ansvarsfriskrivning: Traditionella schamanska begrepp kring själsintegrering och 'Kut' är kulturella och meditativa praktiker; de ersätter aldrig klinisk psykoterapi eller medicinsk behandling."
           ]
         },
         "chapters": {
@@ -1501,21 +1501,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Kut (Kuzey: Hamingja): Yaşam sevinci, bereket, karizma ve koruyucu talih cevheri.",
             "Süne (Kuzey: Skuggi / Minni): Kemiklerde ve gölgede yaşayan karakter ve ata hafızası.",
             "Yula / Çula (Kuzey: Hugr / Hamr): Rüyada ve trans halinde yolculuk eden özgür ikiz-ruh.",
-            "⚠️ Tıbbi Uyarı: Bu öğreti antropolojik ve meditatif niteliktedir; psikolojik veya tıbbi teşhis/tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bu öğreti antropolojik ve meditatif niteliktedir; psikolojik veya tıbbi teşhis/tedavi yerine geçmez."
           ],
           "en": [
             "Tın (Norse: Önd): Physical breath, respiration, and biological rhythm.",
             "Kut (Norse: Hamingja): Vital joy, sacred blessing, charisma, and protective luck-force.",
             "Süne (Norse: Skuggi / Minni): The shadow-soul and ancestral memory anchored in the bones.",
             "Yula / Chula (Norse: Hugr / Hamr): The free dream-soul capable of journeying in sleep and trance.",
-            "⚠️ Medical Disclaimer: This teaching is anthropological and meditative; it does not replace psychological or medical care."
+            "Medical Disclaimer: This teaching is anthropological and meditative; it does not replace psychological or medical care."
           ],
           "sv": [
             "Tın (Fornnordiska: Önd): Fysisk andedräkt och biologisk livsrytm.",
             "Kut (Fornnordiska: Hamingja): Livsglädje, välsignelse och skyddande lyckokraft.",
             "Süne (Fornnordiska: Skuggi / Minni): Skuggsjälen och det förfädersminne som vilar i benen.",
             "Yula / Tjula (Fornnordiska: Hugr / Hamr): Den fria drömsjälen som färdas i sömn och trans.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Denna lära är antropologisk och meditativ och ersätter inte medicinsk eller psykologisk vård."
+            "Medicinsk Ansvarsfriskrivning: Denna lära är antropologisk och meditativ och ersätter inte medicinsk eller psykologisk vård."
           ]
         },
         "practice": {
@@ -1716,19 +1716,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Dinler tarihçisi Mircea Eliade’nin *Shamanism: Archaic Techniques of Ecstasy* eserinde belgelediği üzere, Sibirya ve Altay’da kimse ‘ben şaman olacağım’ diyerek bu yola girmez. Çağrı çoğu zaman ağır bir içsel yalnızlık, rüyalarda ataların ve hayvan rehberlerin görünmesi ve eski kimliğin kabuğuna sığamama kriziyle (‘tös basması’ / inisiyatik kriz) başlar.",
             "Yakut ve Buryat anlatılarında adayın rüya/vizyon aleminde yeraltı demircileri tarafından örs üzerinde parçalanıp kemiklerinin tek tek sayıldığı, eksik veya fazla kemiğin (‘artık kemik’) yoklandığı ve gözlerinin dağlanarak ‘iç görü’ kazandırıldığı anlatılır. Bu korkutucu sembolizm, aslında sahte egonun, kibrin ve çıkar arzusunun ateşte eritilip topluma hizmet edecek sağlam bir çeliğe dönüştürülmesidir.",
             "Carl Gustav Jung’un ve mitolojinin ‘Yaralı Şifacı’ (Chiron / Kam) arketipi burada doğar: Kendi karanlığından, yasından ve kırılganlığından geçmemiş hiç kimse bir başkasının yarasına yukarıdan bakmadan, şefkatle dokunamaz.",
-            "⚠️ Tıbbi Uyarı: Tarihsel antropoloji literatüründe ‘şaman hastalığı’ olarak geçen inisiyatik anlatılar kültürel ve sembolik mitlerdir; gerçek hayattaki nörolojik, epileptik veya psikiyatrik semptomlar mutlaka modern tıp hekimleri tarafından değerlendirilmeli ve tedavi edilmelidir."
+            "Tıbbi Uyarı: Tarihsel antropoloji literatüründe ‘şaman hastalığı’ olarak geçen inisiyatik anlatılar kültürel ve sembolik mitlerdir; gerçek hayattaki nörolojik, epileptik veya psikiyatrik semptomlar mutlaka modern tıp hekimleri tarafından değerlendirilmeli ve tedavi edilmelidir."
           ],
           "en": [
             "As historian of religions Mircea Eliade documented in *Shamanism: Archaic Techniques of Ecstasy*, in Siberia and the Altai no one enters this path merely out of personal ambition. The call typically arrives as a profound inward crisis, vivid ancestral dreams, and the shedding of one's former identity.",
             "In Sakha and Buryat accounts, the candidate beholds their old self symbolically dismantled upon the subterranean blacksmith's anvil, their bones counted for the 'extra bone', and their eyes tempered to see beneath surfaces. This imagery represents the melting away of ego and vanity so that character is forged into tempered steel.",
             "Here arises the archetype of the 'Wounded Healer': no one who has not walked through their own grief and vulnerability can sit beside another's pain with genuine humility.",
-            "⚠️ Medical Disclaimer: Historical anthropological accounts of 'shamanic illness' are symbolic cultural narratives; any real-life neurological, epileptic, or psychiatric symptoms must always be evaluated and treated by qualified medical physicians."
+            "Medical Disclaimer: Historical anthropological accounts of 'shamanic illness' are symbolic cultural narratives; any real-life neurological, epileptic, or psychiatric symptoms must always be evaluated and treated by qualified medical physicians."
           ],
           "sv": [
             "Som religionshistorikern Mircea Eliade dokumenterade i *Shamanism: Archaic Techniques of Ecstasy* väljer ingen i Sibirien eller Altaj denna väg av fåfänga. Kallelsen börjar ofta som en djup existentiell prövning där det gamla skalet rämnar.",
             "I jakutiska och burjatiska berättelser upplever novisen i synen hur det gamla jaget smids om på den underjordiske smedens städ och benen räknas. Denna symbolik skildrar hur högmod och egennytta smälts ned till hållbart stål.",
             "Här föds arketypen 'Den Sårade Läkaren': den som själv vandrat genom sorg och sårbarhet kan möta en medmänniska utan dömande.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Antropologiska skildringar av 'schamansk kris' är kulturella symboler; neurologiska eller psykiatriska symtom i verkliga livet ska alltid utredas och behandlas av legitimerad sjukvård."
+            "Medicinsk Ansvarsfriskrivning: Antropologiska skildringar av 'schamansk kris' är kulturella symboler; neurologiska eller psykiatriska symtom i verkliga livet ska alltid utredas och behandlas av legitimerad sjukvård."
           ]
         },
         "chapters": {
@@ -1769,21 +1769,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Örs ve Çekiç: Vizyon aleminde kibrin sökülüp karakterin yeniden dövülmesi.",
             "Artık Kemik: İki dünya arasındaki sorumluluğu taşıma kapasitesinin sembolü.",
             "Yaralı Şifacı (Wounded Healer): Kendi yarasını tanıdığı için başkasını yargılamadan dinleyen bilge.",
-            "⚠️ Tıbbi Uyarı: Fiziksel ve ruhsal rahatsızlıklar şamanik inisiyasyon sayılarak tıbbi tedaviden alıkonulamaz; öncelik daima modern tıptır."
+            "Tıbbi Uyarı: Fiziksel ve ruhsal rahatsızlıklar şamanik inisiyasyon sayılarak tıbbi tedaviden alıkonulamaz; öncelik daima modern tıptır."
           ],
           "en": [
             "Tös Basması (The Call): The threshold where one outgrows a superficial life.",
             "Anvil & Hammer: Symbolic dismantling of ego and reforging of integrity.",
             "The Extra Bone: Emblem of the extra endurance required to hold space for others.",
             "The Wounded Healer: One who listens without judgment because they know their own scars.",
-            "⚠️ Medical Disclaimer: Physical or psychological symptoms must never be left untreated under the guise of initiation; modern medicine always comes first."
+            "Medical Disclaimer: Physical or psychological symptoms must never be left untreated under the guise of initiation; modern medicine always comes first."
           ],
           "sv": [
             "Tös Basması (Kallelsen): Tröskeln där människan växer ur en ytlig livsform.",
             "Städ och Hammare: Den symboliska omsmidningen av ego till integritet.",
             "Det Extra Benet: Symbol för förmågan att bära tyngd utan övermod.",
             "Den Sårade Läkaren: Den som lyssnar utan att döma eftersom hon känner sina egna ärr.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Fysiska eller psykiska besvär ska alltid hänvisas till modern medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Fysiska eller psykiska besvär ska alltid hänvisas till modern medicinsk vård."
           ]
         },
         "practice": {
@@ -1984,19 +1984,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Şamanik kozmolojide ağaç, toprağın derinliklerindeki karanlık suyu emip gökyüzünün ışığına dönüştüren en büyük simyacıdır. Altay ve Sibirya halkları arasında ‘Bay Kayın’ (Zengin/Kutsal Ak Kayın), Umay Ana ile birlikte yere indiği kabul edilen en kutsal ağaçtır. Beyaz kabuğu ışığı simgeler; halk inanışına göre kayın ağacına yıldırım düşmez ve kamların davul kasnakları ile asaları bu ağaçtan yapılır.",
             "İkinci kutsal ağaç ‘Arçın’dır (Ardıç / *Juniperus*). Hem Altay-Tuva-Kırgız dünyasında hem de İskandinavya’da (İsveççe: *En*) ardıç, kışın en sert soğuğunda bile yaprağını dökmeyen direnci ve yakıldığında yaydığı keskin, reçineli kokusuyla bir numaralı arındırma ağacıdır. İskandinav köylerinde salgın ve kış aylarında evlerin zeminine taze ardıç dalları serilir ve ardıç dumanıyla (Einerbær / Enris) eşikler temizlenirdi.",
             "Kutsal ağaçların dallarına bağlanan renkli bez şeritlere ise Altay’da ‘Çalama’ (veya Yalaka) denir. Ancak kadim törede Çalama asla plastik poşet veya sentetik ip değildir; doğada kendiliğinden çözünebilen saf pamuk/keten bezdir ve ağacın dalını boğacak şekilde sıkıca düğümlenmez, rüzgarla nefes alacak şekilde gevşek bağlanır.",
-            "⚠️ Tıbbi Uyarı: Ardıç (Arçın) ve diğer reçineli bitkilerin dumanı (tütsü) astım, KOAH, solunum yolu hassasiyeti olanlarda ve hamilelerde solunum spazmı tetikleyebilir; kapalı odada yoğun duman solunmamalı ve ardıç uçucu yağı/tohumu böbrekleri tahriş edebileceğinden dahilen doktor onayı olmadan asla tüketilmemelidir."
+            "Tıbbi Uyarı: Ardıç (Arçın) ve diğer reçineli bitkilerin dumanı (tütsü) astım, KOAH, solunum yolu hassasiyeti olanlarda ve hamilelerde solunum spazmı tetikleyebilir; kapalı odada yoğun duman solunmamalı ve ardıç uçucu yağı/tohumu böbrekleri tahriş edebileceğinden dahilen doktor onayı olmadan asla tüketilmemelidir."
           ],
           "en": [
             "In shamanic cosmology, the tree is the supreme alchemist—drawing dark subterranean water through its roots and transmuting it into skyward canopy. Among Altai and Siberian peoples, 'Bay Kayın' (Sacred Silver Birch) is revered as the tree that descended with Mother Umay; its luminous white bark symbolizes purity and forms the frame of the shaman's drum.",
             "The second pillar is 'Arçın' (Juniper / *Juniperus*). Across both the Turkic-Altai steppe and Scandinavia (Swedish: *En*), evergreen juniper is the primary guardian of purification. In Nordic homesteads, fresh juniper boughs were strewn across floors and burned on the hearth to cleanse thresholds during the dark winter months.",
             "Cloth ribbons tied to sacred branches are called 'Chalama' (Yalaka) in the Altai. Traditional ethics strictly forbid synthetic plastic or tight knots that strangle living bark; only biodegradable cotton or linen strips are tied loosely so the branch can breathe and grow.",
-            "⚠️ Medical Disclaimer: Smoke from juniper or herbal incense can trigger bronchospasm in individuals with asthma, COPD, or respiratory sensitivities, as well as during pregnancy; always ventilate rooms well, and never ingest juniper oils or berries internally without medical supervision due to kidney toxicity."
+            "Medical Disclaimer: Smoke from juniper or herbal incense can trigger bronchospasm in individuals with asthma, COPD, or respiratory sensitivities, as well as during pregnancy; always ventilate rooms well, and never ingest juniper oils or berries internally without medical supervision due to kidney toxicity."
           ],
           "sv": [
             "I schamansk kosmologi är trädet den främsta alkemisten som förvandlar jordens mörka vatten till liv och krona. Hos Altaj- och Sibirienfolk vördas 'Bay Kayın' (Den Heliga Björken) som det träd som steg ned med Moder Umay.",
             "Det andra heliga trädet är 'Arçın' (En / *Juniperus*). Både i Altaj och i Skandinavien är den vintergröna enen tröskelns främsta renare; i svenska gårdar ströddes färskt enris på golven och brändes för att rena luften under vintern.",
             "Tygband som knyts i grenar kallas 'Chalama' i Altaj. Enligt gammal sed får man aldrig använda plast eller knyta hårt så att grenen skadas; endast naturfibrer av bomull eller linne används varsamt.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Rök från enris och andra örter kan utlösa andningsbesvär vid astma, KOL eller graviditet; vädra alltid ordentligt och inta aldrig eterisk enbärsolja invärtes utan läkares ordination då den kan irritera njurarna."
+            "Medicinsk Ansvarsfriskrivning: Rök från enris och andra örter kan utlösa andningsbesvär vid astma, KOL eller graviditet; vädra alltid ordentligt och inta aldrig eterisk enbärsolja invärtes utan läkares ordination då den kan irritera njurarna."
           ]
         },
         "chapters": {
@@ -2049,21 +2049,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Arçın (Ardıç / *Juniperus*): Hem Altay hem İskandinavya’da mekanı arındıran herdem yeşil bekçi.",
             "Demir Ağaç (Karaçam / *Larix*): Dayanıklılığı ve kök gücüyle şaman asalarının yapıldığı ağaç.",
             "Çalama / Yalaka: Rüzgara ve Yer-Su İyelerine şükran için bağlanan doğal pamuk/keten şerit.",
-            "⚠️ Tıbbi Uyarı: Bitkisel tütsüler solunum hastalarında dikkatle ve mutlaka pencere açıkken çok az miktarda kullanılmalı; bitkiler tıbbi tedavi yerine kullanılmamalıdır."
+            "Tıbbi Uyarı: Bitkisel tütsüler solunum hastalarında dikkatle ve mutlaka pencere açıkken çok az miktarda kullanılmalı; bitkiler tıbbi tedavi yerine kullanılmamalıdır."
           ],
           "en": [
             "Bay Kayın (Silver Birch / *Betula*): Sacred tree of Mother Umay and the ladder to the Upper World.",
             "Arçın (Juniper / *Juniperus*): Evergreen purifier of thresholds in both Altai and Nordic lore.",
             "Iron Tree (Larch / *Larix*): Resilient conifer prized for staffs and world-pillar symbolism.",
             "Chalama / Yalaka: Natural cotton or linen ribbon offered in gratitude to the winds and land spirits.",
-            "⚠️ Medical Disclaimer: Use herbal smoke sparingly in well-ventilated spaces; botanical lore is never a substitute for medical diagnosis or therapy."
+            "Medical Disclaimer: Use herbal smoke sparingly in well-ventilated spaces; botanical lore is never a substitute for medical diagnosis or therapy."
           ],
           "sv": [
             "Bay Kayın (Björk / *Betula*): Moder Umays heliga träd och stegen mot Övre Världen.",
             "Arçın (En / *Juniperus*): Vintergrön renare av trösklar i både altaisk och nordisk sed.",
             "Järnträdet (Lärk / *Larix*): Det tåliga träd som förknippas med världspelaren.",
             "Chalama / Yalaka: Band av ren bomull eller linne som fästs varsamt i tacksamhet.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Använd örtrök sparsamt i välventilerade rum; växttraditioner ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Använd örtrök sparsamt i välventilerade rum; växttraditioner ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -2394,19 +2394,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Eski Türkçede ve Altay-Tuva geleneğinde ‘Alaşlama’ (Anadolu’da ‘Alazlama’), ateşin ve kutsal dumanın arındırıcı gücüyle bir evi, hastayı veya eşyayı ağır enerjilerden temizlemek demektir. Kamlar ritüel sırasında ‘Alaş, Alaş!’ diye seslenerek Od Ana’nın (Ateş İyesinin) ışığını yardıma çağırır.",
             "Geleneksel Alaşlama dört maddi unsuru birleştirir: Birincisi ‘Alaz’ (ateş veya balmumu alevi); ikincisi ‘Arçın / Üzerlik’ (ardıç yaprağı veya üzerlik tohumu kokusu); üçüncüsü ‘Kaya Tuzu’ (toprağın kristalleşmiş arındırıcısı); dördüncüsü ise ‘Ak Su’dur (içine bazen kızgın bir demir parçası veya kor batırılarak ‘dağlanmış’ temiz su).",
             "İskandinav halk geleneğinde de birebir aynı uygulama vardır: Yeni doğan bebeğin yıkandığı suya veya eşiğe kor ateş अथवा çelik bıçak ucu dokundurmak (‘stål i vattnet’) ve ardıç dumanıyla odanın dört köşesini dolaşmak kuzey köylerinin en temel koruma töresiydi.",
-            "⚠️ Tıbbi Uyarı: Geleneksel ‘alazlama’ veya ‘kurşun/kor suya dökme’ ritüelleri yalnızca sembolik ve folklorik pratiklerdir; hiçbir zaman cilde sıcak cisim yaklaştırılmamalı, erimiş metal (kurşun vb.) zehirli buharı ve yanık riski nedeniyle kesinlikle kullanılmamalı ve tıbbi hastalıkların tedavisinde yalnız modern tıbba başvurulmalıdır."
+            "Tıbbi Uyarı: Geleneksel ‘alazlama’ veya ‘kurşun/kor suya dökme’ ritüelleri yalnızca sembolik ve folklorik pratiklerdir; hiçbir zaman cilde sıcak cisim yaklaştırılmamalı, erimiş metal (kurşun vb.) zehirli buharı ve yanık riski nedeniyle kesinlikle kullanılmamalı ve tıbbi hastalıkların tedavisinde yalnız modern tıbba başvurulmalıdır."
           ],
           "en": [
             "In Old Turkic and Altai-Tuvan tradition, 'Alashlama' (Anatolian: 'Alazlama') denotes purifying a dwelling, threshold, or object through the clarifying power of fire and aromatic smoke. Practitioners utter the ancient call 'Alash, Alash!' to invoke Mother Fire (Od Ana).",
             "Traditional Alashlama unites four physical elements: flame ('Alaz'), mountain juniper or rue ('Arçın / Üzerlik'), unrefined rock salt (crystallized earth), and clear spring water ('Ak Su').",
             "Scandinavian folk tradition preserves the exact counterpart: touching a glowing ember or steel blade to water ('stål i vattnet') and carrying smoldering juniper twigs around the four corners of the house to refresh the threshold.",
-            "⚠️ Medical Disclaimer: Traditional fire and water rites are strictly symbolic folklore; never bring hot objects near skin, never melt toxic metals such as lead (which releases poisonous fumes and causes severe burns), and always rely on modern medicine for health conditions."
+            "Medical Disclaimer: Traditional fire and water rites are strictly symbolic folklore; never bring hot objects near skin, never melt toxic metals such as lead (which releases poisonous fumes and causes severe burns), and always rely on modern medicine for health conditions."
           ],
           "sv": [
             "I fornturkisk och altaisk-tuvinsk tradition betyder 'Alashlama' (anatoliska: 'Alazlama') att rena ett hem eller en tröskel med eldens och den aromatiska rökens kraft under utropet 'Alash, Alash!'.",
             "Traditionell Alashlama förenar fyra element: lågan ('Alaz'), enris ('Arçın'), bergsalt (jordens kristall) och klart källvatten ('Ak Su').",
             "I skandinavisk folktro finner vi exakt samma bruk: att sätta 'stål i vattnet' eller ett glödande kol i källvatten och bära rykande enris genom rummets fyra hörn.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Traditionella eld- och vattenriter är rent symboliska; för aldrig heta föremål nära huden, smält aldrig bly eller andra giftiga metaller och sök alltid legitimerad sjukvård vid sjukdom."
+            "Medicinsk Ansvarsfriskrivning: Traditionella eld- och vattenriter är rent symboliska; för aldrig heta föremål nära huden, smält aldrig bly eller andra giftiga metaller och sök alltid legitimerad sjukvård vid sjukdom."
           ]
         },
         "chapters": {
@@ -2447,21 +2447,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Kaya Tuzu: Eşiğe veya su kabına konulan, durgunluğu emen mineral kristal.",
             "Arçın ve Üzerlik: Az miktarda ve havalandırılan odada kullanılan geleneksel kokular.",
             "Stål i Vattnet (Kuzey): Suyu çelik veya kor ile sembolik olarak güçlendirme geleneği.",
-            "⚠️ Tıbbi Uyarı: Sıcak cisimler ve duman yanık/solunum riski taşır; erimiş kurşun gibi toksik uygulamalardan kesinlikle kaçınılmalıdır."
+            "Tıbbi Uyarı: Sıcak cisimler ve duman yanık/solunum riski taşır; erimiş kurşun gibi toksik uygulamalardan kesinlikle kaçınılmalıdır."
           ],
           "en": [
             "Alashlama / Alazlama: Traditional purification of space and threshold using light, water, and salt.",
             "Rock Salt: Crystalline mineral placed at thresholds to absorb stagnation.",
             "Arçın (Juniper): Traditional aromatic used sparingly in well-ventilated rooms.",
             "Stål i Vattnet (Nordic): Symbolic strengthening of water with clean iron or steel.",
-            "⚠️ Medical Disclaimer: Avoid open flames, heavy smoke, and toxic practices like lead-pouring; use safe, ventilated methods only."
+            "Medical Disclaimer: Avoid open flames, heavy smoke, and toxic practices like lead-pouring; use safe, ventilated methods only."
           ],
           "sv": [
             "Alashlama / Alazlama: Traditionell rening av rum och tröskel med ljus, vatten och salt.",
             "Bergsalt: Kristallint mineral som placeras vid tröskeln för att binda tyngd.",
             "Arçın (Enris): Traditionell doftväxt som används varsamt i välvädrade rum.",
             "Stål i Vattnet (Norden): Symbolisk förstärkning av vatten med rent stål.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Undvik kraftig rök och farliga metoder som blygjutning; använd endast säkra, rökfria eller välvädrade metoder."
+            "Medicinsk Ansvarsfriskrivning: Undvik kraftig rök och farliga metoder som blygjutning; använd endast säkra, rökfria eller välvädrade metoder."
           ]
         },
         "practice": {
@@ -2658,19 +2658,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Antik Yunancada ‘Psychopompos’ (Ruh Rehberi) olarak adlandırılan arketip, hem Altay kamlığında hem de İskandinav mitolojisinde (Odin ve Valkürler / Freya’nın Fólkvangr’ı) merkezi bir yere sahiptir. Geleneksel toplumlarda ölüm bir yok oluş değil, formun toprağa, soluğun (Tın) rüzgara ve anının atalar katına göç etmesidir.",
             "Ancak şamanik bilgelikte yas törenlerinin asıl muhatabı ölüler kadar **yaşayanlardır**. Altay, Tuva ve Anadolu’da vefattan sonraki 7., 40. ve 52. günlerde yapılan anmalar (Kırk Yemeği / Aş Verme), sadece ölenin ruhunu uğurlamak için değil, geride kalan ailenin kederini toplulukça paylaşmak ve 40. günün sonunda yas perdesini kaldırıp yaşamın devam ettiğini ilan etmek için tasarlanmış derin bir psikolojik eşik yönetimidir.",
             "Kam, yalnız ölümlerde değil; biten bir evliliğin, kapanan bir işin, terk edilen bir şehrin veya geride bırakılan bir hayat evresinin ardından da ‘Psikopomp’ (Vedalaşma Rehberi) olarak çalışır. Çünkü insan usulünce veda etmediği her geçmişi sırtında hayalet bir yük olarak taşır.",
-            "⚠️ Tıbbi Uyarı: Derin yas ve kayıp süreçleri doğal insani deneyimlerdir; ancak uzun süreli ağır yas, majör depresyon veya intihar düşüncesi söz konusu olduğunda mutlaka uzman psikiyatrist ve klinik psikolog desteği alınmalıdır."
+            "Tıbbi Uyarı: Derin yas ve kayıp süreçleri doğal insani deneyimlerdir; ancak uzun süreli ağır yas, majör depresyon veya intihar düşüncesi söz konusu olduğunda mutlaka uzman psikiyatrist ve klinik psikolog desteği alınmalıdır."
           ],
           "en": [
             "Known in classical antiquity as the 'Psychopomp' (Guide of Souls), this archetype stands at the center of both Altai shamanism and Norse myth. In traditional societies, death is understood as a transition in which form returns to earth, breath (Tın) to wind, and memory to the ancestors.",
             "Yet in shamanic wisdom, funeral and memorial rites serve **the living** above all. Across the Altai, Tuva, and Anatolia, the 7th- and 40th-day memorials ('Fortieth-Day Feast') are structured psychological thresholds: they allow the community to hold the family's grief for forty days, and then formally lift the veil of mourning so the living may return to life without guilt.",
             "The Psychopomp principle applies not only to physical bereavement, but to every ended marriage, closed chapter, or outgrown identity. Whatever we fail to bid farewell properly remains strapped to our shoulders as an unlaid ghost.",
-            "⚠️ Medical Disclaimer: While grief is a natural human response to loss, prolonged or debilitating grief, major depression, or thoughts of self-harm require immediate care from licensed psychologists or psychiatrists."
+            "Medical Disclaimer: While grief is a natural human response to loss, prolonged or debilitating grief, major depression, or thoughts of self-harm require immediate care from licensed psychologists or psychiatrists."
           ],
           "sv": [
             "Arketypen 'Psykopomp' (Själaledare) har en central plats i både altaisk schamanism och nordisk mytologi. I traditionella samhällen ses döden som en övergång där formen återvänder till jorden, andedräkten (Tın) till vinden och minnet till förfäderna.",
             "Men i schamansk visdom är sorgeriterna framför allt till för **de levande**. I Altaj, Tuva och Anatolien fungerar minnesmåltiden på den 40:e dagen som en psykologisk tröskel: gemenskapen bär sorgen tillsammans under fyrtio dagar och markerar därefter att de efterlevande har rätt att återvända till livet.",
             "Psykopomp-principen gäller även vid livets symboliska avslut—ett avslutat förhållande, ett gammalt arbete eller ett avslutat livsskede. Det vi inte tar ett medvetet farväl av bär vi med oss som en tung skugga.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Sorg är en naturlig del av livet, men vid djup eller långvarig sorg, depression eller självskadetankar ska man alltid söka hjälp hos legitimerad psykolog eller läkare."
+            "Medicinsk Ansvarsfriskrivning: Sorg är en naturlig del av livet, men vid djup eller långvarig sorg, depression eller självskadetankar ska man alltid söka hjälp hos legitimerad psykolog eller läkare."
           ]
         },
         "chapters": {
@@ -2711,21 +2711,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Kırkıncı Gün Eşiği: Yasın toplulukla paylaşıldığı ve ardından yaşama dönüşün mühürlendiği süre.",
             "Aş Verme ve Hayır: Kayıp acısını bir başkasını doyurarak yaşam enerjisine dönüştürme töresi.",
             "Bağ Çözme (Vedalaşma): Biten bir ilişki veya dönemi öfkeyle değil, şükranla uğurlama.",
-            "⚠️ Tıbbi Uyarı: Ağır ve uzamış yas süreçlerinde profesyonel psikolojik/psikiyatrik destek esastır."
+            "Tıbbi Uyarı: Ağır ve uzamış yas süreçlerinde profesyonel psikolojik/psikiyatrik destek esastır."
           ],
           "en": [
             "Psychopomp (Threshold Guide): Consciousness that presides over transitions, endings, and completion.",
             "The Fortieth-Day Threshold: Traditional period for communal mourning followed by deliberate return to life.",
             "The Memorial Meal: Transmuting sorrow into generosity by feeding others.",
             "Cord-Releasing (Farewell): Parting from a finished chapter with gratitude rather than bitterness.",
-            "⚠️ Medical Disclaimer: Severe or prolonged grief should always be supported by qualified mental health professionals."
+            "Medical Disclaimer: Severe or prolonged grief should always be supported by qualified mental health professionals."
           ],
           "sv": [
             "Psykopomp (Tröskelvägledare): Medvetenhet som vägleder vid övergångar och avslut.",
             "Fyrtiondedagströskeln: Traditionell tid för gemensam sorg följd av återkomst till vardagen.",
             "Minnesmåltiden: Att omvandla saknad till omtanke genom att dela bröd med andra.",
             "Att Lösa Knuten: Att lämna ett avslutat kapitel med tacksamhet i stället för bitterhet.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Vid svår eller utdragen sorg bör professionell psykologisk vård alltid anlitas."
+            "Medicinsk Ansvarsfriskrivning: Vid svår eller utdragen sorg bör professionell psykologisk vård alltid anlitas."
           ]
         },
         "practice": {
@@ -3827,19 +3827,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Ortaçağ İrlanda sözlüğü *Cormac’s Glossary*’ye (*Sanas Cormaic*, MS 9. yüzyıl) göre baş-ozan Dagda’nın kızı Brigid aslında aynı adı taşıyan üç kız kardeştir: Şairlerin koruyucusu Brigid, demircilerin ve zanaatkarların koruyucusu Brigid ve şifacıların/ebelerin koruyucusu Brigid. Kelt düşüncesinde bu üç alan birbirinden ayrılmaz; çünkü şiir sözü biçimlendirir, demircilik maddeyi biçimlendirir, şifa ise bozulan dengeyi yeniden biçimlendirir.",
             "İrlanda’nın Kildare (*Cill Dara* — ‘Meşe Kilisesi/Tapınağı’) bölgesinde on dokuz rahibenin nöbetleşe koruduğu ve yirminci gece ‘Brigid ateşini kendi bekler’ diyerek kor bıraktığı kutsal ateş yüzyıllar boyunca sönmeden yanmıştır. Evlerde ise 1 Şubat (Imbolc) gecesi ocak külleri düzeltilir ve kapı eşiğine ‘Brat Bríde’ (Brigid’in Pelerini) adı verilen keten/yün bir kumaş bırakılarak sabah çiğiyle bereketlenmesi beklenirdi.",
             "Brigid’in sembolü olan sazlardan veya buğday saplarından örülmüş ‘Brigid Haçı’ (Güneş Çarkı), evin kirişine asılarak ocağı yangından, fırtınadan ve kıtlıktan koruyan mevsim mührü olarak kullanılmıştır.",
-            "⚠️ Tıbbi Uyarı: Kelt geleneğindeki Brigid pınarları ve ‘Brat Bríde’ (şifa örtüsü) anlatıları kültürel, folklorik ve sembolik miraslardır; herhangi bir fiziksel veya ruhsal rahatsızlıkta modern tıbbi teşhis ve tedavinin yerine geçmez."
+            "Tıbbi Uyarı: Kelt geleneğindeki Brigid pınarları ve ‘Brat Bríde’ (şifa örtüsü) anlatıları kültürel, folklorik ve sembolik miraslardır; herhangi bir fiziksel veya ruhsal rahatsızlıkta modern tıbbi teşhis ve tedavinin yerine geçmez."
           ],
           "en": [
             "According to the 9th-century Irish glossary *Sanas Cormaic* (*Cormac's Glossary*), Brigid, daughter of the Dagda, was honored as three sisters of the same name: Brigid of poetry and seership, Brigid of smithcraft, and Brigid of healing and midwifery. In Celtic thought these three arts are inseparable: poetry shapes the word, smithcraft shapes matter, and healing restores broken balance.",
             "At Kildare (*Cill Dara* — 'Church/Sanctuary of the Oak'), nineteen priestesses tended a perpetual sacred fire in rotation, leaving the embers on the twentieth night with the words, 'Brigid, tend your own fire.' On the eve of Imbolc (1 February), hearth ashes were smoothed and a strip of linen or wool ('Brat Bríde' — Brigid's Mantle) was laid outside the threshold to gather the morning dew.",
             "Woven from rushes or straw, the four-armed Sun Wheel ('Brigid's Cross') was hung in the rafters to bless the household hearth through the turning of the year.",
-            "⚠️ Medical Disclaimer: Traditional accounts of Brigid's wells and the 'Brat Bríde' cloth are cultural, folkloric, and symbolic heritage; they never replace modern medical diagnosis or treatment."
+            "Medical Disclaimer: Traditional accounts of Brigid's wells and the 'Brat Bríde' cloth are cultural, folkloric, and symbolic heritage; they never replace modern medical diagnosis or treatment."
           ],
           "sv": [
             "Enligt det irländska lexikonet *Sanas Cormaic* från 800-talet vördades Dagdas dotter Brigid som tre systrar med samma namn: poesins Brigid, smideskonstens Brigid och läkekonstens Brigid. I keltiskt tänkande hör dessa tre samman: dikten formar ordet, smidet formar materien och läkekonsten återställer balansen.",
             "I Kildare (*Cill Dara* — 'Ekens Helgedom') vaktade nitton kvinnor den heliga elden i skift, och den tjugonde natten lämnades glöden med orden: 'Brigid, vakta din egen eld.' På Imbolc-aftonen (1 februari) jämnades askan i härden och ett band av linne eller ull ('Brat Bríde') lades utanför tröskeln för att ta emot morgondaggen.",
             "Flätat av säv eller halm hängdes det fyrarmade solhjulet ('Brigids kors') upp under takåsarna som skydd för gårdens härd.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Traditionella berättelser om Brigids källor och 'Brat Bríde' är kulturellt och symboliskt arv och ersätter aldrig modern medicinsk undersökning eller behandling."
+            "Medicinsk Ansvarsfriskrivning: Traditionella berättelser om Brigids källor och 'Brat Bríde' är kulturellt och symboliskt arv och ersätter aldrig modern medicinsk undersökning eller behandling."
           ]
         },
         "chapters": {
@@ -3880,21 +3880,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Cill Dara (Kildare): ‘Meşe Korusu Tapınağı’; sönmeyen kutsal ateşin tutulduğu merkez.",
             "Brat Bríde (Brigid’in Örtüsü): 1 Şubat şafağında çiğ ile temas ettirilen keten/yün şerit.",
             "Güneş Çarkı (Brigid Haçı): Sazlardan örülen ve evin ocağını koruyan dört kollu çark.",
-            "⚠️ Tıbbi Uyarı: Geleneksel pınar ve örtü ritüelleri semboliktir; sağlık sorunlarında daima modern tıbba başvurulmalıdır."
+            "Tıbbi Uyarı: Geleneksel pınar ve örtü ritüelleri semboliktir; sağlık sorunlarında daima modern tıbba başvurulmalıdır."
           ],
           "en": [
             "Triple Brigid: Patroness of Poetry (Imbas), Smithcraft, and the Healing Hearth.",
             "Cill Dara (Kildare): 'Sanctuary of the Oak', seat of the perpetual sacred fire.",
             "Brat Bríde (Brigid's Mantle): Linen or wool strip blessed by the dawn dew of February 1st.",
             "Sun Wheel (Brigid's Cross): Woven rush emblem hung above the hearth for blessing.",
-            "⚠️ Medical Disclaimer: Traditional well and cloth customs are symbolic folklore; always consult licensed physicians for health care."
+            "Medical Disclaimer: Traditional well and cloth customs are symbolic folklore; always consult licensed physicians for health care."
           ],
           "sv": [
             "Trefaldiga Brigid: Beskyddare av poesi (Imbas), smideskonst och läkande härd.",
             "Cill Dara (Kildare): 'Ekens Helgedom', platsen för den eviga elden.",
             "Brat Bríde (Brigids Mantel): Band av linne eller ull som tar emot gryningsdaggen den 1 februari.",
             "Solhjul (Brigids Kors): Flätat sävkors som hängs vid härden.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Folkliga käll- och tygbruk är symboliska; sök alltid legitimerad sjukvård vid ohälsa."
+            "Medicinsk Ansvarsfriskrivning: Folkliga käll- och tygbruk är symboliska; sök alltid legitimerad sjukvård vid ohälsa."
           ]
         },
         "practice": {
@@ -4229,19 +4229,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Avrupa’nın en büyük nehirlerinin isimleri bugün hala Kelt su tanrıçalarının adını taşır: Fransa’daki Seine Nehri **Tanrıça Sequana**’dan, Marne Nehri **Matrona**’dan, Tuna (Danube) ve Don nehirleri **Danu**’dan, İrlanda’daki Boyne Nehri ise **Boann**’dan gelir. Keltler için su, sadece H2O değil; yeraltındaki ‘Öteki Dünya’dan (Otherworld) bilgi ve şifa taşıyan canlı bir elçidir.",
             "İrlanda mitolojisinin en güzel sembolü **Segais Pınarı**’dır (veya Connla Pınarı): Bu gizli pınarın etrafında dokuz kutsal fındık ağacı (*Coll*) yetişir. Ağaçların kıpkırmızı fındıkları pınarın suyuna dökülür ve suyun içindeki **Bilgelik Somonu** (*Bradán Feasa*) bu fındıkları yiyerek bütün evrenin bilgisini üzerinde benekler halinde toplar. Genç Fionn mac Cumhaill, ustası için bu somonu pişirirken başparmağını yakıp ağzına götürdüğünde bütün o sezgisel bilgeliğe (Imbas) uyanır.",
             "İskoçya ve İrlanda’daki yüzlerce kutsal pınarın (*Tobar* / *Clootie Wells*) başındaki fındık, üvez veya alıç ağaçlarına ziyaretçiler doğada çözünebilen küçük keten şeritler (*Clootie*) bağlar ve pınara gümüş bir para veya parlak bir çakıl taşı bırakır.",
-            "⚠️ Tıbbi Uyarı: Doğal pınar ve kaynak suları mikrobiyolojik veya mineral kirlilik taşıyabilir; denetlenmemiş açık kaynak suları doğrudan içilmemeli ve göze/açık yaraya sürülmemelidir."
+            "Tıbbi Uyarı: Doğal pınar ve kaynak suları mikrobiyolojik veya mineral kirlilik taşıyabilir; denetlenmemiş açık kaynak suları doğrudan içilmemeli ve göze/açık yaraya sürülmemelidir."
           ],
           "en": [
             "Many of Europe's greatest rivers still bear the names of Celtic water goddesses: the Seine in France from **Sequana**, the Marne from **Matrona**, the Danube from **Danu**, and Ireland's River Boyne from **Boann**. To the Celts, water was a living messenger rising from the subterranean Otherworld.",
             "At the heart of Irish myth lies the **Well of Segais** (or Well of Connla), encircled by nine sacred hazel trees (*Coll*). Their crimson nuts drop into the crystal pool, where they are eaten by the **Salmon of Wisdom** (*Bradán Feasa*), concentrating universal knowledge in the spots upon its skin. When the young Fionn mac Cumhaill burned his thumb while tending the cooking salmon and placed his thumb to his lips, he awakened to poetic omniscience (Imbas).",
             "At traditional holy wells (*Tobar* / *Clootie Wells*) across Ireland and Scotland, visitors still approach in silence around the sun's path (Deiseil) and leave biodegradable linen strips or a white pebble in gratitude.",
-            "⚠️ Medical Disclaimer: Untested natural springs and surface waters may harbor microbial or mineral contaminants; never drink untreated wild water or apply it to eyes or open wounds."
+            "Medical Disclaimer: Untested natural springs and surface waters may harbor microbial or mineral contaminants; never drink untreated wild water or apply it to eyes or open wounds."
           ],
           "sv": [
             "Många av Europas stora floder bär än i dag namn efter keltiska vattengudinnor: Seine efter **Sequana**, Marne efter **Matrona**, Donau efter **Danu** och Irlands Boyne efter **Boann**. För kelterna var källvattnet en levande budbärare från djupet.",
             "I irländsk mytologi står **Segais källa** (eller Connlas källa) i centrum, omgiven av nio heliga hasselträd (*Coll*). När de röda hasselnötterna faller i källan äts de av **Visdomens Lax** (*Bradán Feasa*). När den unge Fionn mac Cumhaill brände tummen på laxen medan han tillagade den åt sin mästare och förde tummen till munnen, vaknade hans intuitiva seende (Imbas).",
             "Vid traditionella heliga källor (*Tobar*) i Irland och Skottland går besökaren än i dag medsols (Deiseil) runt källan i tystnad och lämnar en vit sten i tacksamhet.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Okontrollerat naturvatten kan innehålla bakterier eller föroreningar; drick aldrig orenat vildvatten och använd det inte i ögon eller sår."
+            "Medicinsk Ansvarsfriskrivning: Okontrollerat naturvatten kan innehålla bakterier eller föroreningar; drick aldrig orenat vildvatten och använd det inte i ögon eller sår."
           ]
         },
         "chapters": {
@@ -4282,21 +4282,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Bradán Feasa (Bilgelik Somonu): Kutsal fındıklarla beslenen ve akıntıya karşı kaynağa yüzen balık.",
             "Boann & Sequana: Boyne ve Seine nehirlerine adını veren Kelt su tanrıçaları.",
             "Tobar / Clootie Well: İrlanda ve İskoçya’daki geleneksel kutsal su kaynakları.",
-            "⚠️ Tıbbi Uyarı: Kontrol edilmemiş doğal kaynak suları içilmemeli ve tıbbi tedavi amacıyla kullanılmamalıdır."
+            "Tıbbi Uyarı: Kontrol edilmemiş doğal kaynak suları içilmemeli ve tıbbi tedavi amacıyla kullanılmamalıdır."
           ],
           "en": [
             "Well of Segais / Connla: Mythic spring encircled by the nine hazels of poetic wisdom.",
             "Bradán Feasa (Salmon of Wisdom): The sacred fish that feeds upon the fallen hazelnuts of Segais.",
             "Boann & Sequana: Celtic river goddesses whose names live on in the Boyne and the Seine.",
             "Tobar / Clootie Well: Traditional sacred springs of Ireland and Scotland.",
-            "⚠️ Medical Disclaimer: Never consume untreated wild spring water or use folk water rites in place of medical care."
+            "Medical Disclaimer: Never consume untreated wild spring water or use folk water rites in place of medical care."
           ],
           "sv": [
             "Segais / Connlas Källa: Den mytiska källan omgiven av nio visdomshasslar.",
             "Bradán Feasa (Visdomens Lax): Den heliga laxen som bär kunskapens fläckar.",
             "Boann & Sequana: Keltiska flodgudinnor som gett namn åt Boyne och Seine.",
             "Tobar / Helig Källa: Traditionella källplatser i Irland och Skottland.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Drick endast kontrollerat dricksvatten och ersätt aldrig läkarvård med folkliga källbruk."
+            "Medicinsk Ansvarsfriskrivning: Drick endast kontrollerat dricksvatten och ersätt aldrig läkarvård med folkliga källbruk."
           ]
         },
         "practice": {
@@ -5167,19 +5167,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Romalı doğa tarihçisi **Yaşlı Plinius** (*Naturalis Historia*, XVI.95), Galyalı druidlerin en kutsal saydığı bitkiyi ayrıntısıyla kaydetmiştir: **Meşe ağacının üzerinde yetişen Ökseotu** (*Viscum album* — Kelt dilinde ‘Her Şeyi İyileştiren’ / *All-Heal*). Ökseotu toprakta kök salmaz; kışın bütün meşe yaprakları döküldüğünde dahi meşenin yüksek dalında, gök ile yer arasında yemyeşil ve altın-beyaz meyveleriyle canlı kalır.",
             "Plinius’un kaydına göre druidler ökseotunu yeni ayın **altıncı gününde** (Coligny takvim döngüsünün başlangıcında), beyaz keten giysiler içinde **altın bir orakla** (demir değdirmeden) keser ve bitki toprağa düşmeden beyaz bir örtü içinde yakalardı. İkinci kutsal Druid bitkisi ise **Mine Çiçeği** (*Verbena officinalis* — *Vervain* / ‘Sunak Otu’) idi: Demir değmeden toplanan mine çiçeği suyla ıslatılıp ritüel öncesinde sunak taşlarını ve çalışma alanını silmek için kullanılırdı.",
             "Üçüncü kutsal ağaç/meyve ise Keltlerin ‘Avalon’ (*Ynys Afallon* — Elma Adası) mitine adını veren **Yaban Elması**’dır (*Quert* — Ogham’da ᚊ): Elmayı enlemesine (ekvatorundan) ikiye kestiğinizde, çekirdek yuvasının tam ortasında kusursuz bir **beş köşeli yıldız (Pentagram)** belirdiğini görürsünüz.",
-            "⚠️ Tıbbi Uyarı (Çok Önemli): Tarihsel Druid metinlerinde geçen **Ökseotu (Viscum album) meyveleri ve yaprakları viskotoksin ve lektin içerir; çiğ tüketildiğinde veya ev yapımı çay olarak içildiğinde ciddi zehirlenmeye, kalp ritim bozukluğuna ve karaciğer hasarına yol açabilir.** Mine çiçeği (Verbena) ise hamilelikte rahim kasılmalarını tetikleyebilir. Bu bitkiler yalnızca tarihsel/botanik kültür ve dış mekan sembolizmi olarak incelenmeli, asla dahilen tüketilmemelidir!"
+            "Tıbbi Uyarı (Çok Önemli): Tarihsel Druid metinlerinde geçen **Ökseotu (Viscum album) meyveleri ve yaprakları viskotoksin ve lektin içerir; çiğ tüketildiğinde veya ev yapımı çay olarak içildiğinde ciddi zehirlenmeye, kalp ritim bozukluğuna ve karaciğer hasarına yol açabilir.** Mine çiçeği (Verbena) ise hamilelikte rahim kasılmalarını tetikleyebilir. Bu bitkiler yalnızca tarihsel/botanik kültür ve dış mekan sembolizmi olarak incelenmeli, asla dahilen tüketilmemelidir!"
           ],
           "en": [
             "The Roman natural philosopher **Pliny the Elder** (*Naturalis Historia*, XVI.95) left the most famous classical account of Druidic plant lore: **Mistletoe growing upon the Oak** (*Viscum album*—called in Celtic 'All-Heal'). Rooted not in soil but high upon the branch between heaven and earth, mistletoe remains vibrant green with pearl-white berries even when the winter oak stands bare.",
             "Pliny records that on the **sixth day of the moon** (which opened the Celtic lunar month and cycle), druids clad in white linen climbed the oak, cut the mistletoe with a **golden sickle** (avoiding cold iron), and caught it in a white cloak before it touched the ground. A second sacred plant recorded by Pliny was **Vervain** (*Verbena officinalis* / *Hierobotane*), steeped in water to sweep and purify altar stones before rites.",
             "A third botanical emblem is the **Wild Apple** (*Quert* — ᚊ in Ogham), which gave its name to the mythic Isle of **Avalon** (*Ynys Afallon* — 'Isle of Apples'): when an apple is sliced horizontally across its equator, its seed chambers reveal a perfect **five-pointed star (Pentagram)**.",
-            "⚠️ Medical Disclaimer (Critical Safety Warning): **Mistletoe (*Viscum album*) berries and leaves contain toxic viscotoxins and lectins; ingesting raw berries or homemade teas can cause severe poisoning, cardiac arrhythmia, and liver damage.** Vervain (*Verbena*) is contraindicated during pregnancy. Study these plants strictly for their historical and symbolic heritage; never ingest toxic wild plants or replace medical care with folklore!"
+            "Medical Disclaimer (Critical Safety Warning): **Mistletoe (*Viscum album*) berries and leaves contain toxic viscotoxins and lectins; ingesting raw berries or homemade teas can cause severe poisoning, cardiac arrhythmia, and liver damage.** Vervain (*Verbena*) is contraindicated during pregnancy. Study these plants strictly for their historical and symbolic heritage; never ingest toxic wild plants or replace medical care with folklore!"
           ],
           "sv": [
             "Den romerske naturforskaren **Plinius den äldre** (*Naturalis Historia*, XVI.95) nedtecknade den mest kända antika skildringen av druidernas botanik: **Misteln som växer på eken** (*Viscum album*—som på keltiska kallades 'Den som läker allt'). Utan rötter i jorden förblir misteln grön med pärlvita bär högt uppe i ekens krona mitt i vintern.",
             "Enligt Plinius skar druiderna misteln på **månens sjätte dag** med en **gyllene skära** och fångade upp den i en vit mantel innan den rörde vid marken. En annan helig växt hos druiderna var **Järnört** (*Verbena officinalis* / *Vervain*), som lades i källvatten för att tvätta altarstenar inför riter.",
             "Ett tredje botaniskt tecken är **Vildapeln** (*Quert* — ᚊ i Ogham), som gett namn åt den mytiska ön **Avalon** (*Ynys Afallon* — 'Äpplenas Ö'): när man skär ett äpple vågrätt på mitten framträder en fulländad **femuddig stjärna (Pentagram)** i kärnhuset.",
-            "⚠️ Medicinsk Ansvarsfriskrivning (Viktig Säkerhetsvarning): **Mistelns (*Viscum album*) bär och blad innehåller giftiga viskotoxiner och lektiner; att äta bären eller dricka hemgjorda dekokter kan orsaka allvarlig förgiftning och hjärtpåverkan.** Järnört (*Verbena*) ska undvikas vid graviditet. Studera dessa växter enbart ur kulturhistoriskt och symboliskt perspektiv och inta aldrig giftiga växter!"
+            "Medicinsk Ansvarsfriskrivning (Viktig Säkerhetsvarning): **Mistelns (*Viscum album*) bär och blad innehåller giftiga viskotoxiner och lektiner; att äta bären eller dricka hemgjorda dekokter kan orsaka allvarlig förgiftning och hjärtpåverkan.** Järnört (*Verbena*) ska undvikas vid graviditet. Studera dessa växter enbart ur kulturhistoriskt och symboliskt perspektiv och inta aldrig giftiga växter!"
           ]
         },
         "chapters": {
@@ -5216,21 +5216,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
         },
         "items": {
           "tr": [
-            "⚠️ Tıbbi Uyarı: Ökseotu (*Viscum album*) toksiktir; meyvesi veya yaprağı kesinlikle yenmemeli ve çay olarak içilmemelidir!",
+            "Tıbbi Uyarı: Ökseotu (*Viscum album*) toksiktir; meyvesi veya yaprağı kesinlikle yenmemeli ve çay olarak içilmemelidir!",
             "Ökseotu (All-Heal): Yaşlı Plinius’un kaydettiği, meşe dalında yetişen sembolik kış ortası bitkisi.",
             "Mine Çiçeği (Vervain / *Verbena officinalis*): Antik çağda sunak taşlarını temizlemekte kullanılan ‘kutsal ot’.",
             "Su Otu (Samolus valerandi / Brooklime): Plinius’un kaydettiği, akarsu kenarlarında yetişen üçüncü Druid bitkisi.",
             "Elma (Quert · ᚊ · Avalon): Enine kesildiğinde çekirdeklerinde beş köşeli yıldız taşıyan bilgelik meyvesi."
           ],
           "en": [
-            "⚠️ Medical Disclaimer: Mistletoe (*Viscum album*) is toxic; never ingest its berries or leaves or brew homemade preparations!",
+            "Medical Disclaimer: Mistletoe (*Viscum album*) is toxic; never ingest its berries or leaves or brew homemade preparations!",
             "Mistletoe (All-Heal): Pliny's midwinter epiphyte of the oak, emblem of life between sky and earth.",
             "Vervain (*Verbena officinalis*): The classical 'Altar Herb' used to wash sacred stones.",
             "Selago & Samolus: Clubmoss and brooklime recorded by Pliny in the Druidic herbal canon.",
             "Apple (Quert · ᚊ · Avalon): Fruit of regeneration bearing a five-pointed star in cross-section."
           ],
           "sv": [
-            "⚠️ Medicinsk Ansvarsfriskrivning: Mistel (*Viscum album*) är giftig; ät aldrig bär eller blad och drick aldrig hemgjorda mistelberedningar!",
+            "Medicinsk Ansvarsfriskrivning: Mistel (*Viscum album*) är giftig; ät aldrig bär eller blad och drick aldrig hemgjorda mistelberedningar!",
             "Mistel (All-Heal): Plinius midvinterväxt i eken, symbol för livet mellan himmel och jord.",
             "Järnört (Vervain / *Verbena officinalis*): Den klassiska 'altarörten' som användes för att rena heliga stenar.",
             "Selago & Samolus: Lummer och bäckpunge som nämns av Plinius i den druidiska växtläran.",
@@ -6857,24 +6857,24 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
           "tr": [
             "☽ Nanna / Sîn (Kutsal Sayı: 30 · Ay): Ur tapınağı E-kišnugal’in efendisi; yukarı bakan hilal kayığı (Má-gur₈) ile 30 günlük takvimi ve zamanı ölçer.",
             "☉ Utu / Šamaš (Kutsal Sayı: 20 · Güneş): Sippar ve Larsa’daki E-babbar (‘Ak Ev’) tapınağının hakimi; sekiz ışınlı güneş diskiyle adaleti ve hakikati aydınlatır.",
-            "♀ İnanna / Ištar (Kutsal Sayı: 15 · Venüs / Dilbat): Uruk’un E-anna tapınağının ecesi; sekiz köşeli Venüs yıldızıyla sabah ve akşam ufkunun dönüşümünü yönetir.",
-            "♂ Nergal / Şalbatānu (Kutsal Sayı: 14 · Mars): Kutha’daki E-meslam tapınağının efendisi; kızıl ateş yıldızı, keskin irade ve yeraltı kapılarının muhafızı.",
+            "İnanna / Ištar (Kutsal Sayı: 15 · Venüs / Dilbat): Uruk’un E-anna tapınağının ecesi; sekiz köşeli Venüs yıldızıyla sabah ve akşam ufkunun dönüşümünü yönetir.",
+            "Nergal / Şalbatānu (Kutsal Sayı: 14 · Mars): Kutha’daki E-meslam tapınağının efendisi; kızıl ateş yıldızı, keskin irade ve yeraltı kapılarının muhafızı.",
             "♃ Marduk / Šulpae (Kutsal Sayı: 10 · Jüpiter / Nēberu): Babil Esagila tapınağının baş tanrısı; üçgen kürek (marrû) mührüyle kozmik ölçüyü ve bereketi kurar.",
             "♄☿ Ninurta (Kayamānu / Satürn) & Nabû (Šiḫṭu / Merkür): 29.5 yıllık ‘Sabit Yıldız’ Kayamānu sınır ve sabrı; çift kamış kalemli Nabû ise kader tabletlerini ve gök hesabını tutar."
           ],
           "en": [
             "☽ Nanna / Sîn (Sacred Number: 30 · Moon): Lord of E-kišnugal at Ur; measures the 30-day lunar month in his upward-curved crescent boat (Má-gur₈).",
             "☉ Utu / Šamaš (Sacred Number: 20 · Sun): Judge of E-babbar ('Shining House') at Sippar and Larsa; his eight-rayed solar disk illuminates justice and oaths.",
-            "♀ Inanna / Ištar (Sacred Number: 15 · Venus / Dilbat): Queen of E-anna at Uruk; her eight-pointed star governs the morning and evening thresholds of Venus.",
-            "♂ Nergal / Şalbatānu (Sacred Number: 14 · Mars): Lord of E-meslam at Kutha; the fiery red star governing decisive edge and the gates of the underworld.",
+            "Inanna / Ištar (Sacred Number: 15 · Venus / Dilbat): Queen of E-anna at Uruk; her eight-pointed star governs the morning and evening thresholds of Venus.",
+            "Nergal / Şalbatānu (Sacred Number: 14 · Mars): Lord of E-meslam at Kutha; the fiery red star governing decisive edge and the gates of the underworld.",
             "♃ Marduk / Šulpae (Sacred Number: 10 · Jupiter / Nēberu): Sovereign of Esagila in Babylon; his triangular spade (marrû) establishes cosmic measure and order.",
             "♄☿ Ninurta (Kayamānu / Saturn) & Nabû (Šiḫṭu / Mercury): Kayamānu ('The Steady One') guards the 29.5-year boundary, while double-stylus Nabû inscribes the tablets of destiny."
           ],
           "sv": [
             "☽ Nanna / Sîn (Heligt tal: 30 · Månen): E-kišnugals herre i Ur; mäter den 30 dagar långa månmånaden i sin uppåtböjda månbåt (Má-gur₈).",
             "☉ Utu / Šamaš (Heligt tal: 20 · Solen): Domare i E-babbar ('Det lysande huset') i Sippar och Larsa; hans åttastråliga solskiva lyser upp rättvisa och eder.",
-            "♀ Inanna / Ištar (Heligt tal: 15 · Venus / Dilbat): E-annas drottning i Uruk; hennes åttauddiga stjärna styr morgon- och aftonhorisontens Venus.",
-            "♂ Nergal / Şalbatānu (Heligt tal: 14 · Mars): E-meslams herre i Kutha; den röda eldstjärnan som styr skärpa och underjordens portar.",
+            "Inanna / Ištar (Heligt tal: 15 · Venus / Dilbat): E-annas drottning i Uruk; hennes åttauddiga stjärna styr morgon- och aftonhorisontens Venus.",
+            "Nergal / Şalbatānu (Heligt tal: 14 · Mars): E-meslams herre i Kutha; den röda eldstjärnan som styr skärpa och underjordens portar.",
             "♃ Marduk / Šulpae (Heligt tal: 10 · Jupiter / Nēberu): Esagilas härskare i Babylon; hans trekantiga spade (marrû) upprättar kosmiskt mått och ordning.",
             "♄☿ Ninurta (Kayamānu / Saturnus) & Nabû (Šiḫṭu / Merkurius): Kayamānu ('Den Stadige') vaktar 29,5-årsgränsen, medan Nabû med dubbelt griffelpar skriver ödestavlorna."
           ]
@@ -7076,19 +7076,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Çivi yazılı tıp arşivleri (özellikle Ninova ve Asur’da bulunan yüzlerce tanı ve reçete tableti), Mezopotamya’da hastalıkların tek boyutlu görülmediğini kanıtlar. Bir kişi hastalandığında başucuna birbiriyle kavga etmeyen, aksine birbirini tamamlayan iki uzman gelirdi: **Asû** ve **Āšipu** (*Mašmaššu*).",
             "**Asû**, ampirik tıp hekimiydi: Yaraları susam yağı, bal, sedir reçinesi ve şarapla temizler; kırıkları sarar; bitkisel infüzyonlar hazırlar ve neşter kullanırdı. **Āšipu** ise *Sakikkû* (*Teşhis El Kitabı*) tabletlerini okuyan çevresel ve psikolojik/ruhsal uzmandı: Hastanın ailesiyle küslüğü olup olmadığını, bir yemini bozup bozmadığını, evinin havasını ve uykusunu inceler; telkin ve arınma ritüelleriyle hastanın moral gücünü ayağa kaldırırdı.",
             "Babil kil tabletlerinde en etkileyici detay, Asû ile Āšipu’nun aynı reçete tabletinde yan yana yer almasıdır: Fiziksel bedeni Asû’nun ilacı iyileştirirken, hastanın iyileşme iradesini ve iç huzurunu Āšipu’nun sözü desteklerdi.",
-            "⚠️ Tıbbi Uyarı: Antik Mezopotamya’nın ‘Asû ve Āšipu’ işbirliği bize bugün bile **fiziksel hastalıkta önce modern tıp hekimine (günümüzün Asû’suna) başvurmanın temel şart olduğunu**, ruhsal ve meditatif çalışmaların ise yalnızca tıbbi tedavinin yanında moral ve iç huzur desteği sunabileceğini öğretir."
+            "Tıbbi Uyarı: Antik Mezopotamya’nın ‘Asû ve Āšipu’ işbirliği bize bugün bile **fiziksel hastalıkta önce modern tıp hekimine (günümüzün Asû’suna) başvurmanın temel şart olduğunu**, ruhsal ve meditatif çalışmaların ise yalnızca tıbbi tedavinin yanında moral ve iç huzur desteği sunabileceğini öğretir."
           ],
           "en": [
             "Cuneiform medical archives from Nineveh and Assur reveal that Mesopotamian society never reduced human illness to a single dimension. When sickness struck, two complementary specialists worked side by side without rivalry: the **Asû** and the **Āšipu** (*Mašmaššu*).",
             "The **Asû** was the clinical practitioner: dressing wounds with sesame oil, honey, and cedar resin, setting fractures, and administering botanical remedies. The **Āšipu**, trained in the forty-tablet diagnostic corpus *Sakikkû*, examined the patient's relational, ethical, and psychological landscape—asking whether an oath had been broken, whether family strife lingered, and restoring morale through symbolic reconciliation.",
             "Remarkably, cuneiform tablets frequently record the prescriptions of the Asû and the liturgy of the Āšipu side by side: while the Asû treated the physical tissue, the Āšipu steadied the patient's mind and household.",
-            "⚠️ Medical Disclaimer: The Babylonian partnership of Asû and Āšipu reminds us that **physical or psychological illness must always be entrusted first to modern medical physicians (today's Asû)**, while contemplative practices serve only as supportive encouragement for peace of mind."
+            "Medical Disclaimer: The Babylonian partnership of Asû and Āšipu reminds us that **physical or psychological illness must always be entrusted first to modern medical physicians (today's Asû)**, while contemplative practices serve only as supportive encouragement for peace of mind."
           ],
           "sv": [
             "Kilskriftsarkiven från Nineve och Assur visar att man i Mesopotamien aldrig såg människan som enbart en mekanisk kropp. Vid sjukdom samarbetade två yrkesgrupper sida vid sida: **Asû** och **Āšipu** (*Mašmaššu*).",
             "**Asû** var den kliniske läkaren: han tvättade sår med sesamolja, honung och cederharts, spjälade benbrott och beredde växtmediciner. **Āšipu**, skolad i det fyrtio tavlor stora verket *Sakikkû*, undersökte patientens livssituation, relationer och samvete för att återställa hopp och sinnesro.",
             "På lertavlorna står ofta Asûs medicinska ordinationer sida vid sida med Āšipus samtal: medan Asû läkte den fysiska vävnaden, stärkte Āšipu livsviljan.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Det babyloniska samarbetet mellan Asû och Āšipu påminner oss om att **sjukdom alltid i första hand ska behandlas av modern legitimerad läkarvård (vår tids Asû)**, medan kontemplativa praktiker endast utgör ett stöd för inre ro."
+            "Medicinsk Ansvarsfriskrivning: Det babyloniska samarbetet mellan Asû och Āšipu påminner oss om att **sjukdom alltid i första hand ska behandlas av modern legitimerad läkarvård (vår tids Asû)**, medan kontemplativa praktiker endast utgör ett stöd för inre ro."
           ]
         },
         "chapters": {
@@ -7129,21 +7129,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Āšipu / Mašmaššu (Bütünsel Danışman): Moral, etik barışma, nefes ve mekan arındırma uzmanı.",
             "Sakikkû (Teşhis Serisi): Esagil-kin-apli’nin derlediği 40 tabletlik Babil gözlem külliyatı.",
             "Gula / Ninkarrak: Köpeğiyle birlikte betimlenen Mezopotamya şifa ve hekimlik tanrıçası.",
-            "⚠️ Tıbbi Uyarı: Her türlü sağlık sorununda öncelik daima modern tıp hekimlerinindir (Asû); ruhsal çalışmalar yalnız destekleyicidir."
+            "Tıbbi Uyarı: Her türlü sağlık sorununda öncelik daima modern tıp hekimlerinindir (Asû); ruhsal çalışmalar yalnız destekleyicidir."
           ],
           "en": [
             "Asû (Empirical Physician): Specialist in physical remedies, wound care, honey, sesame oil, and bandages.",
             "Āšipu / Mašmaššu (Holistic Counselor): Specialist in morale, ethical reconciliation, and household harmony.",
             "Sakikkû (Diagnostic Corpus): The 40-tablet observation handbook compiled by Esagil-kin-apli.",
             "Gula / Ninkarrak: Mesopotamian goddess of healing and physicians, accompanied by her sacred dog.",
-            "⚠️ Medical Disclaimer: Always consult licensed medical doctors (the modern Asû) for any health condition."
+            "Medical Disclaimer: Always consult licensed medical doctors (the modern Asû) for any health condition."
           ],
           "sv": [
             "Asû (Empirisk Läkare): Specialist på fysisk sårvård, förband, honung, sesamolja och läkeväxter.",
             "Āšipu / Mašmaššu (Helhetsrådgivare): Specialist på livsmod, försoning och hemmets harmoni.",
             "Sakikkû (Diagnostisk Serie): Esagil-kin-aplis verk i 40 lertavlor.",
             "Gula / Ninkarrak: Mesopotamiens läkegudinna, avbildad med sin trogna hund.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Vänd dig alltid i första hand till modern sjukvård (vår tids Asû) vid ohälsa."
+            "Medicinsk Ansvarsfriskrivning: Vänd dig alltid i första hand till modern sjukvård (vår tids Asû) vid ohälsa."
           ]
         },
         "practice": {
@@ -9277,7 +9277,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Kaya Tuzu ve Sirke: Eşik ve yüzey temizliğinde durgunluğu çözen iki temel doğal arındırıcı.",
             "Biberiye ve Defne: Ocak başında ve kapı girişinde zihinsel berraklığı ve hane huzurunu koruyan iki Akdeniz bitkisi.",
             "Dövme Demir: Geleneksel folklor ve ocak kültüründe toprağın ağırlığını ve sınır korumasını temsil eden element.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
             "Infusion (Steeping): Pouring hot water over leaves and flowers in a covered vessel for 7–10 minutes to retain volatile oils.",
@@ -9286,7 +9286,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Rock Salt & Vinegar: The two classic household purifiers for threshold and surface clearing.",
             "Rosemary & Bay Laurel: Mediterranean hearth plants guarding mental clarity and domestic peace.",
             "Wrought Iron: Traditional folk emblem of grounded weight and protective boundary at the lintel.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
             "Infusion (Örtte under lock): Hett vatten över blad och blommor i täckt kärl under 7–10 minuter för att bevara eteriska oljor.",
@@ -9295,7 +9295,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Bergsalt & Vinäger: De två klassiska reningsmedlen för tröskel och hem.",
             "Rosmarin & Lagerblad: Medelhavstraditionens härdväxter för klarhet och husfrid.",
             "Smidesjärn: Traditionellt folkligt tecken för jordad tyngd och gränsskydd vid dörrposten.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -9431,7 +9431,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Biberiye (Rosmarinus officinalis · Rosemary): Rozmarinik asit zengini ‘deniz şebnemi’; zihni berraklaştırır, hafızayı güçlendirir ve kapı eşiğinde koruyucu kalkan kurar.",
             "Civanperçemi (Achillea millefolium · Yarrow): Adını Akhilleus’tan alan ‘bin yapraklı’ yara otu; kan durdurucu, terletici ve kişisel sınırları sağlamlaştırıcı kır bitkisi.",
             "Kara Mürver (Sambucus nigra · Elder): Avrupa ve İskandinav folklorunda ‘Mürver Ana’ (Hyldemoer) olarak saygı gören, çiçeği ve meyvesi kış şifası olan eşik ağacı.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
             "Mugwort (Artemisia vulgaris): The ancient traveler's and threshold herb rich in cineole; used in foot baths, smoke bundles, and dream pillows.",
@@ -9440,7 +9440,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Rosemary (Rosmarinus officinalis): 'Dew of the Sea' rich in rosmarinic acid; sharpens memory, clarifies study spaces, and guards the household threshold.",
             "Yarrow (Achillea millefolium): Named for Achilles, the 'thousand-leaved' woundwort used since antiquity to staunch bleeding and fortify personal boundaries.",
             "Black Elder (Sambucus nigra): Revered in Nordic and European folklore as the 'Elder Mother' (Hyldemoer); a guardian threshold tree whose blossoms and berries heal in winter.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
             "Gråbo (Artemisia vulgaris · Mugwort): Den uråldriga vandrar- och tröskelörten; använd i fotbad, rökelseknippen och drömkuddar.",
@@ -9449,7 +9449,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Rosmarin (Rosmarinus officinalis): 'Havets dagg' rik på rosmarinsyra; skärper minnet, renar luften och vaktar hemmets tröskel.",
             "Röllika (Achillea millefolium): 'Tusenbladig' sårläkares ört som sedan antiken använts för att stilla blod och stärka gränser.",
             "Fläder (Sambucus nigra): Vördad i nordisk folktro som 'Hyldemoer' (Flädermor); ett beskyddande gårdsträd vars blommor och bär ger läkedom under vintern.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -9584,7 +9584,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Çam Sakızı (Colophonium): Orman reçinesi; canlılık, dayanıklılık ve kış arındırması.",
             "Toros Sediri (Cedrus libani): Sümer’den Anadolu’ya uzanan sarsılmaz merkez ve koruma ağacı.",
             "Defne (Laurus nobilis): Antakya/Daphne’nin kadim ağacı; berrak görü, odak ve zafer çelengi.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
             "Frankincense (Boswellia sacra): Golden tear resin; mental clarity, deepened breath, and elevated focus.",
@@ -9593,7 +9593,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Pine Pitch (Colophonium): Forest resin; vitality, resilience, and winter purification.",
             "Taurus Cedar (Cedrus libani): Enduring sanctuary wood celebrated from Sumerian tablets to Anatolia.",
             "Bay Laurel (Laurus nobilis): Sacred tree of ancient Daphne (Antioch); clear sight and focused will.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
             "Olibanum (Boswellia sacra): Gyllene tårar av harts; klarhet, djup andedräkt och höjt fokus.",
@@ -9602,7 +9602,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Tallkåda (Colophonium): Skogsharts; livskraft, uthållighet och vinterrening.",
             "Taurusceder (Cedrus libani): Heligt träslag omtalat från sumeriska tavlor till Anatolien.",
             "Lager (Laurus nobilis): Det heliga trädet från antika Daphne (Antiochia); klar syn och fokus.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -9738,7 +9738,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Su (Batı · Soğuk ve Nemli): Kaynak suyu ve çiçekler; sezgi, duygusal akış, hafıza ve şifa.",
             "Büyüyen Ay (Hilal → Dolunay): Özsuyun yapraklara yükseldiği, kurma ve büyütme evresi.",
             "Küçülen Ay (Dolunay → Karanlık Ay): Özsuyun köklere indiği, budama, sadeleşme ve arınma evresi.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
             "Earth (North · Cold & Dry): Rock salt, stone, and roots; physical stability, patience, and form.",
@@ -9747,7 +9747,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Water (West · Cold & Moist): Spring water and blossoms; intuition, memory, emotional flow, and healing.",
             "Waxing Moon (Crescent → Full): Rising sap; the phase for building, planting, and gathering aerial herbs.",
             "Waning Moon (Full → Dark): Descending sap; the phase for pruning, root harvest, and clearing.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
             "Jord (Norr · Kallt & Torrt): Bergsalt, sten och rötter; fysisk stadga, tålamod och form.",
@@ -9756,7 +9756,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Vatten (Väster · Kallt & Fuktigt): Källvatten och blommor; intuition, minne, flöde och läkedom.",
             "Tilltagande Måne (Skära → Full): Stigande sav; tid för uppbyggnad och skörd av blad och blommor.",
             "Avtagande Måne (Full → Mörk): Sjunkande sav; tid för beskärning, rotskörd och rening.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -9898,7 +9898,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Oneiromanti (Rüya Kaydı): Uyandığın ilk üç dakika içinde rüyadaki temel sembolleri yorumsuz yazma disiplini.",
             "Ayevî Saat (Alacakaranlık): Güneş battıktan hemen sonraki veya şafaktan hemen önceki en dingin gözlem vakti.",
             "Suyu Toprağa Dökmek: Gözlem bittikten sonra kasedeki suyu lavaboya değil, bir saksıya veya ağacın dibine dökme geleneği.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
             "Lecanomancy (Water Gazing): Quieting the mind by gazing softly into spring water held in a dark bowl.",
@@ -9907,7 +9907,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Oneiromancy (Dream Ledger): Recording core dream symbols within the first three minutes of waking without premature analysis.",
             "Twilight Threshold: The quietest hours just after sunset or before dawn favored for still observation.",
             "Returning Water to Earth: Pouring the observation water at the base of a living plant or tree when finished.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
             "Lekanomanti (Vattenbetraktande): Att stilla sinnet genom att se mjukt ned i källvatten i en mörk skål.",
@@ -9916,7 +9916,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Oneiromanti (Drömdagbok): Att anteckna drömmens grundsymboler under de första minuterna efter uppvaknandet.",
             "Skymningströskeln: De stilla timmarna strax efter solnedgång eller före gryning.",
             "Att Återge Vattnet till Jorden: Att hälla ut vattnet vid roten av ett träd eller en krukväxt efter avslutat arbete.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -10052,7 +10052,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Ardıç · Defne · Kaya Tuzu: Hane ve yolculuk korumasında kullanılan en eski üçlü karışım.",
             "İrade Etiği: Başkasının iradesine dokunmama, yalnızca kendi merkezini ve sınırını koruma yasası.",
             "Toprağa İade: Görevini tamamlayan tüm doğal malzemeleri çöpe atmayıp toprağa geri verme disiplini.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
             "Nodus (Threefold Knot): Anchoring breath and resolve along a natural wool or linen cord.",
@@ -10061,7 +10061,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Juniper · Bay · Rock Salt: The classic triad for threshold and travel protection.",
             "Ethic of Free Will: The law of never encroaching upon another's will, tending only one's own center.",
             "Return to the Soil: Burying spent herbs and natural materials cleanly at the roots of a tree.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
             "Nodus (Trefaldig Knut): Att förankra andedräkt och beslut längs ett snöre av ull eller lin.",
@@ -10070,7 +10070,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "En · Lager · Bergsalt: Den klassiska triaden för tröskel- och färdskydd.",
             "Den Fria Viljans Etik: Lagen att aldrig ingripa i en annans vilja, utan vårda sitt eget centrum.",
             "Återbördande till Jorden: Att lägga använda örter och naturmaterial tillbaka vid trädets rötter.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -10118,7 +10118,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
       },
       {
         "slug": "cadi-sisesi-ve-muska",
-        "glyph": "🏺",
+        "glyph": "◎",
         "image": "/witchcraft/cadi-sisesi-arkeoloji.jpg",
         "title": {
           "tr": "Arkeolojik Koruma Nesneleri: Cadı Şişesi, Nazar ve Tılsım",
@@ -10201,31 +10201,31 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
         },
         "items": {
           "tr": [
-            "🏺 Bellarmine Cadı Şişesi: 17. yüzyılda ocak taşı altına gömülen, içinde demir çivi ve biberiye bulunan seramik koruma kabı.",
+            "◎ Bellarmine Cadı Şişesi: 17. yüzyılda ocak taşı altına gömülen, içinde demir çivi ve biberiye bulunan seramik koruma kabı.",
             "Bükülmüş Demir Çiviler: Sivri ve haset dolu niyeti yakalayıp toprağa bağlayan apotropaik demir kancalar.",
             "Biberiye ve Gül Dikeni: Şişelerin içine konulan, arındırıcı ve sınır çizici bitkisel koruyucular.",
             "Nazar / Göz Taşı: Kem gözü ve kıskanç bakışı daha eşikteyken kırıp yansıtan mavi cam mühür.",
             "Kurşun ve Balmumu Dökümü: Suda ani soğuyan erimiş madenin şekli üzerinden ağırlığı çözme ve arındırma geleneği.",
             "Eşik Tuz Kavanozu: Modern bir evde kapı girişine konulan kaya tuzu, biberiye ve demir anahtar kavanozu.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
-            "🏺 Bellarmine Witch Bottle: 17th-century stoneware jug buried beneath the hearth with iron nails and rosemary as a household ward.",
+            "◎ Bellarmine Witch Bottle: 17th-century stoneware jug buried beneath the hearth with iron nails and rosemary as a household ward.",
             "Bent Iron Nails: Apotropaic iron hooks designed to snag and ground sharp, envious intent.",
             "Rosemary and Hawthorn Thorns: Botanical guardians placed inside protection vessels to cleanse and hold boundaries.",
             "Nazar / Blue Eye Bead: Blue glass seal that reflects and shatters envious glare at the doorway.",
             "Molybdomancy (Lead/Wax Pouring): Dropping molten metal or wax into cold water to release shock and stagnant weight.",
             "Threshold Salt Jar: A contemporary hearth jar of rock salt, rosemary, and an old iron key placed near the entrance.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
-            "🏺 Bellarmine-häxflaska: 1600-talskrus av stengods nedgrävt under härden med järnspikar och rosmarin som gårdsskydd.",
+            "◎ Bellarmine-häxflaska: 1600-talskrus av stengods nedgrävt under härden med järnspikar och rosmarin som gårdsskydd.",
             "Böjda Järnspikar: Apotropeiska järnkrokar som fångar upp och jordar skarp illvilja.",
             "Rosmarin och HagtornsTaggar: Växtväktare som läggs i skyddskärl för att rena och hålla gränsen.",
             "Nazar / Blå Ögonpärla: Blått glassigill som speglar och bryter avundsjuka blickar vid dörren.",
             "Bly- och Vaxstöpning: Att gjuta smält metall eller bivax i kallt vatten för att lösa upp tyngd och oro.",
             "Tröskelns Saltburk: En enkel glasburk med bergsalt, rosmarin och en gammal järnnyckel vid hemmets ingång.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -10272,7 +10272,7 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
       },
       {
         "slug": "bilge-kadinlar-ve-sifacilar",
-        "glyph": "📜",
+        "glyph": "✦",
         "image": "/witchcraft/bilge-kadinlar-ve-sifacilar.jpg",
         "title": {
           "tr": "Tarihte Kır Şifacıları: Cunning Folk, Läkebok ve Ocaklı Kadınlar",
@@ -10355,31 +10355,31 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
         },
         "items": {
           "tr": [
-            "📜 Läkebok / Şifa Defteri: Kuşaktan kuşağa aktarılan bitki reçeteleri, merhem ölçüleri ve mevsim kayıtları.",
+            "✦ Läkebok / Şifa Defteri: Kuşaktan kuşağa aktarılan bitki reçeteleri, merhem ölçüleri ve mevsim kayıtları.",
             "Kloka Gummor (İskandinavya): Kuzey köylerinin bitki, doğum, sargı ve eşik koruması bilen bilge kadınları.",
             "Cunning Folk (Britanya): Radyestezi, şifalı otlar ve koruyucu tılsımlarla halka hizmet eden kırsal uzmanlar.",
             "Benandanti (Kuzey İtalya): Mevsim dönümlerinde rezene dalıyla köyün bereketini koruyan ‘İyi Yürüyenler’.",
             "Ocaklı ve El Verme (Anadolu): Şifa ve aktar bilgisinin usta-çırak ahlakıyla ocaktan ocağa aktarılması.",
             "Herbaryum (Kurutulmuş Bitki Atlası): Bitkileri toplandığı yer, tarih ve etkiyle deftere yapıştırarak tanıma disiplini.",
-            "⚠️ Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
+            "Tıbbi Uyarı: Bitkisel, tütsü ve geleneksel şifa bilgileri yalnızca kültürel/tarihsel amaçlıdır; tıbbi teşhis ve tedavi yerine geçmez."
           ],
           "en": [
-            "📜 Läkebok / Receipt Book: Handwritten family notebook of herbal remedies, salve ratios, and seasonal notes.",
+            "✦ Läkebok / Receipt Book: Handwritten family notebook of herbal remedies, salve ratios, and seasonal notes.",
             "Kloka Gummor (Scandinavia): The 'Wise Women' of Nordic parishes skilled in herbs, midwifery, and household wards.",
             "Cunning Folk (Britain): Rural practitioners serving villages through herbalism, dowsing, and protective charms.",
             "Benandanti (Northern Italy): The 'Good Walkers' born with the caul who guarded the harvest at the seasonal turns.",
             "Ocaklı & El Verme (Anatolia): Hearth-lineages transmitting herbal and healing craft from master to apprentice.",
             "Herbarium (Pressed Plant Atlas): The discipline of pressing, labeling, and studying local flora by date and habitat.",
-            "⚠️ Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
+            "Medical Disclaimer: Herbal, incense, and traditional healing lore is for cultural/historical study only and never replaces medical diagnosis or care."
           ],
           "sv": [
-            "📜 Läkebok / Receptbok: Handskriven familjebok med örtrecept, salvproportioner och årstidsanteckningar.",
+            "✦ Läkebok / Receptbok: Handskriven familjebok med örtrecept, salvproportioner och årstidsanteckningar.",
             "Kloka Gummor (Skandinavien): Nordiska bygders läkekunniga kvinnor inom örter, förlossning och gårdsskydd.",
             "Cunning Folk (Storbritannien): Landsbygdens utövare inom örtlära, slagruta och skyddande amuletter.",
             "Benandanti (Norra Italien): 'De goda vandrarna' som värnade skörden vid årstidernas vändpunkter.",
             "Ocaklı & El Verme (Anatolien): Härdlinjer där läkekonst och örtkunskap förs vidare från mästare till lärling.",
             "Herbarium (Växtatlas): Disciplinen att pressa, namnge och studera lokala växter efter växtplats och tid.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
+            "Medicinsk Ansvarsfriskrivning: Ört-, rökelse- och läketraditioner är endast för kulturhistoriskt studium och ersätter aldrig medicinsk vård."
           ]
         },
         "practice": {
@@ -10448,19 +10448,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "MS 1000 yılı civarında Eski İngilizce (Anglo-Sakson) dilinde kaleme alınmış olan **Lacnunga** (Harley MS 585) tıp ve bitki yazması, Avrupa ‘Yeşil Ahit’ geleneğinin en değerli tarihsel hazinelerinden birini barındırır: **Nigun Wyrta Galdor** (*Dokuz Otun Şarkısı / Nine Herbs Charm*). Metinde Woden’ın (Odin’in) dokuz zafer dalı (*wuldortanas*) ile dokuz şifalı bitkinin gücü bir arada anılır.",
             "Şiir birinci bitki olan **Muggwyrt** (**Yabani Pelin / Mugwort** — *Artemisia vulgaris*) ile başlar: *‘Hatırla Pelin, neyi bildirdiğini... Sen yolların en yaşlısısın!’* İkinci bitki ise tekerleklerin ve ayakların altında ezildiği halde asla kırılmayıp yeniden doğrulan **Wegbrade** (**Sinir Otu / Plantain** — *Plantago major*) bitkisidir: *‘Üzerinden arabalar geçti, kadınlar geçti, gelinler geçti, boğalar soludu; yine de sen hepsine direndin!’*",
             "Listeyi **Stime** (Su Teresi), **Attorlaðe** (Zehirkesen), **Mægðe** (**Alman Papatyası** — *Matricaria chamomilla*), **Wergulu** (**Isırgan Otu** — *Urtica dioica*), **Wudu-sur-æppel** (**Yaban Elması**), **Fille** (**Kekik** — *Thymus*) ve **Finule** (**Rezene** — *Foeniculum vulgare*) tamamlar.",
-            "⚠️ Tıbbi Uyarı: *Lacnunga* el yazmasındaki ‘Dokuz Kutsal Ot’ tarihsel bir etnobotanik ve edebiyat metnidir. Özellikle **Yabani Pelin (*Artemisia vulgaris*) tujon içerir ve hamilelikte kesinlikle kullanılmamalıdır**; papatya ve rezene ise papatyagiller (*Asteraceae*) veya maydanozgiller (*Apiaceae*) alerjisi olanlarda reaksiyon yapabilir. Hiçbir bitki modern tıbbi teşhis ve tedavinin yerine geçmez."
+            "Tıbbi Uyarı: *Lacnunga* el yazmasındaki ‘Dokuz Kutsal Ot’ tarihsel bir etnobotanik ve edebiyat metnidir. Özellikle **Yabani Pelin (*Artemisia vulgaris*) tujon içerir ve hamilelikte kesinlikle kullanılmamalıdır**; papatya ve rezene ise papatyagiller (*Asteraceae*) veya maydanozgiller (*Apiaceae*) alerjisi olanlarda reaksiyon yapabilir. Hiçbir bitki modern tıbbi teşhis ve tedavinin yerine geçmez."
           ],
           "en": [
             "Inscribed around 1000 CE in Old English within the **Lacnunga** manuscript (Harley MS 585), the **Nigun Wyrta Galdor** (*Nine Herbs Charm*) stands as a foundational monument of Northern European green lore—linking botanical observation with the nine 'glory-twigs' (*wuldortanas*) of Woden (Odin).",
             "The poem opens by addressing **Muggwyrt** (**Mugwort** — *Artemisia vulgaris*): *'Remember, Mugwort, what you made known... oldest of worts!'* Second comes **Wegbrade** (**Waybread / Broadleaf Plantain** — *Plantago major*), praised for its unbreakable resilience along rutted tracks: *'Chariots rolled over you, queens rode over you, brides stepped upon you, bulls snorted over you—yet you withstood them all!'*",
             "Completing the nine are **Stime** (Watercress), **Attorlaðe** (Betony/Cockspur), **Mægðe** (**Chamomile** — *Matricaria chamomilla*), **Wergulu** (**Stinging Nettle** — *Urtica dioica*), **Wudu-sur-æppel** (**Crab Apple**), **Fille** (**Thyme** — *Thymus*), and **Finule** (**Fennel** — *Foeniculum vulgare*).",
-            "⚠️ Medical Disclaimer: The *Nine Herbs Charm* is a historical ethnobotanical text, not a medical prescription. **Mugwort (*Artemisia vulgaris*) contains thujone and must never be used during pregnancy or with seizure disorders**; chamomile and fennel may trigger allergic reactions in sensitive individuals. Always consult a physician for medical treatment."
+            "Medical Disclaimer: The *Nine Herbs Charm* is a historical ethnobotanical text, not a medical prescription. **Mugwort (*Artemisia vulgaris*) contains thujone and must never be used during pregnancy or with seizure disorders**; chamomile and fennel may trigger allergic reactions in sensitive individuals. Always consult a physician for medical treatment."
           ],
           "sv": [
             "Nedtecknad omkring år 1000 på fornengelska i handskriften **Lacnunga** (Harley MS 585) utgör **Nigun Wyrta Galdor** (*De Nio Örternas Sång*) ett unikt kulturhistoriskt dokument där nio väg- och trädgårdsörter besjungs sida vid sida med Wodens (Odens) nio runkvistar (*wuldortanas*).",
             "Dikten inleds med en hälsning till **Muggwyrt** (**Gråbo** — *Artemisia vulgaris*): *'Minns, Gråbo, vad du kungjorde... du äldsta av örter!'* Därefter tilltalas **Wegbrade** (**Groblad** — *Plantago major*), som växer mitt på hårdtrampade stigar: *'Vagnar rullade över dig, kvinnor red över dig, tjurar frustade över dig—ändå stod du emot allt!'*",
             "De nio fullbordas av **Stime** (Källfräne), **Attorlaðe** (Humlesuga), **Mægðe** (**Kamomill** — *Matricaria chamomilla*), **Wergulu** (**Brännässla** — *Urtica dioica*), **Wudu-sur-æppel** (**Vildapel**), **Fille** (**Timjan** — *Thymus*) och **Finule** (**Fänkål** — *Foeniculum vulgare*).",
-            "⚠️ Medicinsk Ansvarsfriskrivning: *De Nio Örternas Sång* är en kulturhistorisk och etnobotanisk text, inte medicinsk rådgivning. **Gråbo (*Artemisia vulgaris*) innehåller tujon och får aldrig användas under graviditet eller vid epilepsi.** Rådgör alltid med läkare vid sjukdom."
+            "Medicinsk Ansvarsfriskrivning: *De Nio Örternas Sång* är en kulturhistorisk och etnobotanisk text, inte medicinsk rådgivning. **Gråbo (*Artemisia vulgaris*) innehåller tujon och får aldrig användas under graviditet eller vid epilepsi.** Rådgör alltid med läkare vid sjukdom."
           ]
         },
         "chapters": {
@@ -10497,21 +10497,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
         },
         "items": {
           "tr": [
-            "⚠️ Tıbbi Uyarı: Pelin otu (*Artemisia*) hamilelerde ve epilepsi hastalarında kontrendikedir; bitkisel bilgiler tıbbi tavsiye değildir.",
+            "Tıbbi Uyarı: Pelin otu (*Artemisia*) hamilelerde ve epilepsi hastalarında kontrendikedir; bitkisel bilgiler tıbbi tavsiye değildir.",
             "Muggwyrt (Yabani Pelin · *Artemisia vulgaris*): ‘Otların en yaşlısı’ olarak selamlanan yol bekçisi.",
             "Wegbrade (Sinir Otu · *Plantago major*): Tekerleklerin altında ezilse de yeniden doğrulan direnç bitkisi.",
             "Mægðe & Wergulu (Papatya ve Isırgan): Sakinleştirici çiçek ve demirce zengin bahar yaprağı.",
             "Fille & Finule (Kekik ve Rezene): Bilge Rab’bin bahçesinden insanlığa hediye sayılan iki kokulu ot."
           ],
           "en": [
-            "⚠️ Medical Disclaimer: Mugwort (*Artemisia*) is contraindicated in pregnancy; historical herbal texts do not replace modern medical care.",
+            "Medical Disclaimer: Mugwort (*Artemisia*) is contraindicated in pregnancy; historical herbal texts do not replace modern medical care.",
             "Muggwyrt (Mugwort · *Artemisia vulgaris*): Saluted as 'oldest of worts' and guardian of the wayside.",
             "Wegbrade (Plantain · *Plantago major*): The 'Mother of Worts' that withstands the passing wheel.",
             "Mægðe & Wergulu (Chamomile & Nettle): Gentle blossom and mineral-rich spring green.",
             "Fille & Finule (Thyme & Fennel): Aromatic herbs of the kitchen hearth and monastic garden."
           ],
           "sv": [
-            "⚠️ Medicinsk Ansvarsfriskrivning: Gråbo (*Artemisia*) ska aldrig intas vid graviditet; historiska örttexter ersätter inte sjukvård.",
+            "Medicinsk Ansvarsfriskrivning: Gråbo (*Artemisia*) ska aldrig intas vid graviditet; historiska örttexter ersätter inte sjukvård.",
             "Muggwyrt (Gråbo · *Artemisia vulgaris*): Hälsad som 'äldst av örter' vid vägkanten.",
             "Wegbrade (Groblad · *Plantago major*): Den tåliga stigväxt som reser sig efter varje vagnshjul.",
             "Mægðe & Wergulu (Kamomill & Nässla): Mild blomma och järnrik vårväxt.",
@@ -10579,19 +10579,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
         },
         "paragraphs": {
           "tr": [
-            "⚠️ **ÖNCELİKLİ TIBBİ VE YASAL UYARI:** Bu odada adı geçen **Güzelavratotu (*Atropa belladonna*), Siyah Banotu (*Hyoscyamus niger*), Adamotu (*Mandragora officinarum*), Tatula (*Datura stramonium*), Kurtboğan (*Aconitum*) ve Baldıran (*Conium maculatum*)** bitkileri yüksek oranda **atropin, skopolamin, hiyosiyamin ve akonitin** gibi **ÖLÜMCÜL NÖROTOKSİK VE KARDİYOTOKSİK ALKALOİDLER** içerir. Bu bitkilerin yenmesi, çayı, tütsüsü veya **cilde merhem olarak sürülmesi** solunum felci, deliryum, kalp durması ve **ölümle** sonuçlanır. Bu oda yalnızca **tarihsel farmakoloji, antropoloji ve doğada zehirli bitkileri tanıyıp uzak durma (toksikoloji okuryazarlığı)** amacıyla yazılmıştır!",
+            "**ÖNCELİKLİ TIBBİ VE YASAL UYARI:** Bu odada adı geçen **Güzelavratotu (*Atropa belladonna*), Siyah Banotu (*Hyoscyamus niger*), Adamotu (*Mandragora officinarum*), Tatula (*Datura stramonium*), Kurtboğan (*Aconitum*) ve Baldıran (*Conium maculatum*)** bitkileri yüksek oranda **atropin, skopolamin, hiyosiyamin ve akonitin** gibi **ÖLÜMCÜL NÖROTOKSİK VE KARDİYOTOKSİK ALKALOİDLER** içerir. Bu bitkilerin yenmesi, çayı, tütsüsü veya **cilde merhem olarak sürülmesi** solunum felci, deliryum, kalp durması ve **ölümle** sonuçlanır. Bu oda yalnızca **tarihsel farmakoloji, antropoloji ve doğada zehirli bitkileri tanıyıp uzak durma (toksikoloji okuryazarlığı)** amacıyla yazılmıştır!",
             "16. yüzyılda İtalyan hekim **Giambattista della Porta** (*Magia Naturalis*, 1558) ve Johann Weyer, engizisyon mahkemelerinde ‘gece süpürgeyle uçtuklarını’ iddia eden bazı köylülerin aslında *Solanaceae* (Patlıcangiller) familyasından bitkiler içeren tehlikeli yağlar süründüklerini ve bu bitkilerdeki **skopolamin ile atropinin** deriden emilerek ağır bir deliryum, taşikardi ve ‘havada uçma halüsinasyonu’ yarattığını bilimsel olarak açıklamıştır.",
             "Paracelsus’un ünlü *‘Her şey zehirdir; zehir ile ilacı ayıran yalnızca dozdur’* sözü modern farmakolojinin temelini atmıştır; ancak tropan alkaloidli gece bitkilerinde etkili doz ile **ölümcül doz birbirine o kadar yakındır ki**, modern tıp bile bu maddeleri ancak laboratuvarda saflaştırılmış mikrogram ölçeklerinde (örneğin göz damlası veya ameliyat öncesi ilaç olarak) kullanır.",
             "Gerçek ‘Yeşil Ahit’ ve Ocak bilgeliği, tehlikeli olanla flört etmek değil; doğadaki zehirli bitkileri botanik olarak kusursuz tanıyıp çocukları, hayvanları ve ev halkını onlardan korumaktır."
           ],
           "en": [
-            "⚠️ **CRITICAL MEDICAL & TOXICOLOGICAL WARNING:** The plants discussed historically in this room—**Deadly Nightshade (*Atropa belladonna*), Black Henbane (*Hyoscyamus niger*), Mandrake (*Mandragora officinarum*), Thornapple (*Datura stramonium*), Monkshood (*Aconitum*), and Hemlock (*Conium maculatum*)**—contain **LETHAL NEUROTOXIC AND CARDIOTOXIC ALKALOIDS** (atropine, scopolamine, hyoscyamine, aconitine). Ingesting, burning, or **applying these plants to the skin** causes respiratory paralysis, severe delirium, cardiac arrest, and **death**. This room is presented **exclusively for historical pharmacology, anthropology, and field identification to avoid poisoning**!",
+            "**CRITICAL MEDICAL & TOXICOLOGICAL WARNING:** The plants discussed historically in this room—**Deadly Nightshade (*Atropa belladonna*), Black Henbane (*Hyoscyamus niger*), Mandrake (*Mandragora officinarum*), Thornapple (*Datura stramonium*), Monkshood (*Aconitum*), and Hemlock (*Conium maculatum*)**—contain **LETHAL NEUROTOXIC AND CARDIOTOXIC ALKALOIDS** (atropine, scopolamine, hyoscyamine, aconitine). Ingesting, burning, or **applying these plants to the skin** causes respiratory paralysis, severe delirium, cardiac arrest, and **death**. This room is presented **exclusively for historical pharmacology, anthropology, and field identification to avoid poisoning**!",
             "In the 16th century, Renaissance physicians **Giambattista della Porta** (*Magia Naturalis*, 1558) and **Johann Weyer** demonstrated that confessions of 'flying through the night air' during the witch trials were not physical flight, but toxic delirium induced by transdermal absorption of *Solanaceae* tropane alkaloids (**scopolamine and atropine**).",
             "While modern hospital medicine isolates microscopic, laboratory-measured derivatives of atropine or scopolamine under strict clinical monitoring, in raw plants the margin between delirium and fatal poisoning is razor-thin.",
             "True Green Craft and hearth wisdom never romanticize poison; the first duty of an herbalist is toxicological literacy—identifying poisonous flora in the wild so that children, animals, and households remain completely safe."
           ],
           "sv": [
-            "⚠️ **KRITISK MEDICINSK OCH TOXIKOLOGISK VARNING:** De växter som behandlas historiskt i detta rum—**Belladonna (*Atropa belladonna*), Bolmört (*Hyoscyamus niger*), Alruna (*Mandragora officinarum*), Spikklubba (*Datura stramonium*), Stormhatt (*Aconitum*) och Odört (*Conium maculatum*)**—innehåller **DÖDLIGT GIFTIGA NEUROTOXINER OCH HJÄRTGIFTER** (atropin, skopolamin, hyoscyamin, akonitin). Att förtära, röka eller **stryka dessa växter på huden** leder till andningsförlamning, svårt delirium, hjärtstillestånd och **döden**. Detta rum är uteslutande avsett för **kulturhistoria och botanisk säkerhetskunskap så att man i naturen kan känna igen och undvika giftväxter**!",
+            "**KRITISK MEDICINSK OCH TOXIKOLOGISK VARNING:** De växter som behandlas historiskt i detta rum—**Belladonna (*Atropa belladonna*), Bolmört (*Hyoscyamus niger*), Alruna (*Mandragora officinarum*), Spikklubba (*Datura stramonium*), Stormhatt (*Aconitum*) och Odört (*Conium maculatum*)**—innehåller **DÖDLIGT GIFTIGA NEUROTOXINER OCH HJÄRTGIFTER** (atropin, skopolamin, hyoscyamin, akonitin). Att förtära, röka eller **stryka dessa växter på huden** leder till andningsförlamning, svårt delirium, hjärtstillestånd och **döden**. Detta rum är uteslutande avsett för **kulturhistoria och botanisk säkerhetskunskap så att man i naturen kan känna igen och undvika giftväxter**!",
             "Redan på 1500-talet visade renässansläkarna **Giambattista della Porta** (*Magia Naturalis*, 1558) och **Johann Weyer** att berättelserna om 'nattliga luftfärder' under häxprocesserna berodde på svår förgiftning och hallucinationer orsakade av tropanalkaloider (**skopolamin och atropin**) ur nattskatteväxter.",
             "I modern sjukhusvård kan renframställt atropin användas i mikroskopiska doser under läkarkontroll, men i vilda växter ligger gränsen mellan påverkan och dödlig förgiftning extremt nära varandra.",
             "Sann örtkunskap romantiserar aldrig gift; den läkekunniges första plikt är att känna igen farliga växter i markerna för att skydda människor och djur."
@@ -10631,19 +10631,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
         },
         "items": {
           "tr": [
-            "⚠️ KESİN TIBBİ UYARI: *Atropa belladonna*, *Hyoscyamus*, *Datura*, *Mandragora* ve *Aconitum* ölümcül derecede zehirlidir; dahilen veya haricen (cilde sürülerek) ASLA kullanılmaz!",
+            "KESİN TIBBİ UYARI: *Atropa belladonna*, *Hyoscyamus*, *Datura*, *Mandragora* ve *Aconitum* ölümcül derecede zehirlidir; dahilen veya haricen (cilde sürülerek) ASLA kullanılmaz!",
             "Tropan Alkaloidleri (Atropin & Skopolamin): Tarihsel ‘uçma’ sanrılarına ve ölümcül zehirlenmelere yol açan kimyasal bileşikler.",
             "Giambattista della Porta & Johann Weyer: 16. yüzyılda cadı mahkemelerindeki sanrıları farmakolojik olarak açıklayan Rönesans bilginleri.",
             "Güvenli Alternatif (Rüya Otu): Tehlikeli toksinler yerine yastık kenarında yalnızca kokusu kullanılan zararsız **Lavanta** (*Lavandula*) veya **Melisa** (*Melissa officinalis*)."
           ],
           "en": [
-            "⚠️ STRICT MEDICAL WARNING: *Atropa belladonna*, *Hyoscyamus*, *Datura*, *Mandragora*, and *Aconitum* are deadly poisons; NEVER ingest, burn, or apply them to skin!",
+            "STRICT MEDICAL WARNING: *Atropa belladonna*, *Hyoscyamus*, *Datura*, *Mandragora*, and *Aconitum* are deadly poisons; NEVER ingest, burn, or apply them to skin!",
             "Tropane Alkaloids (Atropine & Scopolamine): Potent anticholinergic compounds responsible for historical delirium and fatal toxicity.",
             "Giambattista della Porta & Johann Weyer: 16th-century physicians who offered pharmacological explanations during the European witch trials.",
             "Safe Nocturnal Alternative: Using gentle, non-toxic **Lavender** (*Lavandula*) or **Lemon Balm** (*Melissa officinalis*) in a bedside scent sachet."
           ],
           "sv": [
-            "⚠️ ABSOLUT MEDICINSK VARNING: *Atropa belladonna*, *Hyoscyamus* (Bolmört), *Datura*, *Mandragora* och *Aconitum* (Stormhatt) är dödligt giftiga och får ALDRIG användas invärtes eller utvärtes!",
+            "ABSOLUT MEDICINSK VARNING: *Atropa belladonna*, *Hyoscyamus* (Bolmört), *Datura*, *Mandragora* och *Aconitum* (Stormhatt) är dödligt giftiga och får ALDRIG användas invärtes eller utvärtes!",
             "Tropanalkaloider (Atropin & Skopolamin): De ämnen som orsakade historiska förgiftningstillstånd.",
             "Giambattista della Porta & Johann Weyer: 1500-talsläkare som gav medicinska förklaringar under häxprocessernas tid.",
             "Säkert Kvällsalternativ: En doftpåse med mild, helt ofarlig **Lavendel** (*Lavandula*) och **Citronmeliss** (*Melissa officinalis*) vid huvudkudden."
@@ -10712,19 +10712,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Kuzey Avrupa ve Anadolu halk geleneğinde evin en kutsal sunağı gizli bir mahzen değil, **mutfak ocağıdır**. Çünkü insanın ağzından içeri giren her lokma doğrudan kanına, nefesine ve düşüncesine dönüşür. Bir yemeği öfkeyle ve aceleyle pişirmek ile şükranla ve dikkatle pişirmek arasındaki farkı her sofra hisseder.",
             "Ocak simyasının üç ölümsüz maddesi vardır: **Ekmek (Tahıl ve Ekşi Maya)**, **Tuz** ve **Bal**. Ekşi maya, havadaki ve undaki canlı mikroorganizmaların suyla uyanmasıdır; eskiden köylerde nesilden nesile aktarılan ana maya (*Mother Dough*) tıpkı sönmeyen ocak ateşi gibi korunur ve hamurun üzerine pişmeden önce bereket için bir artı/rünsel mühür çizilirdi.",
             "Yeni bir eve taşınıldığında içeriye ilk olarak **Ekmek ve Tuz** götürülür: Ekmek evin asla aç kalmamasını, tuz ise bozulmayan sadakati ve korunmayı simgeler. Üçüncü madde olan **Bal** ise binlerce yıl bozulmadan kalabilen tek doğal gıdadır; güneşin çiçeklerde yoğunlaşmış sıvı altınıdır.",
-            "⚠️ Tıbbi Uyarı: Mutfak otları (biberiye, kekik, adaçayı, defne) yemeklik ölçülerde güvenlidir; ancak **1 yaşından küçük bebeklere botulizm riski nedeniyle kesinlikle bal verilmemeli**, hipertansiyon/böbrek hastalarında tuz kısıtlamasına ve çölyak/diyabet hastalarında tıbbi diyet kurallarına titizlikle uyulmalıdır."
+            "Tıbbi Uyarı: Mutfak otları (biberiye, kekik, adaçayı, defne) yemeklik ölçülerde güvenlidir; ancak **1 yaşından küçük bebeklere botulizm riski nedeniyle kesinlikle bal verilmemeli**, hipertansiyon/böbrek hastalarında tuz kısıtlamasına ve çölyak/diyabet hastalarında tıbbi diyet kurallarına titizlikle uyulmalıdır."
           ],
           "en": [
             "Across Northern European and Anatolian folk traditions, the most sacred altar of the house is the **kitchen hearth**. Every morsel prepared at the stove becomes human blood, breath, and thought; every household feels the difference between a meal thrown together in anger and bread baked in quiet gratitude.",
             "Three substances stand as pillars of hearth alchemy: **Bread (Grain and Living Sourdough)**, **Salt**, and **Honey**. Traditional sourdough starter (*Mother Dough*) was tended across generations like a perpetual flame, and before a loaf entered the oven, a cross or protective mark was scored into its crust so the dough could rise freely.",
             "When crossing the threshold of a new home, the first gifts brought inside are **Bread and Salt**: bread so the house may never know hunger, salt so its peace may never spoil. The third pillar, **Honey**, is the only natural food that remains unspoiled across millennia—liquid sunlight gathered from a thousand blossoms.",
-            "⚠️ Medical Disclaimer: Culinary herbs (rosemary, thyme, sage, bay) are safe in normal food amounts; however, **never give honey to infants under 12 months of age due to the risk of infant botulism**, and always follow medical dietary restrictions for hypertension, diabetes, or food allergies."
+            "Medical Disclaimer: Culinary herbs (rosemary, thyme, sage, bay) are safe in normal food amounts; however, **never give honey to infants under 12 months of age due to the risk of infant botulism**, and always follow medical dietary restrictions for hypertension, diabetes, or food allergies."
           ],
           "sv": [
             "I både nordisk och anatolisk folktradition är hemmets heligaste plats **kökshärden**. Varje tugga som lagas vid spisen förvandlas till kropp, andedräkt och tanke; varje hem känner skillnaden mellan mat som lagats i stress och bröd som bakats i lugn omtanke.",
             "Tre ämnen utgör härdalkemins grundpelare: **Bröd (Säd och Surdeg)**, **Salt** och **Honung**. En levande surdeg vårdades förr i gårdarna från generation till generation likt den eviga härdelden, och innan limpan sattes i ugnen ristades ett skyddstecken i skorpan.",
             "När man flyttar in i ett nytt hem bärs **Bröd och Salt** in allra först: bröd för att huset aldrig ska lida nöd, salt för att tilliten aldrig ska ruttna. Den tredje pelaren, **Honung**, är det enda naturliga livsmedel som kan bevaras i årtusenden—flytande solljus samlat ur sommarens blommor.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Kryddörter i vanlig matlagning är säkra, men **ge aldrig honung till barn under ett års ålder på grund av risken för spädbarnsbotulism**, och följ alltid medicinska kostråd vid allergier, diabetes eller högt blodtryck."
+            "Medicinsk Ansvarsfriskrivning: Kryddörter i vanlig matlagning är säkra, men **ge aldrig honung till barn under ett års ålder på grund av risken för spädbarnsbotulism**, och följ alltid medicinska kostråd vid allergier, diabetes eller högt blodtryck."
           ]
         },
         "chapters": {
@@ -10765,21 +10765,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Bal: Binlerce yıl bozulmayan, güneş enerjisini taşıyan altın nektar.",
             "Tahta Kaşık: Metalin sertliği yerine ağacın sıcaklığıyla kazanı karıştıran ocak asası.",
             "Biberiye, Kekik ve Defne: Mutfak ocağının üç temel koruyucu ve canlandırıcı aromatik bitkisi.",
-            "⚠️ Tıbbi Uyarı: 1 yaş altı bebeklere bal verilmemeli; gıda alerjisi ve kronik hastalıklarda hekim diyetine uyulmalıdır."
+            "Tıbbi Uyarı: 1 yaş altı bebeklere bal verilmemeli; gıda alerjisi ve kronik hastalıklarda hekim diyetine uyulmalıdır."
           ],
           "en": [
             "Bread & Salt: The ancient housewarming seal of nourishment and incorruptible fidelity.",
             "Honey: Imperishable golden nectar carrying the concentrated warmth of summer blossoms.",
             "The Wooden Spoon: The humble hearth-wand that stirs the pot without scratching the vessel.",
             "Rosemary, Thyme & Bay: The classic culinary triad of clarity, warmth, and endurance.",
-            "⚠️ Medical Disclaimer: Never feed honey to infants under 1 year old; adhere to physician-prescribed diets for chronic conditions."
+            "Medical Disclaimer: Never feed honey to infants under 1 year old; adhere to physician-prescribed diets for chronic conditions."
           ],
           "sv": [
             "Bröd & Salt: Det klassiska inflyttningstecknet för näring och beständig trofasthet.",
             "Honung: Oförgänglig gyllene nektar som bär sommarens samlade solkraft.",
             "Träsleven: Härdens enkla stav som rör om i kitteln med träets värme.",
             "Rosmarin, Timjan & Lagerblad: Kökets tre klassiska örter för klarhet och styrka.",
-            "⚠️ Medicinsk Ansvarsfriskrivning: Ge aldrig honung till spädbarn under 1 år; följ alltid läkares kostråd."
+            "Medicinsk Ansvarsfriskrivning: Ge aldrig honung till spädbarn under 1 år; följ alltid läkares kostråd."
           ]
         },
         "practice": {
@@ -11243,17 +11243,17 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
           "tr": [
             "Yüzyıllar boyunca Anadolu’nun ‘Ocaklı’ kadınları ve Kuzey Avrupa’nın ‘Kloka Gummor’ (Bilge Kadınlar) geleneği, yaz güneşinin gücünü kış aylarına saklamak için **‘Maserasyon’ (Yağda Güneş İnfüzyonu)** yöntemini kullanmıştır. Bu yöntemin iki kraliçesi **Aynısefa çiçeği** (*Calendula officinalis*) ve **Sarı Kantaron çiçeğidir** (*Hypericum perforatum* — Kuzey’de Yaz Gündönümü / *Midsommar* otu).",
             "Tamamen kuru (üzerinde hiç su/çiğ kalmamış) çiçekler cam bir kavanoza konur ve üzerini örtecek kadar saf soğuk sıkım zeytinyağı eklenir. Kavanoz 3 ila 4 hafta boyunca sıcak ortamda bekletilip her gün hafifçe çalkalandığında, bitkinin yağda çözünen özleri zeytinyağına geçer (Sarı Kantaron yağa yakut kırmızısı rengini verir). Ardından tülbentle süzülen bu yağ, benmari usulü eritilmiş **saf arı balmumu** ile (**1 ölçü balmumu : 5 ölçü bitkisel yağ** oranında) karıştırılarak kavanoza döküldüğünde geleneksel el/dudak bakım merhemi (*Salve*) ortaya çıkar.",
-            "⚠️ **ÖNEMLİ TIBBİ VE FOTO-TOKSİSİTE UYARISI:** **1.** Sarı Kantaron (*Hypericum perforatum*) yağı cilde sürüldükten sonra **doğrudan güneş ışığına çıkılırsa ciddi güneş yanığı ve cilt lekelerine (foto-toksisite / hiperisin reaksiyonu) yol açar**; yalnızca akşamları kullanılmalıdır. **2.** Sarı Kantaron çayı/ekstresi **antidepresanlar, kan sulandırıcılar ve doğum kontrol ilaçları dahil pek çok tıbbi ilaçla tehlikeli etkileşime girer**. **3.** Ev yapımı yağlarda bitki ıslak bırakılırsa *Clostridium botulinum* veya küf üreyebilir. Açık yaralara, derin yanıklara ve enfeksiyonlara ev yapımı merhem sürülmez; daima hekim ve eczacıya başvurulur!"
+            "**ÖNEMLİ TIBBİ VE FOTO-TOKSİSİTE UYARISI:** **1.** Sarı Kantaron (*Hypericum perforatum*) yağı cilde sürüldükten sonra **doğrudan güneş ışığına çıkılırsa ciddi güneş yanığı ve cilt lekelerine (foto-toksisite / hiperisin reaksiyonu) yol açar**; yalnızca akşamları kullanılmalıdır. **2.** Sarı Kantaron çayı/ekstresi **antidepresanlar, kan sulandırıcılar ve doğum kontrol ilaçları dahil pek çok tıbbi ilaçla tehlikeli etkileşime girer**. **3.** Ev yapımı yağlarda bitki ıslak bırakılırsa *Clostridium botulinum* veya küf üreyebilir. Açık yaralara, derin yanıklara ve enfeksiyonlara ev yapımı merhem sürülmez; daima hekim ve eczacıya başvurulur!"
           ],
           "en": [
             "For centuries, Anatolian hearth-healers and Scandinavian 'Kloka Gummor' (Wise Women) preserved the warmth of summer blossoms for winter care through **Oil Maceration (Solar Infusion)**. Two blossoms stood at the center of this craft: **Calendula / Marigold** (*Calendula officinalis*) and **St. John's Wort** (*Hypericum perforatum*—the classic Nordic Midsummer herb).",
             "Wilted or dried blossoms (completely free of surface moisture) are placed in a clean glass jar and covered fully with cold-pressed olive oil. Left to steep for three to four weeks and shaken daily, the lipid-soluble compounds infuse into the oil. Strained through fine linen and gently warmed in a double boiler (*bain-marie*) with **pure beeswax at a ratio of 1 part beeswax to 5 parts oil**, the liquid cools into a golden traditional salve.",
-            "⚠️ **CRITICAL MEDICAL & PHOTOTOXICITY DISCLAIMER:** **1.** **St. John's Wort (*Hypericum perforatum*) oil is phototoxic**: applying it to skin exposed to sunlight can cause severe blistering sunburn and hyperpigmentation. **2.** Taken internally, St. John's Wort **interacts dangerously with antidepressants (SSRIs), blood thinners, contraceptives, and transplant medications**. **3.** Any moisture trapped in homemade oil infusions can breed mold or *Clostridium botulinum*. Never apply homemade salves to open wounds, burns, or infections; always consult a physician or pharmacist!"
+            "**CRITICAL MEDICAL & PHOTOTOXICITY DISCLAIMER:** **1.** **St. John's Wort (*Hypericum perforatum*) oil is phototoxic**: applying it to skin exposed to sunlight can cause severe blistering sunburn and hyperpigmentation. **2.** Taken internally, St. John's Wort **interacts dangerously with antidepressants (SSRIs), blood thinners, contraceptives, and transplant medications**. **3.** Any moisture trapped in homemade oil infusions can breed mold or *Clostridium botulinum*. Never apply homemade salves to open wounds, burns, or infections; always consult a physician or pharmacist!"
           ],
           "sv": [
             "Genom århundradena har nordiska 'Kloka Gummor' och anatoliska örtkännare bevarat sommarens blomkraft inför vintern genom **Oljemaceration (Örtutdrag i Olja)**. Två blommor har stått i centrum för detta hantverk: **Ringblomma** (*Calendula officinalis*) och **Johannesört** (*Hypericum perforatum*—midsommartidens klassiska solört).",
             "Torkade blommor (helt fria från fukt och dagg) läggs i en ren glasburk och täcks med kallpressad olivolja. Efter tre till fyra veckors dragning silas oljan genom linneduk och smälts varsamt i vattenbad tillsammans med **rent bivax i förhållandet 1 del bivax till 5 delar olja**, varpå den stelnar till en gyllene salva.",
-            "⚠️ **VIKTIG MEDICINSK OCH FOTOTOXISK VARNING:** **1.** **Johannesörtolja (*Hypericum perforatum*) är fototoxisk**: om huden utsätts för solljus efter insmörjning kan svåra brännskadeliknande reaktioner uppstå. **2.** Invärtes bruk av johannesört **påverkar nedbrytningen av många läkemedel (bland annat antidepressiva medel, blodförtunnande och p-piller)**. **3.** Fukt i hemgjorda oljor kan orsaka mögel eller bakterietillväxt. Stryk aldrig hemgjord salva i öppna sår eller brännskador; rådgör alltid med läkare eller apotekspersonal!"
+            "**VIKTIG MEDICINSK OCH FOTOTOXISK VARNING:** **1.** **Johannesörtolja (*Hypericum perforatum*) är fototoxisk**: om huden utsätts för solljus efter insmörjning kan svåra brännskadeliknande reaktioner uppstå. **2.** Invärtes bruk av johannesört **påverkar nedbrytningen av många läkemedel (bland annat antidepressiva medel, blodförtunnande och p-piller)**. **3.** Fukt i hemgjorda oljor kan orsaka mögel eller bakterietillväxt. Stryk aldrig hemgjord salva i öppna sår eller brännskador; rådgör alltid med läkare eller apotekspersonal!"
           ]
         },
         "chapters": {
@@ -11290,21 +11290,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
         },
         "items": {
           "tr": [
-            "⚠️ Tıbbi Uyarı: Sarı Kantaron yağı sürüldükten sonra güneşe çıkılmaz (foto-toksik); açık yaraya sürülmez ve ilaçlarla etkileşime dikkat edilir!",
+            "Tıbbi Uyarı: Sarı Kantaron yağı sürüldükten sonra güneşe çıkılmaz (foto-toksik); açık yaraya sürülmez ve ilaçlarla etkileşime dikkat edilir!",
             "Calendula (Aynısefa · *Calendula officinalis*): Güneşin altın-turuncu taç yapraklarını taşıyan nazik cilt çiçeği.",
             "Maserasyon (İnfüzyon Yağı): Kuru bitkilerin zeytinyağı içinde 3-4 hafta bekletilerek özünün alınması.",
             "Arı Balmumu (Cera Alba / Flava): Merheme kıvam veren ve cildi koruyan doğal arı mucizesi.",
             "Benmari (Çift Kap) Tekniği: Yağı ve balmumunu doğrudan ateşe değdirmeden su buharı ısısıyla nazikçe eritme."
           ],
           "en": [
-            "⚠️ Medical Disclaimer: St. John's Wort is phototoxic in sunlight and interacts with many prescription drugs; never apply homemade balms to open wounds!",
+            "Medical Disclaimer: St. John's Wort is phototoxic in sunlight and interacts with many prescription drugs; never apply homemade balms to open wounds!",
             "Calendula (*Calendula officinalis*): Golden marigold petals prized for gentle topical skin comfort.",
             "Maceration (Infused Oil): Steeping dried botanicals in carrier oil to extract lipid-soluble compounds.",
             "Pure Beeswax (*Cera Flava*): Natural hive wax that solidifies oil into a protective balm.",
             "Bain-Marie (Double Boiler): Gentle indirect water-bath heating that protects delicate oils from scorching."
           ],
           "sv": [
-            "⚠️ Medicinsk Ansvarsfriskrivning: Johannesört ger solkänslighet (fototoxicitet) och interagerar med läkemedel; använd aldrig hemgjorda salvor i öppna sår!",
+            "Medicinsk Ansvarsfriskrivning: Johannesört ger solkänslighet (fototoxicitet) och interagerar med läkemedel; använd aldrig hemgjorda salvor i öppna sår!",
             "Ringblomma (*Calendula officinalis*): Gyllene kronblad som traditionellt använts för mild hudvård.",
             "Maceration (Oljeutdrag): Att låta torkade växter dra i kallpressad olja under 3–4 veckor.",
             "Rent Bivax (*Cera Flava*): Bikupans vax som ger salvan stadga och skydd.",
@@ -11375,19 +11375,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Elektriğin olmadığı binlerce yıl boyunca gece karanlığında yakılan tek bir mum veya çıra alevi, insanın odak noktasını tutan en değerli yoldaşıydı. Geleneksel ocak zanaatında sentetik boyalı parafin mumlar yerine **%100 saf arı balmumu** (*Cera Flava*) tercih edilir; çünkü balmumu arının yaz güneşinden ve çiçek nektarlarından ürettiği saf ışık kristali olup yanarken is çıkarmaz, aksine mekana hafif bir bal ve propolis kokusu yayar.",
             "İskandinav ve Kelt folklorunda salgın veya kriz dönemlerinde köydeki bütün eski ocak ateşleri söndürülür ve iki kuru meşe/dişbudak odununun birbirine sürtülmesiyle sıfırdan **‘Need-Fire’** (Eski İngilizce: *Niedfyr* / İsveççe: *Gnideld* — ‘Sürtme Ateşi / Zorunluluk Ateşi’) yakılırdı. Her ev kendi ocağını bu yeni, temiz ateşten yeniden tutuştururdu.",
             "Bireysel çalışmada ise mum alevi bir ‘dilek otomatı’ değil, **optik ve zihinsel bir büyüteçtir**. Dağınık ışık odayı aydınlatır, odaklanmış ışık (lazer/büyüteç) ise ateşi yakar. Mumu yakarken niyetini tek bir cümleye indirmek ve alevin altın merkezine 3 dakika sessizce bakmak, beynin dikkat ağlarını o hedefe kilitler.",
-            "⚠️ Güvenlik Uyarısı: Yanan bir mum asla gözetimsiz bırakılmamalı, perde/kuru bitki yakınında yakılmamalı ve uyumadan önce mutlaka söndürülmelidir."
+            "Güvenlik Uyarısı: Yanan bir mum asla gözetimsiz bırakılmamalı, perde/kuru bitki yakınında yakılmamalı ve uyumadan önce mutlaka söndürülmelidir."
           ],
           "en": [
             "For millennia before electric light, a single candle or rushlight in the dark was the practitioner's supreme anchor of concentration. Traditional hearth craft favors **100% pure beeswax** (*Cera Flava*) over synthetic dyed paraffin: forged by bees from summer blossoms and sunlight, beeswax burns cleanly with a warm golden spectrum and a faint scent of honey.",
             "In Scandinavian and Celtic custom, at times of crisis or seasonal threshold every hearth fire in the parish was extinguished, and a fresh **'Need-Fire'** (Old English: *Niedfyr* / Swedish: *Gnideld* — 'Friction-Fire') was kindled from scratch by turning dry oak and ash wood together. Every household then relit its hearth from that clean, shared spark.",
             "In personal study, a candle is not a superstitious wishing-machine, but an **optical lens for the mind**. Diffuse light merely illuminates a room; focused light kindles fire. Distilling your intention into a single sentence and gazing quietly at the flame for three minutes trains the nervous system in undivided presence.",
-            "⚠️ Safety Warning: Never leave a burning candle unattended, keep flames clear of curtains or dried herbs, and always extinguish candles before sleeping."
+            "Safety Warning: Never leave a burning candle unattended, keep flames clear of curtains or dried herbs, and always extinguish candles before sleeping."
           ],
           "sv": [
             "Under årtusenden före det elektriska ljuset var ett enda tänt vaxljus i mörkret människans främsta ankare för eftertanke. Traditionell härdkonst väljer **100 % rent bivax** (*Cera Flava*) framför syntetiskt paraffin: skapat av bina ur sommarens blommor brinner bivaxet rent med ett varmt gyllene sken och en svag doft av honung.",
             "I skandinavisk och keltisk folktradition släckte man vid svåra prövningar eller årsskiften alla gamla härdeldar i bygden för att genom friktion mellan torrt trä gnida fram en helt ny **'Gnideld' (Nödeld / Vrideld)**, varifrån varje gård sedan tände sin nya eld.",
             "I det personliga arbetet är ljuset inte en önskeautomat, utan en **optisk brännpunkt för uppmärksamheten**. Genom att sammanfatta sin avsikt i en enda mening och betrakta lågan under tystnad i tre minuter tränas sinnet i odelad närvaro.",
-            "⚠️ Säkerhetsvarning: Lämna aldrig ett brinnande ljus utan uppsikt, håll lågan borta från torra växter och textilier och släck alltid ljuset innan du lämnar rummet."
+            "Säkerhetsvarning: Lämna aldrig ett brinnande ljus utan uppsikt, håll lågan borta från torra växter och textilier och släck alltid ljuset innan du lämnar rummet."
           ]
         },
         "chapters": {
@@ -11428,21 +11428,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Gnideld / Need-Fire: İki ağacın sürtülmesiyle sıfırdan yakılan Kuzey yenilenme ateşi.",
             "Alevin Üç Katmanı: En alttaki mavi kök (oksijen/hava), ortadaki karanlık çekirdek (tohum) ve üstteki altın taç (ışık).",
             "Alev Odaklanması (Trataka): Tek bir ışık noktasına bakarak zihinsel dağınıklığı toplama disiplini.",
-            "⚠️ Güvenlik Uyarısı: Açık alev yanıcı maddelerden uzak tutulmalı ve odadan çıkarken mutlaka söndürülmelidir."
+            "Güvenlik Uyarısı: Açık alev yanıcı maddelerden uzak tutulmalı ve odadan çıkarken mutlaka söndürülmelidir."
           ],
           "en": [
             "Pure Beeswax Candle: Clean-burning natural wax carrying the warmth of summer nectar.",
             "Gnideld / Need-Fire: Traditional Northern friction-fire kindled to renew the community's hearths.",
             "Three Zones of the Flame: The blue base (air/root), the dark core (seed), and the golden crown (light).",
             "Single-Pointed Gaze (Trataka): Stilling mental chatter by resting the eyes on a steady flame.",
-            "⚠️ Fire Safety: Always use a stable non-flammable holder and extinguish flames before leaving the room."
+            "Fire Safety: Always use a stable non-flammable holder and extinguish flames before leaving the room."
           ],
           "sv": [
             "Rent Bivaxljus: Naturligt vax som brinner rent med sommarens sparade solvärme.",
             "Gnideld (Nödeld): Fornnordisk eld som vreds fram ur torrt trä för att förnya gårdarnas härdar.",
             "Lågans Tre Skikt: Den blå basen (luft/rot), den mörka kärnan (frö) och den gyllene kronan (ljus).",
             "Lågbetraktelse (Trataka): Att stilla tankarnas brus genom att vila blicken i en lugn låga.",
-            "⚠️ Brandsäkerhet: Använd alltid en stadig ljusstake och släck ljuset med ljussläckare."
+            "Brandsäkerhet: Använd alltid en stadig ljusstake och släck ljuset med ljussläckare."
           ]
         },
         "practice": {
@@ -11911,19 +11911,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Modern tüketim kültürü ruhsallığı bile bir alışveriş nesnesine dönüştürme tehlikesi taşır: Binlerce kilometre uzaktan nesli tehlike altındaki ağaçları (örneğin aşırı hasat edilen Palo Santo veya Beyaz Adaçayı) getirtip yakarken, kendi kapısının önündeki Anadolu adaçayını, Toros sedirini, kuzey ardıcını, ıhlamuru veya kekiği tanımamak ‘Yeşil Ahit’in ruhuna aykırıdır.",
             "**Biyo-Bölgesel Herboloji (Bioregional Animism)** şu gerçeğe dayanır: Senin ayaklarının bastığı toprağın suyunu içen, senin soluduğun rüzgarla büyüyen yerel bitkiler, senin bedeninle ve mevsiminle en derin biyolojik uyuma sahiptir.",
             "Geleneksel otçuların ve yerli bilgelik kültürlerinin (Robin Wall Kimmerer’in *Braiding Sweetgrass* eserinde de özetlediği) **‘Onurlu Hasat’ (*Honorable Harvest*)** yasası dört altın kuraldan oluşur: **1.** Doğada karşılaştığın **ilk bitkiyi asla koparma** (o, türün tohum nöbetçisidir). **2.** İzin iste ve gerçekten ihtiyacın olup olmadığını sor. **3.** Bir öbekteki bitkilerin **en fazla üçte birini (hatta onda birini)** al; geri kalanını arılara, kuşlara ve gelecek yıla bırak. **4.** Kökü sökmeden makasla temiz kes ve karşılığında toprağa su, kompost veya tohum ver.",
-            "⚠️ Tıbbi ve Ekolojik Uyarı: Doğadan %100 emin olmadığınız hiçbir yabani bitkiyi veya mantarı kesinlikle toplamayın ve tüketmeyin; koruma altındaki endemik türlere asla dokunmayın ve sağlık sorunlarında daima modern tıp hekimlerine başvurun."
+            "Tıbbi ve Ekolojik Uyarı: Doğadan %100 emin olmadığınız hiçbir yabani bitkiyi veya mantarı kesinlikle toplamayın ve tüketmeyin; koruma altındaki endemik türlere asla dokunmayın ve sağlık sorunlarında daima modern tıp hekimlerine başvurun."
           ],
           "en": [
             "Modern consumer culture risks turning even spirituality into a commodity—importing overharvested botanicals from thousands of miles away while remaining blind to the sage, thyme, linden, pine, juniper, or birch growing right outside one's own door.",
             "**Bioregional Herbalism** rests on a clear ecological truth: the trees and herbs rooted in the same soil, rain, and seasonal light where you live are your closest biological neighbors. Learning their names and seasonal rhythms grounds your practice in living reality.",
             "Across traditional European folk craft and indigenous ecological wisdom (illuminated by botanist Robin Wall Kimmerer in *Braiding Sweetgrass*), the **'Honorable Harvest'** follows four non-negotiable laws: **1. Never take the first plant** you find (it stands as sentinel for the patch). **2. Ask permission and harvest only what you truly need.** **3. Never take more than one-third** (better still, one-tenth) of a healthy stand, leaving the rest for bees, birds, and next year's seed. **4. Give back** to the land through stewardship, planting, and gratitude.",
-            "⚠️ Medical & Ecological Disclaimer: Never forage or ingest any wild plant or mushroom unless identified with 100% certainty by an expert; never disturb protected or endangered native species; and always rely on licensed medical physicians for health care."
+            "Medical & Ecological Disclaimer: Never forage or ingest any wild plant or mushroom unless identified with 100% certainty by an expert; never disturb protected or endangered native species; and always rely on licensed medical physicians for health care."
           ],
           "sv": [
             "I dagens konsumtionskultur finns risken att även andlighet förvandlas till slit-och-släng—där man importerar hotade växter från andra kontinenter men går förbi röllikan, nässlan, tallen, enen, linden eller timjanen utanför sin egen knut.",
             "**Bioregional Örtkunskap** vilar på en enkel ekologisk insikt: de träd och örter som delar samma jord, regn och årstidsljus som du är dina närmaste biologiska grannar.",
             "I både gammal nordisk sed och urfolkens ekologiska visdom (som botanikern Robin Wall Kimmerer beskriver som **'The Honorable Harvest' — Den Hedervärda Skörden**) gäller fyra gyllene regler: **1. Ta aldrig den första växten** du ser (den står som väktare för återväxten). **2. Be om lov och skörda bara det du verkligen behöver.** **3. Ta aldrig mer än högst en tredjedel** (helst bara en tiondel) av ett bestånd, så att bin, fåglar och nästa års frön får sin del. **4. Ge tillbaka** till marken genom omsorg och nyplantering.",
-            "⚠️ Medicinsk och Ekologisk Ansvarsfriskrivning: Plocka eller förtär aldrig en vild växt eller svamp om du inte är 100 % säker på arten; rör aldrig fridlysta växter (enligt Allemansrätten och artskyddet) och sök alltid legitimerad läkarvård vid sjukdom."
+            "Medicinsk och Ekologisk Ansvarsfriskrivning: Plocka eller förtär aldrig en vild växt eller svamp om du inte är 100 % säker på arten; rör aldrig fridlysta växter (enligt Allemansrätten och artskyddet) och sök alltid legitimerad läkarvård vid sjukdom."
           ]
         },
         "chapters": {
@@ -11964,21 +11964,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
             "Biyo-Bölgesel Bağ (Bioregionalism): Yaşadığın şehrin ve iklimin yerel ağaçlarını ve otlarını tanıma disiplini.",
             "Üçte Bir Kuralı: Arıların, kuşların ve tohumun payını asla elinden almama sınırı.",
             "Anadolu Sığla / Günlük (*Liquidambar orientalis*) & Kuzey Ardıç (*Juniperus*): Yerel ve kadim kokular.",
-            "⚠️ Tıbbi & Ekolojik Uyarı: Tanımadığınız yabani bitki/mantarları asla toplamayın; endemik türleri koruyun ve tedavide modern tıbba başvurun."
+            "Tıbbi & Ekolojik Uyarı: Tanımadığınız yabani bitki/mantarları asla toplamayın; endemik türleri koruyun ve tedavide modern tıbba başvurun."
           ],
           "en": [
             "The Honorable Harvest: Leaving the first plant, taking only what is needed, and reciprocating care.",
             "Bioregional Literacy: Knowing the native trees, herbs, and pollinators within walking distance of your home.",
             "The Pollinator's Share: Leaving the majority of every stand untouched for bees, birds, and seed.",
             "Native Aromatics: Favoring locally abundant herbs or home-grown rosemary, thyme, and lavender over threatened imports.",
-            "⚠️ Medical & Ecological Warning: Never ingest unidentified wild flora/fungi, protect rare species, and consult physicians for medical care."
+            "Medical & Ecological Warning: Never ingest unidentified wild flora/fungi, protect rare species, and consult physicians for medical care."
           ],
           "sv": [
             "Den Hedervärda Skörden: Att lämna den första växten, ta varsamt och ge tillbaka till naturen.",
             "Bioregional Kunskap: Att känna igen de fem vanligaste träden och vilda växterna i dina egna kvarter.",
             "Binas och Fåglarnas Andel: Att lämna merparten av varje bestånd orört för pollinerare och frösättning.",
             "Hemmaodlade Örter: Att själv odla timjan, rosmarin, salvia och lavendel i kruka eller täppa.",
-            "⚠️ Medicinsk & Ekologisk Varning: Ät aldrig okända vilda växter/svampar, respektera fridlysta arter och anlita alltid sjukvård vid ohälsa."
+            "Medicinsk & Ekologisk Varning: Ät aldrig okända vilda växter/svampar, respektera fridlysta arter och anlita alltid sjukvård vid ohälsa."
           ]
         },
         "practice": {
@@ -12045,19 +12045,19 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
                               "Eski İrlanda ve İskoç kaynaklarında (*Tochmarc Emire* ve *Cormac Sözlüğü*) **Samhain** (*Samhuinn*), yılın aydınlık yarısının (*Sam*) kapanıp karanlık ve kök yarısının (*Giam* / Kış) başladığı gerçek yılbaşı eşiğidir (31 Ekim – 1 Kasım gecesi veya Güneş’in **15° Akrep** derecesine ulaştığı astronomik eşik). Modern Wicca öğretilerindeki ‘üç kat yasası, athame ile çember açma veya boynuzlu tanrı çağrıları’ bu kadim kırsal geleneğin parçası değildir; gerçek geleneksel zanaat **ocak ateşi, kapı eşiği, tuz, demir, elma, su ve sessiz ata sofrası** üzerine kuruludur.",
                               "Geleneksel halk kozmolojisinde Samhain gecesi ne eski yıla ne de yeni yıla aittir; iki mevsim arasındaki **‘zaman dışı çatlak’**tır. Bu çatlakta toprağın altındaki köklerle yaşayanların hanesi arasındaki perde incelir. Ancak kadim ocak bilgisinde **‘her ruh eve davet edilmez’**: Kapı eşiği kaya tuzu, ocak külü, biberiye ve bir parça **demir** ile mühürlenerek başıboş/ağır kış gölgelerine (*Sluagh*) kapatılır; penceredeki tek mum yalnızca **isimleri anılan, kan ve gönül bağı taşıyan bilge atalara** yol gösterir.",
                               "Gecenin kalbini **Sessiz Akşam Yemeği (*Dumb Supper*)** ve **Kül Mührü (*Smooring the Hearth*)** oluşturur. Sofrada göçmüş büyükler için fazladan bir tabak (bir dilim arpa/buğday ekmeği, bir tutam tuz, enine kesilmiş bir elmanın yarısı ve bir bardak temiz su) ayrılır. Sofranın başında 15 dakika boyunca tek kelime konuşulmadan (ve tüm ekranlar kapalıyken) ataların bıraktığı dayanıklılık mirası onurlandırılır.",
-                              "Ritüelin son aşamasında koyu bir kase suyun yüzeyinde (**Kara Su Aynası / Lecanomancy**) kış boyu korunacak tek bir niyet okunur; geride bırakılması gereken yük ise kuru bir defne yaprağı üzerinde yakılıp külü sabah toprağa teslim edilir. ⚠️ **Tıbbi ve Güvenlik Uyarısı:** Mum ve ateş çalışmalarında yangın güvenliğine mutlak dikkat edin, yanan mumu asla gözetimsiz bırakmayın. Kullanılan tuz, kül ve bitkiler ritüel amaçlıdır; sağlık sorunlarında daima modern tıbba başvurun."
+                              "Ritüelin son aşamasında koyu bir kase suyun yüzeyinde (**Kara Su Aynası / Lecanomancy**) kış boyu korunacak tek bir niyet okunur; geride bırakılması gereken yük ise kuru bir defne yaprağı üzerinde yakılıp külü sabah toprağa teslim edilir. **Tıbbi ve Güvenlik Uyarısı:** Mum ve ateş çalışmalarında yangın güvenliğine mutlak dikkat edin, yanan mumu asla gözetimsiz bırakmayın. Kullanılan tuz, kül ve bitkiler ritüel amaçlıdır; sağlık sorunlarında daima modern tıbba başvurun."
                       ],
                       "en": [
                               "In early Gaelic sources (*Tochmarc Emire* and *Sanas Cormaic*), **Samhain** (*Samhuinn*) marks the true turn of the year when the bright half (*Sam*) closes and the dark, rootward half (*Giam* / Winter) begins—observed on the night of 31 October – 1 November or at the solar cross-quarter of **15° Scorpio**. Unlike 20th-century Wiccan ceremonies, historical folk craft centers on **the hearth fire, the threshold, salt, iron, apples, dark water, and the ancestral table**.",
                               "In traditional lore, Samhain night belongs neither to the old year nor the new; it is the **seam between seasons** where the boundary between the living household and the dead grows thin. Crucially, traditional hearth craft never issues an open invitation to every wandering spirit: the doorway is first warded with **rock salt, wood ash, rosemary, and cold iron** to bar restless winter shadows (*Sluagh*), while a single candle in the western window guides only **named, benevolent ancestors of blood and spirit**.",
                               "At the center of the night stands the **Dumb Supper (Silent Table)** and the **Smooring of the Hearth**. An extra plate is set at the table with bread, a pinch of salt, half of a cross-cut apple, and clean water. For fifteen minutes in complete silence, the household honors the endurance and memory of those who walked before.",
-                              "Finally, through a dark bowl of water (**Lecanomancy**) and the burning of a single bay leaf bearing what must be released into winter's earth, the old year is sealed. ⚠️ **Safety & Medical Notice:** Never leave burning candles or embers unattended; keep ancestral food offerings away from pets when placing them outdoors; and always rely on modern medicine for health matters."
+                              "Finally, through a dark bowl of water (**Lecanomancy**) and the burning of a single bay leaf bearing what must be released into winter's earth, the old year is sealed. **Safety & Medical Notice:** Never leave burning candles or embers unattended; keep ancestral food offerings away from pets when placing them outdoors; and always rely on modern medicine for health matters."
                       ],
                       "sv": [
                               "I tidiga keltiska källor markerar **Samhain** (*Samhuinn*) och Nordens **Vinternätter** (*Vetrardagur* / *Álfablót*) det verkliga årsskiftet då sommarhalvåret (*Sam*) slocknar och vinterhalvåret (*Giam*) tar vid—natten mellan 31 oktober och 1 november eller vid **15° Skorpionen**. Till skillnad från modern 1900-tals-Wicca vilar den gamla folktraditionen på **härdens glöd, tröskelns skydd, salt, järn, äpplen, mörkt källvatten och förfädernas tysta bord**.",
                               "I äldre folktro tillhör Samhainnatten varken det gamla eller det nya året; den är **sprickan mellan tiderna**. En grundregel i gammal härdkonst är att **aldrig bjuda in vilka väsen som helst**: tröskeln förseglas först med **bergsalt, aska, rosmarin och kallt järn** för att hålla rastlösa vinterskuggor borta, medan ett enda ljus i fönstret lyser vägen enbart för **namngivna, välvilliga förfäder**.",
                               "Nattens hjärta är **det Tysta Gästabudet (*Dumb Supper*)** och **Täckandet av Glöden (*Smooring*)**. En extra tallrik dukas fram med bröd, lite salt, ena halvan av ett tvärskuret äpple och friskt vatten. Under femton minuter i fullständig tystnad hedras minnet av dem som gått före.",
-                              "Sist läses vinterns riktning i en mörk vattenskål och det som ska lämnas bakom bränns på ett torkat lagerblad vars aska återlämnas till jorden i gryningen. ⚠️ **Säkerhets- & Medicinsk Varning:** Lämna aldrig levande ljus utan uppsikt och rådfråga alltid läkare vid hälsobesvär."
+                              "Sist läses vinterns riktning i en mörk vattenskål och det som ska lämnas bakom bränns på ett torkat lagerblad vars aska återlämnas till jorden i gryningen. **Säkerhets- & Medicinsk Varning:** Lämna aldrig levande ljus utan uppsikt och rådfråga alltid läkare vid hälsobesvär."
                       ]
               },
               "chapters": {
@@ -12110,21 +12110,21 @@ export const traditions: Record<TraditionSlug, TraditionHall> = {
                               "Batı Penceresi Feneri (Mum & Su): Yalnızca adıyla çağrılan bilge soy atalarına yol gösteren balmumu ışığı.",
                               "Sessiz Ata Sofrası (Dumb Supper): Ekmek, tuz ve enine kesilmiş elma yıldızıyla 15 dakikalık konuşmasız ağırlama.",
                               "Kara Su Aynası ve Defne Külü: Koyu su kasesinde kış niyeti okuması ve eski yükün küle dönüştürülmesi.",
-                              "⚠️ Yangın ve Tıbbi Güvenlik Uyarısı: Yanan mumu ve defne yaprağını asla gözetimsiz bırakmayın; sağlık konularında daima hekime başvurun."
+                              "Yangın ve Tıbbi Güvenlik Uyarısı: Yanan mumu ve defne yaprağını asla gözetimsiz bırakmayın; sağlık konularında daima hekime başvurun."
                       ],
                       "en": [
                               "Threshold Ward (Salt, Ash & Iron): Traditional doorway boundary keeping uninvited winter shadows outside.",
                               "Western Window Lantern (Candle & Water): Guiding beeswax light reserved strictly for named ancestors.",
                               "The Dumb Supper (Silent Table): Bread, salt, and the five-pointed apple star shared in 15 minutes of silence.",
                               "Dark Water Bowl & Bay Leaf Ash: Winter scrying in dark water and burning away the old year's weight.",
-                              "⚠️ Fire & Medical Safety Notice: Never leave candles or burning leaves unattended; always consult physicians for health matters."
+                              "Fire & Medical Safety Notice: Never leave candles or burning leaves unattended; always consult physicians for health matters."
                       ],
                       "sv": [
                               "Tröskelns Försegling (Salt, Aska & Järn): Gammal gränsmarkering som håller ovälkomna vinterskuggor ute.",
                               "Västra Fönsterljuset (Ljus & Vatten): Vägledande bivaxlåga enbart för namngivna förfäder.",
                               "Det Tysta Gästabudet (Dumb Supper): Bröd, salt och det tvärskurna äpplets stjärna i 15 minuters tystnad.",
                               "Mörk Vattenskål & Lagerbladsaska: Vinterskådning i mörkt vatten och förbränning av det gångna årets tyngd.",
-                              "⚠️ Brand- & Medicinsk Varning: Lämna aldrig levande ljus obevakade; sök alltid läkarvård vid sjukdom."
+                              "Brand- & Medicinsk Varning: Lämna aldrig levande ljus obevakade; sök alltid läkarvård vid sjukdom."
                       ]
               },
               "practice": {

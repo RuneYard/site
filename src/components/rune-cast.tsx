@@ -321,7 +321,7 @@ export function RuneCast() {
                       onClick={() => playRuneGaldr(rune.slug)}
                       className="border border-chalk/25 bg-chalk/[0.05] px-2.5 py-1 font-display text-[11px] tracking-[0.14em] text-chalk uppercase transition-colors hover:border-chalk/60"
                     >
-                      🔊 Galdr [{rune.phoneme}]
+                      ◉ Galdr [{rune.phoneme}]
                     </button>
                     <Link
                       href={`/runler/${rune.slug}`}

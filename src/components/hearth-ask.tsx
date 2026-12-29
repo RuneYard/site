@@ -1,7 +1,8 @@
 "use client";
 
+import { Flame } from "lucide-react";
 import Link from "next/link";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 import { useLanguage } from "@/components/language";
 import {
   dailyLoreEntries,
@@ -15,11 +16,11 @@ const HEARTH_UI = {
     sanctumHint:
       "Ocağın koruna bir rün, burç, bitki, doğum günü ya da bugünün konusunu bırak; ateş yanıtlasın.",
     todayBadge: "BUGÜN OCAKTA AÇILAN YENİ KONU",
-    listenBtn: "🔥 Ocakta Dinle",
+    listenBtn: "Ocakta Dinle",
     readLeafBtn: "Yaprağı Oku →",
     archiveBtn: `Arşiv (${dailyLoreEntries.length})`,
-    todayChip: "🔥 Günün Konusu",
-    askBtn: "Ateşe Sor 🔥",
+    todayChip: "Günün Konusu",
+    askBtn: "Ateşe Sor",
     stoking: "Korlar harlanıyor, ocağın sesi dinleniyor…",
     oracleHeading: "OCAK KEHANETİ & ODANIN NOTU",
   },
@@ -28,11 +29,11 @@ const HEARTH_UI = {
     sanctumHint:
       "Cast a rune, zodiac sign, herb, birth date, or today's topic into the embers; let the hearth answer.",
     todayBadge: "TODAY'S NEW HEARTH TOPIC",
-    listenBtn: "🔥 Hear at the Hearth",
+    listenBtn: "Hear at the Hearth",
     readLeafBtn: "Read Full Leaf →",
     archiveBtn: `Chronicle (${dailyLoreEntries.length})`,
-    todayChip: "🔥 Today's Lore",
-    askBtn: "Ask the Fire 🔥",
+    todayChip: "Today's Lore",
+    askBtn: "Ask the Fire",
     stoking: "The embers flare as the hearth recalls…",
     oracleHeading: "HEARTH COUNSEL & ROOM NOTE",
   },
@@ -41,11 +42,11 @@ const HEARTH_UI = {
     sanctumHint:
       "Lägg en runa, ett stjärntecken, en ört, ett födelsedatum eller dagens ämne i glöden; härden svarar.",
     todayBadge: "DAGENS NYA ÄMNE VID HÄRDEN",
-    listenBtn: "🔥 Lyssna vid Härden",
+    listenBtn: "Lyssna vid Härden",
     readLeafBtn: "Läs Bladet →",
     archiveBtn: `Arkiv (${dailyLoreEntries.length})`,
-    todayChip: "🔥 Dagens Ämne",
-    askBtn: "Fråga Elden 🔥",
+    todayChip: "Dagens Ämne",
+    askBtn: "Fråga Elden",
     stoking: "Glöden flammar upp medan härden minns…",
     oracleHeading: "HÄRDENS SVAR & RUMSANTECKNING",
   },
@@ -67,6 +68,12 @@ const EMBERS: Array<{
   { left: "92%", size: 4.5, duration: "4.4s", delay: "1.4s", drift: "-6px" },
 ];
 
+const noopSub = () => () => {};
+function clientDayKey() {
+  const now = new Date();
+  return `${now.getUTCFullYear()}-${now.getUTCMonth()}-${now.getUTCDate()}`;
+}
+
 export function HearthAsk() {
   const [question, setQuestion] = useState("");
   const [answer, setAnswer] = useState<string | null>(null);
@@ -76,15 +83,12 @@ export function HearthAsk() {
   const [pending, setPending] = useState(false);
   const [flaring, setFlaring] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [todayLore, setTodayLore] = useState<DailyLoreEntry>(() => dailyLoreEntries[0]);
+  const dayKey = useSyncExternalStore(noopSub, clientDayKey, () => "");
+  const todayLore: DailyLoreEntry = dayKey ? getTodayDailyLore(new Date()) : dailyLoreEntries[0];
 
   const answerRef = useRef<HTMLDivElement>(null);
   const { lang, t } = useLanguage();
   const ui = HEARTH_UI[lang];
-
-  useEffect(() => {
-    setTodayLore(getTodayDailyLore(new Date()));
-  }, []);
 
   async function ask(text: string) {
     const next = text.trim();
@@ -127,7 +131,7 @@ export function HearthAsk() {
 
   return (
     <div
-      className={`hearth-sanctum relative overflow-hidden border border-amber/40 p-4 transition-shadow duration-500 sm:p-5 ${
+      className={`hearth-sanctum relative w-full overflow-hidden border border-amber/40 p-4 transition-shadow duration-500 sm:p-5 ${
         flaring || pending ? "hearth-sanctum-flare" : ""
       }`}
     >
@@ -155,27 +159,24 @@ export function HearthAsk() {
       <div className="relative z-10 flex items-start gap-3.5">
         <div
           aria-hidden
-          className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-amber/45 bg-gradient-to-b from-[#26180d] to-[#0f1210] shadow-[0_0_22px_rgba(224,122,46,0.32)]"
+          className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-amber/45 bg-gradient-to-b from-[#26180d] to-[#0f1210] shadow-[0_0_22px_rgba(224,122,46,0.32)] sm:h-12 sm:w-12"
         >
           <svg
             viewBox="0 0 48 48"
-            className="h-8 w-8 overflow-visible"
+            className="h-7 w-7 overflow-visible sm:h-8 sm:w-8"
             fill="none"
           >
-            {/* Hearth Logs / Stone Base */}
             <path
               d="M12 40 L36 40 M15 43 L33 43"
               stroke="#a8824a"
               strokeWidth="2"
               strokeLinecap="round"
             />
-            {/* Outer Copper Flame */}
             <path
               className="flame-outer"
               d="M24 6 C17 15 12 22 14 31 C15.5 36.5 19.5 39 24 39 C28.5 39 32.5 36.5 34 31 C36 22 31 15 24 6 Z"
               fill="url(#hearthOuterGrad)"
             />
-            {/* Inner Golden-White Core Flame */}
             <path
               className="flame-inner"
               d="M24 15 C20 21 18 26 19.5 32 C20.5 35.5 22 37 24 37 C26 37 27.5 35.5 28.5 32 C30 26 28 21 24 15 Z"
@@ -198,12 +199,13 @@ export function HearthAsk() {
 
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="font-display text-[11px] font-semibold tracking-[0.2em] text-amber uppercase">
-              🔥 {ui.sanctumBadge}
+            <span className="inline-flex items-center gap-1.5 font-display text-[11px] font-semibold tracking-[0.18em] text-amber uppercase">
+              <Flame className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span>{ui.sanctumBadge}</span>
             </span>
             <Link
               href="/gunluk"
-              className="text-[10px] tracking-[0.16em] text-chalk/65 uppercase underline decoration-amber/40 underline-offset-4 hover:text-amber"
+              className="shrink-0 whitespace-nowrap text-[10px] tracking-[0.14em] text-chalk/65 uppercase underline decoration-amber/40 underline-offset-4 hover:text-amber"
             >
               {ui.archiveBtn} →
             </Link>
@@ -216,29 +218,30 @@ export function HearthAsk() {
 
       {/* Today's Newly Opened Hearth Lore Banner */}
       <div className="relative z-10 mt-3.5 border border-amber/30 bg-black/45 px-3.5 py-2.5">
-        <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
           <div className="min-w-0 flex-1">
-            <span className="block text-[9px] font-semibold tracking-[0.2em] text-[#e89a48] uppercase">
+            <span className="block text-[9px] font-semibold tracking-[0.16em] text-[#e89a48] uppercase">
               ✦ {ui.todayBadge} · {todayLore.traditionTag[lang]}
             </span>
             <Link
               href={`/gunluk/${todayLore.slug}`}
-              className="mt-0.5 block truncate font-display text-base font-medium text-chalk hover:text-amber"
+              className="mt-0.5 block font-display text-base leading-snug font-medium text-chalk hover:text-amber sm:truncate"
             >
               {todayLore.glyph} {todayLore.title[lang]}
             </Link>
           </div>
-          <div className="flex shrink-0 items-center gap-1.5">
+          <div className="flex shrink-0 flex-wrap items-center gap-1.5">
             <button
               type="button"
               onClick={() => void ask(todayLore.keywords[0])}
-              className="border border-amber/40 bg-amber/15 px-2.5 py-1 text-[10px] font-semibold tracking-[0.14em] text-amber uppercase transition-colors hover:bg-amber hover:text-ink"
+              className="inline-flex items-center gap-1 border border-amber/40 bg-amber/15 px-2.5 py-1 text-[10px] font-semibold tracking-[0.12em] text-amber uppercase transition-colors hover:bg-amber hover:text-ink"
             >
-              {ui.listenBtn}
+              <Flame className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{ui.listenBtn}</span>
             </button>
             <Link
               href={`/gunluk/${todayLore.slug}`}
-              className="border border-chalk/20 bg-white/[0.03] px-2.5 py-1 text-[10px] tracking-[0.14em] text-chalk/85 uppercase transition-colors hover:border-amber/50 hover:text-amber"
+              className="whitespace-nowrap border border-chalk/20 bg-white/[0.03] px-2.5 py-1 text-[10px] tracking-[0.12em] text-chalk/85 uppercase transition-colors hover:border-amber/50 hover:text-amber"
             >
               {ui.readLeafBtn}
             </Link>
@@ -260,12 +263,10 @@ export function HearthAsk() {
               {t.hearth.label}
             </label>
             <div className="relative flex min-w-0 flex-1 items-center">
-              <span
-                aria-hidden
-                className="pointer-events-none absolute left-3 text-sm text-amber/80"
-              >
-                🔥
-              </span>
+              <Flame
+                aria-hidden="true"
+                className="pointer-events-none absolute left-3 h-3.5 w-3.5 text-amber/80"
+              />
               <input
                 id="ocak-input"
                 name="question"
@@ -273,33 +274,35 @@ export function HearthAsk() {
                 onChange={(event) => setQuestion(event.target.value)}
                 placeholder={t.hearth.placeholder}
                 maxLength={500}
-                className="h-10 w-full border border-amber/35 bg-black/55 pr-3 pl-9 text-sm text-chalk outline-none transition-colors placeholder:text-chalk/45 focus-visible:border-amber focus-visible:bg-black/75"
+                className="h-10 w-full min-w-0 border border-amber/35 bg-black/55 pr-3 pl-9 text-sm text-chalk outline-none transition-colors placeholder:text-chalk/45 focus-visible:border-amber focus-visible:bg-black/75"
               />
             </div>
             <button
               type="submit"
               disabled={pending || question.trim().length < 2}
-              className="h-10 shrink-0 border border-[#f5d78e]/50 bg-gradient-to-r from-[#d8ae5e] via-[#df9b48] to-[#c86d2d] px-4 font-display text-xs font-bold tracking-[0.16em] text-[#090c0b] uppercase shadow-[0_0_16px_rgba(216,174,94,0.28)] transition-all hover:brightness-110 disabled:opacity-50"
+              className="inline-flex h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap border border-[#f5d78e]/50 bg-gradient-to-r from-[#d8ae5e] via-[#df9b48] to-[#c86d2d] px-4 font-display text-xs font-bold tracking-[0.15em] text-[#090c0b] uppercase shadow-[0_0_16px_rgba(216,174,94,0.28)] transition-all hover:brightness-110 disabled:opacity-50"
             >
-              {pending ? "…" : ui.askBtn}
+              <span>{pending ? "…" : ui.askBtn}</span>
+              {!pending && <Flame className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />}
             </button>
           </div>
 
-          {/* Quick Spark Chips */}
-          <div className="flex gap-1.5 overflow-x-auto pb-0.5">
+          {/* Quick Spark Chips (no ugly scrollbar) */}
+          <div className="no-scrollbar flex gap-1.5 overflow-x-auto pb-0.5">
             <button
               type="button"
               onClick={() => void ask("günün konusu")}
-              className="h-6 shrink-0 border border-amber/45 bg-amber/15 px-2.5 text-[11px] font-medium text-amber transition-colors hover:bg-amber hover:text-ink"
+              className="inline-flex h-6 shrink-0 items-center gap-1 whitespace-nowrap border border-amber/45 bg-amber/15 px-2.5 text-[11px] font-medium text-amber transition-colors hover:bg-amber hover:text-ink"
             >
-              {ui.todayChip}
+              <Flame className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{ui.todayChip}</span>
             </button>
             {t.hearth.sparks.map((spark) => (
               <button
                 key={spark}
                 type="button"
                 onClick={() => void ask(spark)}
-                className="h-6 shrink-0 border border-chalk/20 bg-black/35 px-2.5 text-[11px] text-chalk/80 transition-colors hover:border-amber/60 hover:text-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber"
+                className="h-6 shrink-0 whitespace-nowrap border border-chalk/20 bg-black/35 px-2.5 text-[11px] text-chalk/80 transition-colors hover:border-amber/60 hover:text-amber focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber"
               >
                 {spark}
               </button>
@@ -310,7 +313,7 @@ export function HearthAsk() {
           <div ref={answerRef} aria-live="polite" className="text-left">
             {pending && (
               <p className="mt-1 flex items-center gap-2 text-xs italic text-amber/90">
-                <span className="inline-block animate-pulse">🔥</span>
+                <Flame className="h-3.5 w-3.5 shrink-0 animate-pulse" aria-hidden="true" />
                 <span>{ui.stoking}</span>
               </p>
             )}
@@ -318,8 +321,9 @@ export function HearthAsk() {
             {answer && !pending ? (
               <div className="mt-2 border-l-2 border-amber bg-black/65 p-3.5 shadow-inner">
                 <div className="flex items-center justify-between gap-2 text-[10px] tracking-[0.18em] text-amber uppercase">
-                  <span>
-                    🔥 {voice === "model" ? t.hearth.voice : ui.oracleHeading}
+                  <span className="inline-flex items-center gap-1.5">
+                    <Flame className="h-3 w-3 shrink-0" aria-hidden="true" />
+                    <span>{voice === "model" ? t.hearth.voice : ui.oracleHeading}</span>
                   </span>
                 </div>
                 <p className="mt-1.5 text-sm leading-6 text-chalk/95">

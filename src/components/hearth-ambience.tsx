@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Flame } from "lucide-react";
+import { useSyncExternalStore } from "react";
 import { useLanguage } from "@/components/language";
 
 type HearthAudioState = {
@@ -133,35 +134,40 @@ function stopHearthAudio() {
 
 const UI = {
   tr: {
-    on: "🔥 Ocak Sesi: Açık",
-    off: "🔥 Ocak Sesi",
+    on: "Ocak Sesi: Açık",
+    off: "Ocak Sesi",
+    short: "Ocak",
     title: "Kış Odası şömine ve odun çıtırtısı atmosferini aç/kapat",
   },
   en: {
-    on: "🔥 Hearth Sound: On",
-    off: "🔥 Hearth Sound",
+    on: "Hearth Sound: On",
+    off: "Hearth Sound",
+    short: "Hearth",
     title: "Toggle Winter Hall hearth fire crackle ambience",
   },
   sv: {
-    on: "🔥 Härdljud: På",
-    off: "🔥 Härdljud",
+    on: "Härdljud: På",
+    off: "Härdljud",
+    short: "Härd",
     title: "Slå på/av vinterrummets sprakande härdeld",
   },
 } as const;
 
-export function HearthAmbienceButton() {
+function subscribeEngine(listener: () => void) {
+  engine.listeners.add(listener);
+  return () => {
+    engine.listeners.delete(listener);
+  };
+}
+
+function getEngineSnapshot() {
+  return engine.active;
+}
+
+export function HearthAmbienceButton({ compact = false }: { compact?: boolean }) {
   const { lang } = useLanguage();
   const ui = UI[lang];
-  const [playing, setPlaying] = useState(false);
-
-  useEffect(() => {
-    setPlaying(engine.active);
-    const listener = (state: boolean) => setPlaying(state);
-    engine.listeners.add(listener);
-    return () => {
-      engine.listeners.delete(listener);
-    };
-  }, []);
+  const playing = useSyncExternalStore(subscribeEngine, getEngineSnapshot, () => false);
 
   function toggle() {
     if (engine.active) {
@@ -176,14 +182,18 @@ export function HearthAmbienceButton() {
       type="button"
       onClick={toggle}
       title={ui.title}
+      aria-label={playing ? ui.on : ui.off}
       aria-pressed={playing}
-      className={`flex items-center gap-1.5 border px-2.5 py-1 text-[11px] tracking-[0.14em] uppercase transition-colors ${
+      className={`flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap border px-2 text-[11px] tracking-[0.1em] uppercase transition-colors ${
         playing
           ? "border-amber bg-amber/20 text-amber shadow-[0_0_12px_rgba(216,174,94,0.28)]"
           : "border-chalk/20 bg-chalk/[0.03] text-chalk/80 hover:border-amber/50 hover:text-amber"
       }`}
     >
-      <span>{playing ? ui.on : ui.off}</span>
+      <Flame className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+      <span className={compact ? "hidden 2xl:inline" : ""}>
+        {playing ? ui.on : ui.off}
+      </span>
     </button>
   );
 }

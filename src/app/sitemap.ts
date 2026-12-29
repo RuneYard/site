@@ -15,6 +15,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes = [
     "",
+    "/hakkimda",
+    "/iletisim",
+    "/gizlilik",
     "/gunluk",
     "/sozluk",
     "/runler",
@@ -37,6 +40,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: route === "" ? "daily" : "weekly",
     priority: route === "" ? 1.0 : 0.9,
   }));
+
+  const localizedSections = [
+    "",
+    "/runler",
+    "/astroloji",
+    "/egitim",
+    "/shop",
+    "/uygulamalar",
+    "/gunluk",
+    "/sozluk",
+    "/saman",
+    "/kelt",
+    "/mezopotamya",
+    "/witchcraft",
+    "/hakkimda",
+    "/iletisim",
+    "/gizlilik",
+  ];
+  for (const locale of ["en", "sv"] as const) {
+    for (const section of localizedSections) {
+      entries.push({
+        url: `${BASE}/${locale}${section}`,
+        lastModified: now,
+        changeFrequency: section === "" ? "daily" : "weekly",
+        priority: section === "" ? 0.95 : 0.85,
+      });
+    }
+    for (const rune of runes) {
+      entries.push({
+        url: `${BASE}/${locale}/runler/${rune.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.78,
+      });
+    }
+  }
 
   for (const note of extraSkyNotes) {
     entries.push({

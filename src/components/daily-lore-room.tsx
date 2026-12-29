@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { HallShell } from "@/components/hall-shell";
 import { useLanguage } from "@/components/language";
 import { SealCardGenerator } from "@/components/seal-card-generator";
@@ -35,17 +35,20 @@ function renderFormattedText(text: string) {
   });
 }
 
+const noopSubscribe = () => () => {};
+function clientDayKey() {
+  const now = new Date();
+  return `${now.getUTCFullYear()}-${now.getUTCMonth()}-${now.getUTCDate()}`;
+}
+
 export function DailyLoreHallView() {
   const { lang, t } = useLanguage();
-  const [todayEntry, setTodayEntry] = useState<DailyLoreEntry>(() => dailyLoreEntries[0]);
-
-  useEffect(() => {
-    setTodayEntry(getTodayDailyLore(new Date()));
-  }, []);
+  const dayKey = useSyncExternalStore(noopSubscribe, clientDayKey, () => "");
+  const todayEntry: DailyLoreEntry = dayKey ? getTodayDailyLore(new Date()) : dailyLoreEntries[0];
 
   const ui = dailyLoreHall.ui[lang];
-  const dateLabel =
-    lang === "en"
+  const dateLabel = dayKey
+    ? lang === "en"
       ? new Date().toLocaleDateString("en-US", {
           day: "numeric",
           month: "long",
@@ -61,7 +64,8 @@ export function DailyLoreHallView() {
             day: "numeric",
             month: "long",
             year: "numeric",
-          });
+          })
+    : "";
 
   return (
     <HallShell>
@@ -76,7 +80,7 @@ export function DailyLoreHallView() {
 
           <header className="mt-6 border-b border-chalk/12 pb-8">
             <p className="text-[11px] tracking-[0.22em] text-amber uppercase">
-              🔥 GÜNLÜK OCAK KÜTÜĞÜ · {dailyLoreEntries.length} KADİM YAPRAK
+              ✦ GÜNLÜK OCAK KÜTÜĞÜ · {dailyLoreEntries.length} KADİM YAPRAK
             </p>
             <h1 className="mt-2 font-display text-4xl font-medium tracking-[-0.02em] text-chalk sm:text-6xl">
               {dailyLoreHall.title[lang]}
@@ -93,9 +97,7 @@ export function DailyLoreHallView() {
                 <span
                   aria-hidden
                   className="inline-flex h-7 w-7 items-center justify-center rounded-full border border-amber/50 bg-amber/15 text-sm text-amber"
-                >
-                  🔥
-                </span>
+                >✦</span>
                 <span className="text-[11px] font-semibold tracking-[0.22em] text-amber uppercase">
                   {ui.todayBadge} · {dateLabel}
                 </span>
@@ -176,7 +178,7 @@ export function DailyLoreHallView() {
                         </div>
                         {isToday && (
                           <span className="mt-2 inline-block border border-amber/45 bg-amber/15 px-2 py-0.5 text-[9px] font-semibold tracking-[0.18em] text-amber uppercase">
-                            🔥 BUGÜNÜN KONUSU
+                            ✦ BUGÜNÜN KONUSU
                           </span>
                         )}
                         <h3 className="mt-3 font-display text-2xl leading-snug font-medium text-chalk transition-colors group-hover:text-amber">
@@ -237,7 +239,7 @@ export function DailyLoreEntryView({ slug }: { slug: string }) {
               {ui.backToDaily}
             </Link>
             <span className="border border-amber/35 bg-amber/10 px-3 py-1 text-[10px] tracking-[0.2em] text-amber uppercase">
-              🔥 YAPRAK {String(entryIndex + 1).padStart(2, "0")} ·{" "}
+              ✦ YAPRAK {String(entryIndex + 1).padStart(2, "0")} ·{" "}
               {entry.traditionTag[lang]}
             </span>
           </div>
@@ -292,7 +294,7 @@ export function DailyLoreEntryView({ slug }: { slug: string }) {
           {/* Daily Practice */}
           <section className="mt-8 border border-amber/40 bg-gradient-to-br from-[#1b140d] via-[#131916] to-[#0b0f0d] p-6 sm:p-7">
             <h2 className="font-display text-lg font-medium text-amber sm:text-xl">
-              🔥 {practice.title}
+              ✦ {practice.title}
             </h2>
             <ol className="mt-4 space-y-3">
               {practice.steps.map((step, idx) => (

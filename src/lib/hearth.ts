@@ -271,15 +271,15 @@ const loreEntries: LoreEntry[] = [
     keywords: ["akrep yeniayi", "9 kasim", "scorpio new moon"],
     href: "/astroloji/akrep-yeniayi",
     tr: {
-      label: "♏ 9 Kasım Akrep Yeniayı Notu →",
+      label: "9 Kasım Akrep Yeniayı Notu →",
       text: "9 Kasım 2026 saat 10:02’de 16°53' Akrep’te doğan Yeniay; kriz temizliği, ortak kaynakların yeniden yapılandırılması ve küllerinden doğuş (Simurg) eşiğidir.",
     },
     en: {
-      label: "♏ 9 November Scorpio New Moon →",
+      label: "9 November Scorpio New Moon →",
       text: "The New Moon on 9 November 2026 at 16°53' Scorpio marks a threshold of crisis clearing, shared financial strategy, and rebirth from the ashes.",
     },
     sv: {
-      label: "♏ 9 november Skorpionens Nymåne →",
+      label: "9 november Skorpionens Nymåne →",
       text: "Nymånen den 9 november 2026 på 16°53' Skorpionen är en tröskel för krisrening, delad ekonomi och pånyttfödelse ur askan.",
     },
   },
@@ -287,15 +287,15 @@ const loreEntries: LoreEntry[] = [
     keywords: ["ikizler dolunayi", "24 kasim", "gemini full moon"],
     href: "/astroloji/ikizler-dolunayi",
     tr: {
-      label: "♊ 24 Kasım İkizler Dolunayı Notu →",
+      label: "24 Kasım İkizler Dolunayı Notu →",
       text: "24 Kasım 2026 saat 17:53’te 2°20' İkizler’de gerçekleşen Dolunay, Merkür ve Venüs retroları bittikten sonraki ilk büyük netlik, sözleşme ve iletişim hasadıdır.",
     },
     en: {
-      label: "♊ 24 November Gemini Full Moon →",
+      label: "24 November Gemini Full Moon →",
       text: "The Full Moon on 24 November 2026 at 2°20' Gemini brings the first great clarity and harvest of agreements after the autumn retrogrades.",
     },
     sv: {
-      label: "♊ 24 november Tvillingarnas Fullmåne →",
+      label: "24 november Tvillingarnas Fullmåne →",
       text: "Fullmånen den 24 november 2026 på 2°20' Tvillingarna ger den första stora klarheten och avtalsskörden efter höstens retrograder.",
     },
   },
@@ -303,15 +303,15 @@ const loreEntries: LoreEntry[] = [
     keywords: ["boga dolunayi", "26 ekim", "dolunay", "full moon", "fullmane"],
     href: "/astroloji/boga-dolunayi",
     tr: {
-      label: "♉ 26 Ekim Boğa Dolunayı Notu →",
+      label: "26 Ekim Boğa Dolunayı Notu →",
       text: "26 Ekim 2026’da Boğa burcunun 3. derecesinde (Ay’ın yücelim makamında) gerçekleşen Dolunay; özdeğer, somut güven, bütçe ve ikili ilişkilerdeki alma-verme dengesini hasat noktasına taşır. Yöneticisi Venüs 29° Terazi’de geri giderken 10 Ekim Yeniayında açılan dosyalar karara bağlanır.",
     },
     en: {
-      label: "♉ 26 October Taurus Full Moon Note →",
+      label: "26 October Taurus Full Moon Note →",
       text: "The Full Moon on 26 October 2026 at 3° Taurus (the Moon's exaltation) brings self-worth, tangible security, finances, and relational balance to a point of harvest, ruled by Retrograde Venus at 29° Libra.",
     },
     sv: {
-      label: "♉ 26 oktober Oxens Fullmåne →",
+      label: "26 oktober Oxens Fullmåne →",
       text: "Fullmånen den 26 oktober 2026 på 3° Oxen (Månens upphöjelse) för självvärde, påtaglig trygghet, ekonomi och relationsbalans till skörd och avgörande, styrd av retrograda Venus på 29° Vågen.",
     },
   },
@@ -443,7 +443,7 @@ export function answerFromNotes(
         answer:
           "Venus retrograde runs from 3 October to 14 November 2026: first in Scorpio (3–25 October, depth and hidden dynamics), then in Libra (25 October–14 November, balance, justice, and unfinished ties).",
         href: "/astroloji/venus-retrosu",
-        linkLabel: "♀ Read Venus Retrograde Note →",
+        linkLabel: "Read Venus Retrograde Note →",
       };
     }
     if (lang === "sv") {
@@ -451,14 +451,14 @@ export function answerFromNotes(
         answer:
           "Venus retrograd pågår 3 oktober – 14 november 2026: först i Skorpionen (3–25 oktober, djup och dolda band), sedan i Vågen (25 oktober–14 november, balans, rättvisa och oavslutade relationer).",
         href: "/astroloji/venus-retrosu",
-        linkLabel: "♀ Läs om Venus Retrograd →",
+        linkLabel: "Läs om Venus Retrograd →",
       };
     }
     return {
       answer:
         "Venüs retrosu 3 Ekim – 14 Kasım 2026 arasında iki fazda ilerliyor: 3–25 Ekim Akrep fazı (derinlik ve gizli dinamikler), 25 Ekim–14 Kasım Terazi fazı (ilişkilerde adalet, denge ve geçmiş hesaplaşmalar).",
       href: "/astroloji/venus-retrosu",
-      linkLabel: "♀ Venüs Retrosu Notuna Git →",
+      linkLabel: "Venüs Retrosu Notuna Git →",
     };
   }
 
@@ -477,14 +477,14 @@ export function answerFromNotes(
     const cleanSummary = today.summary[lang].replace(/\*\*/g, "").replace(/\*/g, "");
     const cleanClosing = today.closing[lang];
     return {
-      answer: `🔥 ${today.title[lang]} — ${cleanSummary} “${cleanClosing}”`,
+      answer: `${today.title[lang]} — ${cleanSummary} “${cleanClosing}”`,
       href: `/gunluk/${today.slug}`,
       linkLabel:
         lang === "en"
-          ? `🔥 Read Today's Hearth Leaf: ${today.title.en} →`
+          ? `Read Today's Hearth Leaf: ${today.title.en} →`
           : lang === "sv"
-            ? `🔥 Läs Dagens Härdblad: ${today.title.sv} →`
-            : `🔥 Bugünün Ocak Yaprağını Oku: ${today.title.tr} →`,
+            ? `Läs Dagens Härdblad: ${today.title.sv} →`
+            : `Bugünün Ocak Yaprağını Oku: ${today.title.tr} →`,
     };
   }
 
@@ -812,10 +812,10 @@ export function answerFromNotes(
         href: `/shop/${bestProduct.slug}`,
         linkLabel:
           lang === "en"
-            ? `⚱ Inspect ${pTitle} in Shop →`
+            ? `Inspect ${pTitle} in Shop →`
             : lang === "sv"
-              ? `⚱ Se ${pTitle} i Shop →`
-              : `⚱ ${pTitle} Eserini İncele (Shopier) →`,
+              ? `Se ${pTitle} i Shop →`
+              : `${pTitle} Eserini İncele (Shopier) →`,
       };
     }
 

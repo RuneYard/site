@@ -130,10 +130,10 @@ export function RuneSheet() {
               }`}
             >
               {lang === "en"
-                ? "📜 24 Runes Catalog (3 Aettir)"
+                ? "24 Runes Catalog (3 Aettir)"
                 : lang === "sv"
-                  ? "📜 24 Runor Katalog (3 Ättir)"
-                  : "📜 24 Rune Kataloğu (3 Aett)"}
+                  ? "24 Runor Katalog (3 Ättir)"
+                  : "24 Rune Kataloğu (3 Aett)"}
             </button>
             <button
               type="button"
@@ -145,10 +145,10 @@ export function RuneSheet() {
               }`}
             >
               {lang === "en"
-                ? "🎲 Draw Runes (Three Norns Cast)"
+                ? "Draw Runes (Three Norns Cast)"
                 : lang === "sv"
-                  ? "🎲 Dra Runor (De Tre Nornorna)"
-                  : "🎲 Rune Taşı Çek (Üç Norn Açılımı)"}
+                  ? "Dra Runor (De Tre Nornorna)"
+                  : "Rune Taşı Çek (Üç Norn Açılımı)"}
             </button>
             <button
               type="button"
@@ -160,10 +160,10 @@ export function RuneSheet() {
               }`}
             >
               {lang === "en"
-                ? "✒️ Write Your Name in Runes"
+                ? "Write Your Name in Runes"
                 : lang === "sv"
-                  ? "✒️ Skriv Ditt Namn med Runor"
-                  : "✒️ Adını Rune Alfabesiyle Yaz"}
+                  ? "Skriv Ditt Namn med Runor"
+                  : "Adını Rune Alfabesiyle Yaz"}
             </button>
             <button
               type="button"
@@ -175,10 +175,10 @@ export function RuneSheet() {
               }`}
             >
               {lang === "en"
-                ? "📊 24 Runes Meaning Table & FAQ"
+                ? "24 Runes Meaning Table & FAQ"
                 : lang === "sv"
-                  ? "📊 24 Runor Tabell & FAQ"
-                  : "📊 24 Rune Anlam Tablosu & SSS"}
+                  ? "24 Runor Tabell & FAQ"
+                  : "24 Rune Anlam Tablosu & SSS"}
             </button>
           </div>
         </div>
@@ -459,7 +459,7 @@ function RuneDoorView({ rune }: { rune: Rune }) {
             onClick={() => setShowAllRunes((prev) => !prev)}
             className="border border-chalk/20 bg-black/40 px-3 py-1 text-[10px] tracking-[0.16em] text-chalk/80 uppercase hover:border-amber/60 hover:text-amber"
           >
-            24 Rune Hızlı Geçiş ▾
+            {lang === "en" ? "24 Runes Quick Jump ▾" : lang === "sv" ? "24 Runor Snabbval ▾" : "24 Rune Hızlı Geçiş ▾"}
           </button>
         </div>
 
@@ -490,7 +490,7 @@ function RuneDoorView({ rune }: { rune: Rune }) {
           <span>
             {rune.name}{" "}
             <span className="text-2xl sm:text-3xl text-chalk/60 font-normal">
-              Rune (Rünü)
+              {lang === "en" ? "Rune" : lang === "sv" ? "Runa" : "Rune (Rünü)"}
             </span>
           </span>
         </h1>
@@ -651,10 +651,10 @@ function RuneDoorView({ rune }: { rune: Rune }) {
               <div className="flex items-center justify-between border-t border-chalk/10 bg-ink/85 px-3 py-1.5 text-[11px] text-chalk/65">
                 <span>
                   {lang === "tr"
-                    ? "🔍 Şemayı tam ekran incelemek için dokunun"
+                    ? "⌕ Şemayı tam ekran incelemek için dokunun"
                     : lang === "sv"
-                    ? "🔍 Tryck på schemat för helskärmsvisning"
-                    : "🔍 Tap diagram to inspect full-screen"}
+                    ? "⌕ Tryck på schemat för helskärmsvisning"
+                    : "⌕ Tap diagram to inspect full-screen"}
                 </span>
               </div>
             </button>
@@ -697,7 +697,7 @@ function RuneDoorView({ rune }: { rune: Rune }) {
         <ShopBridge context="runes" />
 
         <ShareBar
-          title={`${rune.glyph} ${rune.name} Rune (Rünü) — ${rune.subtitle[lang]}`}
+          title={`${rune.glyph} ${rune.name} ${lang === "en" ? "Rune" : lang === "sv" ? "Runa" : "Rune (Rünü)"} — ${rune.subtitle[lang]}`}
           path={`/runler/${rune.slug}`}
         />
 

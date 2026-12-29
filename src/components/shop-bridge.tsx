@@ -59,7 +59,7 @@ const BRIDGE_COPY = {
       mezopotamya: "Güneş-Ay İksirleri ve Klasik Gökyüzü Danışmanlığı",
     },
     inspect: "İncele",
-    buy: "Shopier ile Satın Al →",
+    buy: "SHOPIER ile Satın Al →",
     allShop: "Tüm Shopier Mağazasını Gör (19 Eser) →",
   },
   en: {
@@ -73,7 +73,7 @@ const BRIDGE_COPY = {
       mezopotamya: "Solar-Lunar Elixirs & Classical Sky Consultations",
     },
     inspect: "Details",
-    buy: "Buy via Shopier →",
+    buy: "Buy via SHOPIER →",
     allShop: "View Full Shopier Store (19 Works) →",
   },
   sv: {
@@ -87,7 +87,7 @@ const BRIDGE_COPY = {
       mezopotamya: "Sol- & Månelixir samt Astrologisk Konsultation",
     },
     inspect: "Detaljer",
-    buy: "Köp via Shopier →",
+    buy: "Köp via SHOPIER →",
     allShop: "Visa Hela Butiken (19 Verk) →",
   },
 } as const;
@@ -107,7 +107,7 @@ export function ShopBridge({ context }: { context: BridgeContext }) {
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <span className="text-[10px] font-semibold tracking-[0.22em] text-amber uppercase">
-          ⚱ {ui.badge}
+          ◈ {ui.badge}
         </span>
         <Link
           href="/shop"
@@ -172,7 +172,7 @@ export function ShopBridge({ context }: { context: BridgeContext }) {
                 href={product.shopierUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center border border-[#e5be73] bg-[#d4a857] px-2.5 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#141a1c] hover:bg-[#e5be73] transition text-center"
+                lang="en" className="flex items-center justify-center border border-[#e5be73] bg-[#d4a857] px-2.5 py-2 text-[10px] font-bold uppercase tracking-[0.14em] text-[#141a1c] hover:bg-[#e5be73] transition text-center whitespace-nowrap"
               >
                 {ui.buy}
               </a>
@@ -281,7 +281,7 @@ export function ScholarSeal({ context }: { context: BridgeContext }) {
   return (
     <div className="mt-8 border border-chalk/14 bg-ink/65 px-5 py-4">
       <p className="text-[10px] font-semibold tracking-[0.22em] text-amber uppercase">
-        📜 {s.title}
+        ✦ {s.title}
       </p>
       <p className="mt-1.5 text-xs leading-6 text-chalk/72">{s.body}</p>
     </div>
@@ -491,7 +491,7 @@ export function IntentionMatcher() {
             href={current.roomHref}
             className="border border-amber/45 bg-amber/10 px-3.5 py-1.5 tracking-[0.15em] text-amber uppercase hover:bg-amber hover:text-ink transition"
           >
-            📖 {current.roomLabel[lang]} →
+            {current.roomLabel[lang]} →
           </Link>
           <Link
             href={current.runeHref}
@@ -539,7 +539,7 @@ export function IntentionMatcher() {
                   rel="noopener noreferrer"
                   className="flex-1 border border-[#e5be73] bg-[#d4a857] py-1.5 text-center text-[10px] font-bold uppercase tracking-[0.14em] text-[#141a1c] hover:bg-[#e5be73]"
                 >
-                  Shopier →
+                  SHOPIER →
                 </a>
               </div>
             </div>

@@ -228,7 +228,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
       "tr": [
         {
           "heading": "Keldani Sırası ve Yörünge Hiyerarşisi",
-          "body": "♄ Satürn → ♃ Jüpiter → ♂ Mars → ☉ Güneş → ♀ Venüs → ☿ Merkür → ☽ Ay dizilimi, antik kozmolojinin omurgasıdır. Bir gezegenin zodyakı tamamlama süresi ne kadar uzunsa, haritada ve transitlerde bıraktığı iz o kadar yapısal ve uzun vadelidir. Satürn bir burçta yaklaşık 2.5 yıl, Jüpiter 1 yıl, Mars 1.5–2 ay, Güneş 1 ay, Ay ise yalnızca 2.5 gün kalır."
+          "body": "♄ Satürn → ♃ Jüpiter → Mars → ☉ Güneş → Venüs → ☿ Merkür → ☽ Ay dizilimi, antik kozmolojinin omurgasıdır. Bir gezegenin zodyakı tamamlama süresi ne kadar uzunsa, haritada ve transitlerde bıraktığı iz o kadar yapısal ve uzun vadelidir. Satürn bir burçta yaklaşık 2.5 yıl, Jüpiter 1 yıl, Mars 1.5–2 ay, Güneş 1 ay, Ay ise yalnızca 2.5 gün kalır."
         },
         {
           "heading": "Temel Asaletler: Yöneticilik (Domicile) ve Yücelim (Exaltation)",
@@ -242,7 +242,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
       "en": [
         {
           "heading": "The Chaldean Order and Orbital Hierarchy",
-          "body": "The sequence ♄ Saturn → ♃ Jupiter → ♂ Mars → ☉ Sun → ♀ Venus → ☿ Mercury → ☽ Moon is the backbone of ancient cosmology. The longer a planet's orbital period, the more structural and enduring its imprint in natal charts and transits. Saturn spends roughly 2.5 years in a sign, Jupiter 1 year, Mars 1.5–2 months, the Sun 1 month, and the Moon only 2.5 days."
+          "body": "The sequence ♄ Saturn → ♃ Jupiter → Mars → ☉ Sun → Venus → ☿ Mercury → ☽ Moon is the backbone of ancient cosmology. The longer a planet's orbital period, the more structural and enduring its imprint in natal charts and transits. Saturn spends roughly 2.5 years in a sign, Jupiter 1 year, Mars 1.5–2 months, the Sun 1 month, and the Moon only 2.5 days."
         },
         {
           "heading": "Essential Dignities: Domicile and Exaltation",
@@ -256,7 +256,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
       "sv": [
         {
           "heading": "Den kaldeiska ordningen och omloppshierarkin",
-          "body": "Följden ♄ Saturnus → ♃ Jupiter → ♂ Mars → ☉ Solen → ♀ Venus → ☿ Merkurius → ☽ Månen är den antika kosmologins ryggrad. Ju längre omloppstid, desto mer strukturellt avtryck. Saturnus tillbringar cirka 2,5 år i ett tecken, Jupiter 1 år, Solen 1 månad och Månen 2,5 dagar."
+          "body": "Följden ♄ Saturnus → ♃ Jupiter → Mars → ☉ Solen → Venus → ☿ Merkurius → ☽ Månen är den antika kosmologins ryggrad. Ju längre omloppstid, desto mer strukturellt avtryck. Saturnus tillbringar cirka 2,5 år i ett tecken, Jupiter 1 år, Solen 1 månad och Månen 2,5 dagar."
         },
         {
           "heading": "Essentiella värdigheter: Domicil och Exaltation",
@@ -272,27 +272,27 @@ export const astrologyDoors: TraditionSubDoor[] = [
       "tr": [
         "♄ Satürn (Phainōn · 29.46 Yıl): Soğuk ve kuru, Gündüz sekti. Yöneticilik: Oğlak ve Kova · Yücelim: Terazi (21°) · Zaman, sınır, sabır, mimari ve kalıcı yapı.",
         "♃ Jüpiter (Phaethōn · 11.86 Yıl): Sıcak ve nemli, Gündüz sekti. Yöneticilik: Yay ve Balık · Yücelim: Yengeç (15°) · Büyüme, adalet, bilgelik, bereket ve koruyucu ölçü.",
-        "♂ Mars (Pyroeis · 687 Gün): Sıcak ve kuru, Gece sekti. Yöneticilik: Koç ve Akrep · Yücelim: Oğlak (28°) · İrade, keskinlik, savunma, eylem gücü ve ayırma yetisi.",
+        "Mars (Pyroeis · 687 Gün): Sıcak ve kuru, Gece sekti. Yöneticilik: Koç ve Akrep · Yücelim: Oğlak (28°) · İrade, keskinlik, savunma, eylem gücü ve ayırma yetisi.",
         "☉ Güneş (Hēlios · 365.25 Gün): Sıcak ve kuru, Gündüz sekti önderi. Yöneticilik: Aslan · Yücelim: Koç (19°) · Bilinç, ruh (pneuma), otorite, merkez ve görünürlük.",
-        "♀ Venüs (Phōsphoros · 224.7 Gün): Soğuk ve nemli, Gece sekti. Yöneticilik: Boğa ve Terazi · Yücelim: Balık (27°) · Uyum, estetik, bağ kurma, değer ve uzlaşı.",
+        "Venüs (Phōsphoros · 224.7 Gün): Soğuk ve nemli, Gece sekti. Yöneticilik: Boğa ve Terazi · Yücelim: Balık (27°) · Uyum, estetik, bağ kurma, değer ve uzlaşı.",
         "☿ Merkür (Stilbōn · 87.97 Gün): Doğu'da gündüz, Batı'da gece sekti. Yöneticilik: İkizler ve Başak · Yücelim: Başak (15°) · Dil, mantık, ticaret, yazı, analiz ve eşik bekçiliği.",
         "☽ Ay (Selēnē · 27.32 Gün): Soğuk ve nemli, Gece sekti önderi. Yöneticilik: Yengeç · Yücelim: Boğa (3°) · Beden (soma), hafıza, beslenme, alışkanlık ve gelgit ritmi."
       ],
       "en": [
         "♄ Saturn (Phainōn · 29.46 Years): Cold and dry, Diurnal sect. Domicile: Capricorn & Aquarius · Exaltation: Libra (21°) · Time, boundary, patience, architecture, and enduring structure.",
         "♃ Jupiter (Phaethōn · 11.86 Years): Hot and moist, Diurnal sect. Domicile: Sagittarius & Pisces · Exaltation: Cancer (15°) · Growth, justice, wisdom, abundance, and protective measure.",
-        "♂ Mars (Pyroeis · 687 Days): Hot and dry, Nocturnal sect. Domicile: Aries & Scorpio · Exaltation: Capricorn (28°) · Will, sharpness, defense, executive drive, and severance.",
+        "Mars (Pyroeis · 687 Days): Hot and dry, Nocturnal sect. Domicile: Aries & Scorpio · Exaltation: Capricorn (28°) · Will, sharpness, defense, executive drive, and severance.",
         "☉ Sun (Hēlios · 365.25 Days): Hot and dry, Diurnal sect leader. Domicile: Leo · Exaltation: Aries (19°) · Consciousness, spirit (pneuma), authority, center, and visibility.",
-        "♀ Venus (Phōsphoros · 224.7 Days): Cold and moist, Nocturnal sect. Domicile: Taurus & Libra · Exaltation: Pisces (27°) · Harmony, aesthetics, bonding, value, and reconciliation.",
+        "Venus (Phōsphoros · 224.7 Days): Cold and moist, Nocturnal sect. Domicile: Taurus & Libra · Exaltation: Pisces (27°) · Harmony, aesthetics, bonding, value, and reconciliation.",
         "☿ Mercury (Stilbōn · 87.97 Days): Diurnal when morning star, Nocturnal when evening star. Domicile: Gemini & Virgo · Exaltation: Virgo (15°) · Language, logic, trade, writing, and analysis.",
         "☽ Moon (Selēnē · 27.32 Days): Cold and moist, Nocturnal sect leader. Domicile: Cancer · Exaltation: Taurus (3°) · Body (soma), memory, nurture, habit, and tidal rhythm."
       ],
       "sv": [
         "♄ Saturnus (Phainōn · 29,46 år): Kall och torr, dagsekt. Domicil: Stenbocken & Vattumannen · Exaltation: Vågen (21°) · Tid, gräns, tålamod och varaktig struktur.",
         "♃ Jupiter (Phaethōn · 11,86 år): Varm och fuktig, dagsekt. Domicil: Skytten & Fiskarna · Exaltation: Kräftan (15°) · Växt, rättvisa, visdom och överflöd.",
-        "♂ Mars (Pyroeis · 687 dagar): Varm och torr, nattsekt. Domicil: Väduren & Skorpionen · Exaltation: Stenbocken (28°) · Vilja, skärpa, försvar och handlingskraft.",
+        "Mars (Pyroeis · 687 dagar): Varm och torr, nattsekt. Domicil: Väduren & Skorpionen · Exaltation: Stenbocken (28°) · Vilja, skärpa, försvar och handlingskraft.",
         "☉ Solen (Hēlios · 365,25 dagar): Varm och torr, dagsektens ledare. Domicil: Lejonet · Exaltation: Väduren (19°) · Medvetande, ande (pneuma), auktoritet och centrum.",
-        "♀ Venus (Phōsphoros · 224,7 dagar): Kall och fuktig, nattsekt. Domicil: Oxen & Vågen · Exaltation: Fiskarna (27°) · Harmoni, estetik, band, värde och försoning.",
+        "Venus (Phōsphoros · 224,7 dagar): Kall och fuktig, nattsekt. Domicil: Oxen & Vågen · Exaltation: Fiskarna (27°) · Harmoni, estetik, band, värde och försoning.",
         "☿ Merkurius (Stilbōn · 87,97 dagar): Gemensam sekt. Domicil: Tvillingarna & Jungfrun · Exaltation: Jungfrun (15°) · Språk, logik, skrift och analys.",
         "☽ Månen (Selēnē · 27,32 dagar): Kall och fuktig, nattsektens ledare. Domicil: Kräftan · Exaltation: Oxen (3°) · Kropp (soma), minne, näring och rytm."
       ]
@@ -332,7 +332,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
   },
   {
     "slug": "on-iki-burc-ve-nitelikler",
-    "glyph": "♈",
+    "glyph": "",
     "image": "/astroloji/on-iki-burc-matris.jpg",
     "itemImages": [
       "/astroloji/sign-01-aries.jpg",
@@ -429,46 +429,46 @@ export const astrologyDoors: TraditionSubDoor[] = [
     },
     "items": {
       "tr": [
-        "♈ Koç (Aries · 0°–30°): Ateş ve Öncü (İlkbahar Ekinoksu). Yönetici: ♂ Mars · Yücelim: ☉ Güneş (19°) · İlk kıvılcım, cesaret, başlangıç ve doğrudan eylem.",
-        "♉ Boğa (Taurus · 30°–60°): Toprak ve Sabit. Yönetici: ♀ Venüs · Yücelim: ☽ Ay (3°) · Toprağın köklenmesi, somut değer, duyusal dinginlik ve kalıcılık.",
-        "♊ İkizler (Gemini · 60°–90°): Hava ve Değişken. Yönetici: ☿ Merkür · Çift bedenli burç; merak, dil, bağlantı kurma, zihinsel çeviklik ve diyalog.",
-        "♋ Yengeç (Cancer · 90°–120°): Su ve Öncü (Yaz Gündönümü). Yönetici: ☽ Ay · Yücelim: ♃ Jüpiter (15°) · Koruyucu kabuk, hafıza, rahim, aidiyet ve besleme.",
-        "♌ Aslan (Leo · 120°–150°): Ateş ve Sabit. Yönetici: ☉ Güneş · Sabit ateşin merkezi; kalp, yaratıcı özgüven, sadakat, cömertlik ve egemen duruş.",
-        "♍ Başak (Virgo · 150°–180°): Toprak ve Değişken. Yönetici ve Yücelim: ☿ Merkür (15°) · Hasat ayrımı, ustalık, analiz, arındırma ve pratik düzen.",
-        "♎ Terazi (Libra · 180°–210°): Hava ve Öncü (Sonbahar Ekinoksu). Yönetici: ♀ Venüs · Yücelim: ♄ Satürn (21°) · Terazi kefesi, adalet, ölçü, diplomasi ve sözleşme.",
-        "♏ Akrep (Scorpio · 210°–240°): Su ve Sabit. Yönetici: ♂ Mars · Derin ve durgun su; kriz yönetimi, stratejik direnç, gizem ve köklü dönüşüm.",
-        "♐ Yay (Sagittarius · 240°–270°): Ateş ve Değişken. Yönetici: ♃ Jüpiter · Okçunun ufuk hedefi; felsefe, anlam arayışı, uzak yollar ve etik vizyon.",
-        "♑ Oğlak (Capricornus · 270°–300°): Toprak ve Öncü (Kış Gündönümü). Yönetici: ♄ Satürn · Yücelim: ♂ Mars (28°) · Dağ zirvesi, disiplin, devlet/kurum inşası ve ustalık.",
-        "♒ Kova (Aquarius · 300°–330°): Hava ve Sabit. Yönetici: ♄ Satürn · Sabit zihinsel ilkeler, kolektif sistemler, entelektüel bağımsızlık ve soğukkanlı vizyon.",
-        "♓ Balık (Pisces · 330°–360°): Su ve Değişken. Yönetici: ♃ Jüpiter · Yücelim: ♀ Venüs (27°) · Okyanusa karışan nehirler; şefkat, hayal gücü, çözülme ve bütünlük."
+        "Koç (Aries · 0°–30°): Ateş ve Öncü (İlkbahar Ekinoksu). Yönetici: Mars · Yücelim: ☉ Güneş (19°) · İlk kıvılcım, cesaret, başlangıç ve doğrudan eylem.",
+        "Boğa (Taurus · 30°–60°): Toprak ve Sabit. Yönetici: Venüs · Yücelim: ☽ Ay (3°) · Toprağın köklenmesi, somut değer, duyusal dinginlik ve kalıcılık.",
+        "İkizler (Gemini · 60°–90°): Hava ve Değişken. Yönetici: ☿ Merkür · Çift bedenli burç; merak, dil, bağlantı kurma, zihinsel çeviklik ve diyalog.",
+        "Yengeç (Cancer · 90°–120°): Su ve Öncü (Yaz Gündönümü). Yönetici: ☽ Ay · Yücelim: ♃ Jüpiter (15°) · Koruyucu kabuk, hafıza, rahim, aidiyet ve besleme.",
+        "Aslan (Leo · 120°–150°): Ateş ve Sabit. Yönetici: ☉ Güneş · Sabit ateşin merkezi; kalp, yaratıcı özgüven, sadakat, cömertlik ve egemen duruş.",
+        "Başak (Virgo · 150°–180°): Toprak ve Değişken. Yönetici ve Yücelim: ☿ Merkür (15°) · Hasat ayrımı, ustalık, analiz, arındırma ve pratik düzen.",
+        "Terazi (Libra · 180°–210°): Hava ve Öncü (Sonbahar Ekinoksu). Yönetici: Venüs · Yücelim: ♄ Satürn (21°) · Terazi kefesi, adalet, ölçü, diplomasi ve sözleşme.",
+        "Akrep (Scorpio · 210°–240°): Su ve Sabit. Yönetici: Mars · Derin ve durgun su; kriz yönetimi, stratejik direnç, gizem ve köklü dönüşüm.",
+        "Yay (Sagittarius · 240°–270°): Ateş ve Değişken. Yönetici: ♃ Jüpiter · Okçunun ufuk hedefi; felsefe, anlam arayışı, uzak yollar ve etik vizyon.",
+        "Oğlak (Capricornus · 270°–300°): Toprak ve Öncü (Kış Gündönümü). Yönetici: ♄ Satürn · Yücelim: Mars (28°) · Dağ zirvesi, disiplin, devlet/kurum inşası ve ustalık.",
+        "Kova (Aquarius · 300°–330°): Hava ve Sabit. Yönetici: ♄ Satürn · Sabit zihinsel ilkeler, kolektif sistemler, entelektüel bağımsızlık ve soğukkanlı vizyon.",
+        "Balık (Pisces · 330°–360°): Su ve Değişken. Yönetici: ♃ Jüpiter · Yücelim: Venüs (27°) · Okyanusa karışan nehirler; şefkat, hayal gücü, çözülme ve bütünlük."
       ],
       "en": [
-        "♈ Aries (0°–30°): Fire & Cardinal (Vernal Equinox). Ruler: ♂ Mars · Exaltation: ☉ Sun (19°) · First spark, courage, initiation, and direct action.",
-        "♉ Taurus (30°–60°): Earth & Fixed. Ruler: ♀ Venus · Exaltation: ☽ Moon (3°) · Rooting in earth, tangible value, sensory calm, and permanence.",
-        "♊ Gemini (60°–90°): Air & Mutable. Ruler: ☿ Mercury · Double-bodied sign; curiosity, language, connection, mental agility, and dialogue.",
-        "♋ Cancer (90°–120°): Water & Cardinal (Summer Solstice). Ruler: ☽ Moon · Exaltation: ♃ Jupiter (15°) · Protective shell, memory, belonging, and nurture.",
-        "♌ Leo (120°–150°): Fire & Fixed. Ruler: ☉ Sun · Center of fixed fire; heart, creative confidence, loyalty, generosity, and sovereign presence.",
-        "♍ Virgo (150°–180°): Earth & Mutable. Ruler & Exaltation: ☿ Mercury (15°) · Harvest discernment, craft, analysis, refinement, and practical order.",
-        "♎ Libra (180°–210°): Air & Cardinal (Autumnal Equinox). Ruler: ♀ Venus · Exaltation: ♄ Saturn (21°) · The scales, justice, measure, diplomacy, and covenant.",
-        "♏ Scorpio (210°–240°): Water & Fixed. Ruler: ♂ Mars · Deep still water; crisis mastery, strategic endurance, depth, and radical transformation.",
-        "♐ Sagittarius (240°–270°): Fire & Mutable. Ruler: ♃ Jupiter · The archer's horizon; philosophy, search for meaning, distant journeys, and ethical vision.",
-        "♑ Capricorn (270°–300°): Earth & Cardinal (Winter Solstice). Ruler: ♄ Saturn · Exaltation: ♂ Mars (28°) · Mountain summit, discipline, structural mastery, and endurance.",
-        "♒ Aquarius (300°–330°): Air & Fixed. Ruler: ♄ Saturn · Fixed intellectual principles, collective systems, independence, and composed vision.",
-        "♓ Pisces (330°–360°): Water & Mutable. Ruler: ♃ Jupiter · Exaltation: ♀ Venus (27°) · Rivers merging into the ocean; compassion, imagination, and wholeness."
+        "Aries (0°–30°): Fire & Cardinal (Vernal Equinox). Ruler: Mars · Exaltation: ☉ Sun (19°) · First spark, courage, initiation, and direct action.",
+        "Taurus (30°–60°): Earth & Fixed. Ruler: Venus · Exaltation: ☽ Moon (3°) · Rooting in earth, tangible value, sensory calm, and permanence.",
+        "Gemini (60°–90°): Air & Mutable. Ruler: ☿ Mercury · Double-bodied sign; curiosity, language, connection, mental agility, and dialogue.",
+        "Cancer (90°–120°): Water & Cardinal (Summer Solstice). Ruler: ☽ Moon · Exaltation: ♃ Jupiter (15°) · Protective shell, memory, belonging, and nurture.",
+        "Leo (120°–150°): Fire & Fixed. Ruler: ☉ Sun · Center of fixed fire; heart, creative confidence, loyalty, generosity, and sovereign presence.",
+        "Virgo (150°–180°): Earth & Mutable. Ruler & Exaltation: ☿ Mercury (15°) · Harvest discernment, craft, analysis, refinement, and practical order.",
+        "Libra (180°–210°): Air & Cardinal (Autumnal Equinox). Ruler: Venus · Exaltation: ♄ Saturn (21°) · The scales, justice, measure, diplomacy, and covenant.",
+        "Scorpio (210°–240°): Water & Fixed. Ruler: Mars · Deep still water; crisis mastery, strategic endurance, depth, and radical transformation.",
+        "Sagittarius (240°–270°): Fire & Mutable. Ruler: ♃ Jupiter · The archer's horizon; philosophy, search for meaning, distant journeys, and ethical vision.",
+        "Capricorn (270°–300°): Earth & Cardinal (Winter Solstice). Ruler: ♄ Saturn · Exaltation: Mars (28°) · Mountain summit, discipline, structural mastery, and endurance.",
+        "Aquarius (300°–330°): Air & Fixed. Ruler: ♄ Saturn · Fixed intellectual principles, collective systems, independence, and composed vision.",
+        "Pisces (330°–360°): Water & Mutable. Ruler: ♃ Jupiter · Exaltation: Venus (27°) · Rivers merging into the ocean; compassion, imagination, and wholeness."
       ],
       "sv": [
-        "♈ Väduren (0°–30°): Eld & Kardinal (Vårdagjämning). Härskare: ♂ Mars · Exaltation: ☉ Solen (19°) · Första gnistan, mod, initiativ och direkt handling.",
-        "♉ Oxen (30°–60°): Jord & Fast. Härskare: ♀ Venus · Exaltation: ☽ Månen (3°) · Förankring i jorden, påtagligt värde, sinnesro och varaktighet.",
-        "♊ Tvillingarna (60°–90°): Luft & Föränderlig. Härskare: ☿ Merkurius · Dubbelkroppat tecken; nyfikenhet, språk, förbindelse och dialog.",
-        "♋ Kräftan (90°–120°): Vatten & Kardinal (Sommarsolstånd). Härskare: ☽ Månen · Exaltation: ♃ Jupiter (15°) · Skyddande skal, minne, tillhörighet och omsorg.",
-        "♌ Lejonet (120°–150°): Eld & Fast. Härskare: ☉ Solen · Fast elds centrum; hjärta, skapande självförtroende, lojalitet och suverän närvaro.",
-        "♍ Jungfrun (150°–180°): Jord & Föränderlig. Härskare & Exaltation: ☿ Merkurius (15°) · Skördens urskiljning, hantverk, analys och praktisk ordning.",
-        "♎ Vågen (180°–210°): Luft & Kardinal (Höstdagjämning). Härskare: ♀ Venus · Exaltation: ♄ Saturnus (21°) · Vågskålarna, rättvisa, mått och förbund.",
-        "♏ Skorpionen (210°–240°): Vatten & Fast. Härskare: ♂ Mars · Djupt stilla vatten; strategisk uthållighet, djup och genomgripande förvandling.",
-        "♐ Skytten (240°–270°): Eld & Föränderlig. Härskare: ♃ Jupiter · Bågskyttens horisont; filosofi, meningssökande, långa resor och etisk blick.",
-        "♑ Stenbocken (270°–300°): Jord & Kardinal (Vintersolstånd). Härskare: ♄ Saturnus · Exaltation: ♂ Mars (28°) · Bergstoppen, disciplin och strukturellt mästerskap.",
-        "♒ Vattumannen (300°–330°): Luft & Fast. Härskare: ♄ Saturnus · Fasta intellektuella principer, kollektiva system och oberoende blick.",
-        "♓ Fiskarna (330°–360°): Vatten & Föränderlig. Härskare: ♃ Jupiter · Exaltation: ♀ Venus (27°) · Floder som möter havet; medkänsla, fantasi och helhet."
+        "Väduren (0°–30°): Eld & Kardinal (Vårdagjämning). Härskare: Mars · Exaltation: ☉ Solen (19°) · Första gnistan, mod, initiativ och direkt handling.",
+        "Oxen (30°–60°): Jord & Fast. Härskare: Venus · Exaltation: ☽ Månen (3°) · Förankring i jorden, påtagligt värde, sinnesro och varaktighet.",
+        "Tvillingarna (60°–90°): Luft & Föränderlig. Härskare: ☿ Merkurius · Dubbelkroppat tecken; nyfikenhet, språk, förbindelse och dialog.",
+        "Kräftan (90°–120°): Vatten & Kardinal (Sommarsolstånd). Härskare: ☽ Månen · Exaltation: ♃ Jupiter (15°) · Skyddande skal, minne, tillhörighet och omsorg.",
+        "Lejonet (120°–150°): Eld & Fast. Härskare: ☉ Solen · Fast elds centrum; hjärta, skapande självförtroende, lojalitet och suverän närvaro.",
+        "Jungfrun (150°–180°): Jord & Föränderlig. Härskare & Exaltation: ☿ Merkurius (15°) · Skördens urskiljning, hantverk, analys och praktisk ordning.",
+        "Vågen (180°–210°): Luft & Kardinal (Höstdagjämning). Härskare: Venus · Exaltation: ♄ Saturnus (21°) · Vågskålarna, rättvisa, mått och förbund.",
+        "Skorpionen (210°–240°): Vatten & Fast. Härskare: Mars · Djupt stilla vatten; strategisk uthållighet, djup och genomgripande förvandling.",
+        "Skytten (240°–270°): Eld & Föränderlig. Härskare: ♃ Jupiter · Bågskyttens horisont; filosofi, meningssökande, långa resor och etisk blick.",
+        "Stenbocken (270°–300°): Jord & Kardinal (Vintersolstånd). Härskare: ♄ Saturnus · Exaltation: Mars (28°) · Bergstoppen, disciplin och strukturellt mästerskap.",
+        "Vattumannen (300°–330°): Luft & Fast. Härskare: ♄ Saturnus · Fasta intellektuella principer, kollektiva system och oberoende blick.",
+        "Fiskarna (330°–360°): Vatten & Föränderlig. Härskare: ♃ Jupiter · Exaltation: Venus (27°) · Floder som möter havet; medkänsla, fantasi och helhet."
       ]
     },
     "practice": {
@@ -1027,21 +1027,21 @@ export const astrologyDoors: TraditionSubDoor[] = [
         "I. Dekan (0° – 10°) — Burcun tohum ve ilk atılım evresi; arketipin en saf, doğrudan ve filtresiz tezahürü.",
         "II. Dekan (10° – 20°) — Burcun kök salma, yoğunlaşma ve kurumsal yapı kazanma evresi; merkez omurga.",
         "III. Dekan (20° – 30°) — Burcun olgunlaşma, dönüşüm ve bir sonraki burca geçiş eşiği (Anaretik sınır öncesi).",
-        "Keldani Gezegen Sırası — En yavaş gezegenden en hızlıya: Satürn (♄), Jüpiter (♃), Mars (♂), Güneş (☉), Venüs (♀), Merkür (☿), Ay (☽).",
+        "Keldani Gezegen Sırası — En yavaş gezegenden en hızlıya: Satürn (♄), Jüpiter (♃), Mars (), Güneş (☉), Venüs (), Merkür (☿), Ay (☽).",
         "Sothis (Sirius) Doğuşu — Mısır'da Nil'in taşmasını ve 36 dekanlık kutsal yılın sıfırlanmasını müjdeleyen baş yıldız."
       ],
       "en": [
         "First Decan (0° – 10°) — The seed and initial impulse of the sign; its most direct expression.",
         "Second Decan (10° – 20°) — Consolidation, stabilization, and structural center of the sign.",
         "Third Decan (20° – 30°) — Maturation, synthesis, and threshold toward the next sign.",
-        "Chaldean Planetary Order — Slowest to fastest: Saturn (♄), Jupiter (♃), Mars (♂), Sun (☉), Venus (♀), Mercury (☿), Moon (☽).",
+        "Chaldean Planetary Order — Slowest to fastest: Saturn (♄), Jupiter (♃), Mars (), Sun (☉), Venus (), Mercury (☿), Moon (☽).",
         "Heliacal Rising of Sothis (Sirius) — Herald of the Nile inundation and reset of the 36-decan sacred year."
       ],
       "sv": [
         "First Decan (0° – 10°) — The seed and initial impulse of the sign; its most direct expression.",
         "Second Decan (10° – 20°) — Consolidation, stabilization, and structural center of the sign.",
         "Third Decan (20° – 30°) — Maturation, synthesis, and threshold toward the next sign.",
-        "Chaldean Planetary Order — Slowest to fastest: Saturn (♄), Jupiter (♃), Mars (♂), Sun (☉), Venus (♀), Mercury (☿), Moon (☽).",
+        "Chaldean Planetary Order — Slowest to fastest: Saturn (♄), Jupiter (♃), Mars (), Sun (☉), Venus (), Mercury (☿), Moon (☽).",
         "Heliacal Rising of Sothis (Sirius) — Herald of the Nile inundation and reset of the 36-decan sacred year."
       ]
     },
@@ -1387,7 +1387,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
       "tr": [
         {
           "heading": "Altı Antiscia Burç Çifti ve 30° Toplam Kuralı",
-          "body": "Gündönümü aynasında birbirini yansıtan altı çift şunlardır: **İkizler ↔ Yengeç**, **Boğa ↔ Aslan**, **Koç ↔ Başak**, **Balık ↔ Terazi**, **Kova ↔ Akrep** ve **Oğlak ↔ Yay**. Herhangi bir derecenin Antiscia karşılığını bulmak için onu **30°'den çıkarmanız** yeterlidir: Örneğin `12° Boğa`nın Antiscia noktası `18° Aslan`dır (`12° + 18° = 30°`)."
+          "body": "Gündönümü aynasında birbirini yansıtan altı çift şunlardır: **İkizler — Yengeç**, **Boğa — Aslan**, **Koç — Başak**, **Balık — Terazi**, **Kova — Akrep** ve **Oğlak — Yay**. Herhangi bir derecenin Antiscia karşılığını bulmak için onu **30°'den çıkarmanız** yeterlidir: Örneğin `12° Boğa`nın Antiscia noktası `18° Aslan`dır (`12° + 18° = 30°`)."
         },
         {
           "heading": "Haritada ve Sinastride Gizli Köprüler",
@@ -1397,7 +1397,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
       "en": [
         {
           "heading": "The Six Antiscia Sign Pairs and the 30-Degree Rule",
-          "body": "The six mirrored pairs across the solstice axis are **Gemini ↔ Cancer**, **Taurus ↔ Leo**, **Aries ↔ Virgo**, **Pisces ↔ Libra**, **Aquarius ↔ Scorpio**, and **Capricorn ↔ Sagittarius**. The exact degree always sums to **30°**: thus the antiscion of `12° Taurus` is `18° Leo` (`12° + 18° = 30°`)."
+          "body": "The six mirrored pairs across the solstice axis are **Gemini — Cancer**, **Taurus — Leo**, **Aries — Virgo**, **Pisces — Libra**, **Aquarius — Scorpio**, and **Capricorn — Sagittarius**. The exact degree always sums to **30°**: thus the antiscion of `12° Taurus` is `18° Leo` (`12° + 18° = 30°`)."
         },
         {
           "heading": "Hidden Bridges in Natal Charts and Synastry",
@@ -1407,7 +1407,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
       "sv": [
         {
           "heading": "The Six Antiscia Sign Pairs and the 30-Degree Rule",
-          "body": "The six mirrored pairs across the solstice axis are **Gemini ↔ Cancer**, **Taurus ↔ Leo**, **Aries ↔ Virgo**, **Pisces ↔ Libra**, **Aquarius ↔ Scorpio**, and **Capricorn ↔ Sagittarius**. The exact degree always sums to **30°**: thus the antiscion of `12° Taurus` is `18° Leo` (`12° + 18° = 30°`)."
+          "body": "The six mirrored pairs across the solstice axis are **Gemini — Cancer**, **Taurus — Leo**, **Aries — Virgo**, **Pisces — Libra**, **Aquarius — Scorpio**, and **Capricorn — Sagittarius**. The exact degree always sums to **30°**: thus the antiscion of `12° Taurus` is `18° Leo` (`12° + 18° = 30°`)."
         },
         {
           "heading": "Hidden Bridges in Natal Charts and Synastry",
@@ -1417,23 +1417,23 @@ export const astrologyDoors: TraditionSubDoor[] = [
     },
     "items": {
       "tr": [
-        "İkizler ↔ Yengeç & Oğlak ↔ Yay — Gündönümü ekseninin hemen iki yanındaki komşu ayna çiftleri.",
-        "Boğa ↔ Aslan & Kova ↔ Akrep — Sabit burçların birbirine gizli kavuşumla bağlanan ışık ikizleri.",
-        "Koç ↔ Başak & Balık ↔ Terazi — Normalde birbirini görmeyen (150° / Inconjunct) burçların gizli gündönümü köprüsü.",
+        "İkizler — Yengeç & Oğlak — Yay — Gündönümü ekseninin hemen iki yanındaki komşu ayna çiftleri.",
+        "Boğa — Aslan & Kova — Akrep — Sabit burçların birbirine gizli kavuşumla bağlanan ışık ikizleri.",
+        "Koç — Başak & Balık — Terazi — Normalde birbirini görmeyen (150° / Inconjunct) burçların gizli gündönümü köprüsü.",
         "30° Tamamlama Formülü — Bir gezegenin burç içi derecesini 30°'den çıkarıp ayna burcuna yerleştirme hesabı.",
         "Contra-Antiscia — Antiscia noktasının tam 180° karşısındaki derece (Ekinoks aynası)."
       ],
       "en": [
-        "Gemini ↔ Cancer & Capricorn ↔ Sagittarius — Adjacent mirror pairs flanking the solstice axis.",
-        "Taurus ↔ Leo & Aquarius ↔ Scorpio — Fixed signs linked by hidden solstice symmetry.",
-        "Aries ↔ Virgo & Pisces ↔ Libra — Sign pairs normally inconjunct (150°), bridged by equal daylight.",
+        "Gemini — Cancer & Capricorn — Sagittarius — Adjacent mirror pairs flanking the solstice axis.",
+        "Taurus — Leo & Aquarius — Scorpio — Fixed signs linked by hidden solstice symmetry.",
+        "Aries — Virgo & Pisces — Libra — Sign pairs normally inconjunct (150°), bridged by equal daylight.",
         "The 30° Complement Rule — Subtracting a planet's degree from 30° in its mirror sign.",
         "Contra-Antiscia — The point exactly 180° opposite the antiscion (Equinox mirror)."
       ],
       "sv": [
-        "Gemini ↔ Cancer & Capricorn ↔ Sagittarius — Adjacent mirror pairs flanking the solstice axis.",
-        "Taurus ↔ Leo & Aquarius ↔ Scorpio — Fixed signs linked by hidden solstice symmetry.",
-        "Aries ↔ Virgo & Pisces ↔ Libra — Sign pairs normally inconjunct (150°), bridged by equal daylight.",
+        "Gemini — Cancer & Capricorn — Sagittarius — Adjacent mirror pairs flanking the solstice axis.",
+        "Taurus — Leo & Aquarius — Scorpio — Fixed signs linked by hidden solstice symmetry.",
+        "Aries — Virgo & Pisces — Libra — Sign pairs normally inconjunct (150°), bridged by equal daylight.",
         "The 30° Complement Rule — Subtracting a planet's degree from 30° in its mirror sign.",
         "Contra-Antiscia — The point exactly 180° opposite the antiscion (Equinox mirror)."
       ]
@@ -1443,7 +1443,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
         "title": "Güneş ve Ay Derecenin Gölge İkizini (Antiscia) Hesaplama",
         "steps": [
           "Güneş ve Ay'ının bulunduğu burcu ve tam derecesini yaz (ör. `11° Koç`).",
-          "Dereceyi 30'dan çıkar (`30 - 11 = 19°`) ve burcun gündönümü ikizini bul (`Koç ↔ Başak` olduğu için `19° Başak`).",
+          "Dereceyi 30'dan çıkar (`30 - 11 = 19°`) ve burcun gündönümü ikizini bul (`Koç — Başak` olduğu için `19° Başak`).",
           "Haritanda bu Antiscia derecelerinin (±2° orb ile) başka bir gezegenin veya köşe noktasının üzerine düşüp düşmediğini kontrol et."
         ]
       },
@@ -1451,7 +1451,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
         "title": "Calculating the Antiscia of Your Sun and Moon",
         "steps": [
           "Write down the sign and degree of your Sun and Moon (e.g., `11° Aries`).",
-          "Subtract the degree from 30 (`30 - 11 = 19°`) and place it in the solstice mirror sign (`Aries ↔ Virgo` gives `19° Virgo`).",
+          "Subtract the degree from 30 (`30 - 11 = 19°`) and place it in the solstice mirror sign (`Aries — Virgo` gives `19° Virgo`).",
           "Check whether any natal planet or angle sits within ±2° of your Sun or Moon's antiscion."
         ]
       },
@@ -1459,7 +1459,7 @@ export const astrologyDoors: TraditionSubDoor[] = [
         "title": "Calculating the Antiscia of Your Sun and Moon",
         "steps": [
           "Write down the sign and degree of your Sun and Moon (e.g., `11° Aries`).",
-          "Subtract the degree from 30 (`30 - 11 = 19°`) and place it in the solstice mirror sign (`Aries ↔ Virgo` gives `19° Virgo`).",
+          "Subtract the degree from 30 (`30 - 11 = 19°`) and place it in the solstice mirror sign (`Aries — Virgo` gives `19° Virgo`).",
           "Check whether any natal planet or angle sits within ±2° of your Sun or Moon's antiscion."
         ]
       }
@@ -2789,7 +2789,7 @@ export const astrologySkyNotes: {
 }[] = [
   {
     "href": "/astroloji/venus-retrosu",
-    "glyph": "♀℞",
+    "glyph": "℞",
     "title": {
       "tr": "Venüs Retrosu · Akrep — Terazi",
       "en": "Venus Retrograde · Scorpio — Libra",
@@ -2803,7 +2803,7 @@ export const astrologySkyNotes: {
   },
   {
     "href": "/astroloji/terazi-yeniay",
-    "glyph": "♎●",
+    "glyph": "●",
     "title": {
       "tr": "10 Ekim Terazi Yeniayı",
       "en": "10 October Libra New Moon",
@@ -2824,14 +2824,14 @@ export const astrologySkyNotes: {
       "sv": "Merkurius retrograd i Skorpionen (24 okt – 13 nov)"
     },
     "summary": {
-      "tr": "20°58' Akrep’ten 5°02' Akrep’e zihinsel arkeoloji, 4 Kasım Merkür Cazimi, Çifte Retro (☿℞ + ♀℞) ve 12 yükselen burç yorumu.",
+      "tr": "20°58' Akrep’ten 5°02' Akrep’e zihinsel arkeoloji, 4 Kasım Merkür Cazimi, Çifte Retro (☿℞ + ℞) ve 12 yükselen burç yorumu.",
       "en": "From 20°58' to 5°02' Scorpio: mental archaeology, 4 November Cazimi, the Double Retrograde, and 12 rising sign readings.",
       "sv": "Från 20°58' till 5°02' Skorpionen: mental arkeologi, 4 november Cazimi, dubbelretrograden och 12 stigande tecken."
     }
   },
   {
     "href": "/astroloji/boga-dolunayi",
-    "glyph": "♉○",
+    "glyph": "○",
     "title": {
       "tr": "26 Ekim Boğa Dolunayı",
       "en": "26 October Taurus Full Moon",
@@ -2845,7 +2845,7 @@ export const astrologySkyNotes: {
   },
   {
     "href": "/astroloji/akrep-yeniayi",
-    "glyph": "♏●",
+    "glyph": "●",
     "title": {
       "tr": "9 Kasım Akrep Yeniayı",
       "en": "9 November Scorpio New Moon",
@@ -2859,7 +2859,7 @@ export const astrologySkyNotes: {
   },
   {
     "href": "/astroloji/ikizler-dolunayi",
-    "glyph": "♊○",
+    "glyph": "○",
     "title": {
       "tr": "24 Kasım İkizler Dolunayı",
       "en": "24 November Gemini Full Moon",

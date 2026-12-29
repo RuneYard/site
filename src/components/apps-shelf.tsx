@@ -20,7 +20,7 @@ export function AppsShelf() {
     <HallShell>
       <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-5xl px-6 py-16 sm:px-8">
         <p className="text-[10px] tracking-[0.22em] text-chalk/60 uppercase">
-          runeyard.net · Digital Hearth
+          runeyard.net · DIGITAL HEARTH
         </p>
         <h1 className="mt-4 font-display text-5xl font-medium tracking-[-0.025em] sm:text-6xl">
           {appsHall.title[lang]}
@@ -101,7 +101,7 @@ export function AppsShelf() {
                           rel="noopener noreferrer"
                           className="border border-chalk/35 bg-chalk/[0.06] px-3 py-1.5 text-chalk transition-colors hover:border-chalk/75"
                         >
-                          Google Play ↗
+                          Google Play →
                         </a>
                       ) : null}
                       {store ? (
@@ -111,7 +111,7 @@ export function AppsShelf() {
                           rel="noopener noreferrer"
                           className="border border-chalk/35 bg-chalk/[0.06] px-3 py-1.5 text-chalk transition-colors hover:border-chalk/75"
                         >
-                          App Store ↗
+                          App Store →
                         </a>
                       ) : null}
                     </div>
@@ -199,7 +199,7 @@ export function AppDoor({ slug }: { slug: string }) {
                   rel="noopener noreferrer"
                   className="inline-block border border-chalk/50 bg-chalk/[0.08] px-6 py-3 font-display text-xs tracking-[0.16em] text-chalk uppercase transition-colors hover:border-chalk/90"
                 >
-                  Google Play Store ↗
+                  Google Play Store →
                 </a>
               ) : null}
               {store ? (
@@ -209,7 +209,7 @@ export function AppDoor({ slug }: { slug: string }) {
                   rel="noopener noreferrer"
                   className="inline-block border border-chalk/50 bg-chalk/[0.08] px-6 py-3 font-display text-xs tracking-[0.16em] text-chalk uppercase transition-colors hover:border-chalk/90"
                 >
-                  Apple App Store ↗
+                  Apple App Store →
                 </a>
               ) : null}
             </div>

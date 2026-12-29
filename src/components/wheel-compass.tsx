@@ -19,7 +19,7 @@ type Spoke = {
 const WHEEL_SPOKES: readonly Spoke[] = [
   {
     id: "samhain",
-    glyph: "🕯",
+    glyph: "☽",
     upcoming: true,
     dates: {
       tr: "31 Ekim – 1 Kasım · Kışın İlk Kapısı (Yaklaşan Eşik)",
@@ -54,7 +54,7 @@ const WHEEL_SPOKES: readonly Spoke[] = [
   },
   {
     id: "yule",
-    glyph: "❄",
+    glyph: "◇",
     dates: {
       tr: "21 Aralık · Kış Gündönümü (En Uzun Gece)",
       en: "21 Dec · Winter Solstice (Longest Night)",
@@ -88,7 +88,7 @@ const WHEEL_SPOKES: readonly Spoke[] = [
   },
   {
     id: "imbolc",
-    glyph: "💧",
+    glyph: "≈",
     dates: {
       tr: "1–2 Şubat · Kış Ortasında İlk Süt & Kıvılcım",
       en: "1–2 Feb · First Milk & Quickening Under Snow",
@@ -122,7 +122,7 @@ const WHEEL_SPOKES: readonly Spoke[] = [
   },
   {
     id: "ostara",
-    glyph: "🌱",
+    glyph: "◈",
     dates: {
       tr: "20–21 Mart · İlkbahar Ekinoksu (Gece-Gündüz Dengesi)",
       en: "20–21 Mar · Vernal Equinox (Equal Night & Day)",
@@ -156,7 +156,7 @@ const WHEEL_SPOKES: readonly Spoke[] = [
   },
   {
     id: "beltane",
-    glyph: "🔥",
+    glyph: "☉",
     dates: {
       tr: "30 Nisan – 1 Mayıs · Yazın İlk Kapısı & İki Ateş Arası",
       en: "30 Apr – 1 May · First Gate of Summer & Twin Fires",
@@ -190,7 +190,7 @@ const WHEEL_SPOKES: readonly Spoke[] = [
   },
   {
     id: "litha",
-    glyph: "☀",
+    glyph: "☼",
     dates: {
       tr: "21 Haziran · Yaz Gündönümü (En Uzun Gün)",
       en: "21 Jun · Summer Solstice (Longest Day)",
@@ -224,7 +224,7 @@ const WHEEL_SPOKES: readonly Spoke[] = [
   },
   {
     id: "lughnasadh",
-    glyph: "🌾",
+    glyph: "✦",
     dates: {
       tr: "1 Ağustos · İlk Hasat & Ustalık Bayramı",
       en: "1 Aug · First Harvest & Festival of Mastery",
@@ -258,7 +258,7 @@ const WHEEL_SPOKES: readonly Spoke[] = [
   },
   {
     id: "mabon",
-    glyph: "⚖",
+    glyph: "⊕",
     dates: {
       tr: "22–23 Eylül · Sonbahar Ekinoksu (İkinci Hasat & Terazi)",
       en: "22–23 Sep · Autumn Equinox (Second Harvest & Balance)",

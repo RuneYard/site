@@ -315,12 +315,12 @@ export function RoomSearch() {
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="flex h-9 items-center gap-1.5 border border-chalk/25 bg-chalk/[0.04] px-2.5 text-[11px] tracking-[0.14em] text-chalk/85 uppercase transition-colors hover:border-amber/60 hover:text-chalk"
+        className="flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap border border-chalk/25 bg-chalk/[0.04] px-2.5 text-[11px] tracking-[0.12em] text-chalk/85 uppercase transition-colors hover:border-amber/60 hover:text-amber"
         aria-label={ui.buttonLabel}
       >
-        <span aria-hidden>⌕</span>
-        <span>{ui.buttonLabel}</span>
-        <kbd className="hidden border border-chalk/15 px-1 text-[9px] text-chalk/45 sm:inline">
+        <span aria-hidden className="text-sm leading-none">⌕</span>
+        <span className="hidden sm:inline">{ui.buttonLabel}</span>
+        <kbd className="hidden border border-chalk/15 px-1 text-[9px] text-chalk/45 lg:inline">
           ⌘K
         </kbd>
       </button>

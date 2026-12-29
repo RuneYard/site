@@ -34,7 +34,15 @@ export async function generateMetadata({
       rune.name,
       rune.protoGermanic,
     ],
-    alternates: { canonical: `/runler/${rune.slug}` },
+    alternates: {
+      canonical: `/runler/${rune.slug}`,
+      languages: {
+        tr: `/runler/${rune.slug}`,
+        en: `/en/runler/${rune.slug}`,
+        sv: `/sv/runler/${rune.slug}`,
+        "x-default": `/runler/${rune.slug}`,
+      },
+    },
     openGraph: {
       title,
       description,

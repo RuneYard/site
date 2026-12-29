@@ -43,7 +43,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     id: "marduk-ra",
     term: "Marduk & 50 Kutsal İsim",
     pronunciation: "Mar-duk · Amar-Utu",
-    glyph: "♈",
+    glyph: "✦",
     category: "mezopotamya",
     origin: {
       tr: "Sümerce AMAR.UTU (‘Güneşin/Saf Höyüğün Genç Boğası’) · Babil: Bēl",
@@ -79,7 +79,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     id: "abzu",
     term: "Abzu (Apsu)",
     pronunciation: "Ab-zu · Ap-su",
-    glyph: "♒",
+    glyph: "◎",
     category: "mezopotamya",
     origin: {
       tr: "Sümerce AB.ZU · Akadca Apsû (‘Derin Bilgelik Suyu / Kaynak’)",
@@ -97,7 +97,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     id: "lulu-amelu",
     term: "Lulu / Awīlu & Şimti",
     pronunciation: "Lu-lu · A-wi-lu · Şim-ti",
-    glyph: "🧬",
+    glyph: "◈",
     category: "mezopotamya",
     origin: {
       tr: "Sümerce LU.LU · Akadca Awīlu & Šimti (‘İlahi Nefes ve Kader Mührü’)",
@@ -373,7 +373,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     id: "od-ana",
     term: "Od Ana (Ot Ene)",
     pronunciation: "Od A-na · Ot E-ne",
-    glyph: "🔥",
+    glyph: "☉",
     category: "saman",
     origin: {
       tr: "Eski Türkçe & Altayca (‘Ateş Anası / Ocak İyesi’)",
@@ -485,7 +485,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     id: "samhuinn-dumb-supper",
     term: "Samhuinn & Sessiz Ata Sofrası",
     pronunciation: "Sa-vin · Dumb Supper",
-    glyph: "🕯",
+    glyph: "☽",
     category: "witchcraft",
     origin: {
       tr: "Eski İrlandaca Samhain / İskoç Galcesi Samhuinn (‘Yazın Sonu’)",
@@ -503,7 +503,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     id: "soguk-demir",
     term: "Soğuk Demir (Cold Iron)",
     pronunciation: "So-ğuk De-mir",
-    glyph: "⛏",
+    glyph: "⊕",
     category: "witchcraft",
     origin: {
       tr: "Avrasya, Altay, Kelt ve İskandinav Eşik Folkloru",

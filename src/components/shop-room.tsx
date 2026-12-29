@@ -46,7 +46,7 @@ export function ShopRoom() {
         className="mx-auto min-h-[70vh] w-full max-w-5xl px-4 py-12 sm:px-8 sm:py-16"
       >
         <p className="text-[10px] tracking-[0.22em] text-chalk/60 uppercase">
-          runeyard.net · shopier
+          runeyard.net · SHOPIER
         </p>
 
         <header className="mt-4">
@@ -72,7 +72,7 @@ export function ShopRoom() {
               className="inline-flex items-center gap-2 border border-[#d4a857] bg-[#d4a857]/18 px-4 py-2.5 text-xs font-medium tracking-[0.2em] text-[#f0d493] uppercase transition hover:bg-[#d4a857] hover:text-[#141a1c]"
             >
               <span>{ui.openStore}</span>
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">→</span>
             </a>
           </div>
         </header>
@@ -331,8 +331,7 @@ export function ShopRoom() {
         <aside className="mt-12 border border-amber/35 bg-amber/[0.04] p-5 sm:p-6">
           <div className="flex items-center gap-2 text-amber">
             <span aria-hidden="true" className="text-base">
-              ⚕
-            </span>
+              ◆ </span>
             <p className="text-[11px] font-medium tracking-[0.22em] uppercase">
               {ui.safetyHeading}
             </p>
@@ -462,8 +461,7 @@ export function ShopProductDoor({ slug }: { slug: string }) {
                 </span>
               )}
               <span className="absolute bottom-3 right-3 border border-amber/40 bg-ink/85 px-2.5 py-1 text-[10px] uppercase tracking-[0.16em] text-amber">
-                🔍
-              </span>
+                ⌕ </span>
             </button>
           </div>
 
@@ -544,7 +542,7 @@ export function ShopProductDoor({ slug }: { slug: string }) {
 
           <div className="border border-chalk/12 bg-soot/45 p-5 sm:p-6">
             <h2 className="font-display text-xl text-chalk border-b border-chalk/12 pb-3">
-              🕯 {ui.usageHeading}
+              ☽ {ui.usageHeading}
             </h2>
             <ol className="mt-4 space-y-3.5 text-sm leading-6 text-chalk/80">
               {product.usageSteps[lang].map((step, idx) => (
@@ -575,8 +573,7 @@ export function ShopProductDoor({ slug }: { slug: string }) {
         <aside className="mt-8 border border-amber/35 bg-amber/[0.04] p-5 sm:p-6">
           <div className="flex items-center gap-2 text-amber">
             <span aria-hidden="true" className="text-base">
-              ⚕
-            </span>
+              ◆ </span>
             <p className="text-[11px] font-medium tracking-[0.22em] uppercase">
               {ui.safetyHeading}
             </p>

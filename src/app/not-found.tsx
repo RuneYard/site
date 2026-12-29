@@ -13,8 +13,8 @@ const COPY = {
     runes: "ᚠ Rünler Salonu",
     astrology: "☉ Astroloji Salonu",
     witchcraft: "⚝ Witchcraft & Yeşil Ahit",
-    shop: "⚱ Shop · Atölye (Shopier)",
-    hearth: "🔥 Ocağa Sor",
+    shop: "◈ Shop · Atölye (Shopier)",
+    hearth: "☉ Ocağa Sor",
   },
   en: {
     badge: "404 · MISTY THRESHOLD",
@@ -24,8 +24,8 @@ const COPY = {
     runes: "ᚠ Runes Hall",
     astrology: "☉ Astrology Hall",
     witchcraft: "⚝ Witchcraft & Green Covenant",
-    shop: "⚱ Shop · Workshop",
-    hearth: "🔥 Ask the Hearth",
+    shop: "◈ Shop · Workshop",
+    hearth: "☉ Ask the Hearth",
   },
   sv: {
     badge: "404 · DIMMIG TRÖSKEL",
@@ -35,8 +35,8 @@ const COPY = {
     runes: "ᚠ Runornas Sal",
     astrology: "☉ Astrologisalen",
     witchcraft: "⚝ Witchcraft & Gröna Förbundet",
-    shop: "⚱ Shop · Ateljé",
-    hearth: "🔥 Fråga Härden",
+    shop: "◈ Shop · Ateljé",
+    hearth: "☉ Fråga Härden",
   },
 } as const;
 

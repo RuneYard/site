@@ -569,7 +569,7 @@ export function AstrologyRoom() {
                     : "border-chalk/15 bg-ink/60 text-chalk/70 hover:border-chalk/40 hover:text-chalk"
                 }`}
               >
-                📚 {lang === "tr" ? "Astroloji Odaları" : lang === "sv" ? "Astrologirum" : "Astrology Rooms"} ({astrologyDoors.length})
+                ◈ {lang === "tr" ? "Astroloji Odaları" : lang === "sv" ? "Astrologirum" : "Astrology Rooms"} ({astrologyDoors.length})
               </button>
               <button
                 type="button"
@@ -580,7 +580,7 @@ export function AstrologyRoom() {
                     : "border-chalk/15 bg-ink/60 text-chalk/70 hover:border-chalk/40 hover:text-chalk"
                 }`}
               >
-                🧭 {lang === "tr" ? "Element Pusulası" : lang === "sv" ? "Elementkompass" : "Element Compass"}
+                ⊕ {lang === "tr" ? "Element Pusulası" : lang === "sv" ? "Elementkompass" : "Element Compass"}
               </button>
               <button
                 type="button"
@@ -591,7 +591,7 @@ export function AstrologyRoom() {
                     : "border-chalk/15 bg-ink/60 text-chalk/70 hover:border-chalk/40 hover:text-chalk"
                 }`}
               >
-                ⏳ {lang === "tr" ? "Gezegen Saatleri" : lang === "sv" ? "Planettimmar" : "Planetary Hours"}
+                ◎ {lang === "tr" ? "Gezegen Saatleri" : lang === "sv" ? "Planettimmar" : "Planetary Hours"}
               </button>
             </div>
           </div>
@@ -771,10 +771,10 @@ export function AstrologyDoor({ doorSlug }: { doorSlug: string }) {
 
   const zoomHint =
     lang === "tr"
-      ? "🔍 Şemayı tam ekran incelemek için görsele dokunun"
+      ? "⌕ Şemayı tam ekran incelemek için görsele dokunun"
       : lang === "sv"
-      ? "🔍 Tryck på schemat för helskärmsvisning"
-      : "🔍 Tap diagram to inspect full-screen";
+      ? "⌕ Tryck på schemat för helskärmsvisning"
+      : "⌕ Tap diagram to inspect full-screen";
 
   return (
     <HallShell>
@@ -857,7 +857,7 @@ export function AstrologyDoor({ doorSlug }: { doorSlug: string }) {
               />
               <div className="flex items-center justify-between border-t border-chalk/10 bg-ink/85 px-3 py-1.5 text-[11px] text-chalk/65 group-hover:text-chalk">
                 <span>{zoomHint}</span>
-                <span className="text-bronze">🔍 Büyüt</span>
+                <span className="text-bronze">⌕ Büyüt</span>
               </div>
             </button>
           </div>
@@ -959,7 +959,7 @@ export function AstrologyDoor({ doorSlug }: { doorSlug: string }) {
                 />
                 <div className="flex items-center justify-between border-t border-chalk/10 bg-ink/85 px-3 py-1.5 text-[11px] text-chalk/65">
                   <span>{zoomHint}</span>
-                  <span className="text-bronze">🔍 Büyüt</span>
+                  <span className="text-bronze">⌕ Büyüt</span>
                 </div>
               </button>
             )}

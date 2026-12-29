@@ -18,7 +18,7 @@ type DreamMotif = {
 const DREAM_MOTIFS: readonly DreamMotif[] = [
   {
     id: "water",
-    glyph: "🌊",
+    glyph: "≈",
     runeSlug: "laguz",
     runeLabel: "ᛚ Laguz (Derin Su & Sezgi)",
     title: {
@@ -44,7 +44,7 @@ const DREAM_MOTIFS: readonly DreamMotif[] = [
   },
   {
     id: "serpent",
-    glyph: "🐍",
+    glyph: "∿",
     runeSlug: "jera",
     runeLabel: "ᛃ Jera & ᛇ Eihwaz (Döngü & Deri Değişimi)",
     title: {
@@ -70,7 +70,7 @@ const DREAM_MOTIFS: readonly DreamMotif[] = [
   },
   {
     id: "house",
-    glyph: "🚪",
+    glyph: "▯",
     runeSlug: "othala",
     runeLabel: "ᛟ Othala & ᛈ Perthro (Hane & Gizli Oda)",
     title: {
@@ -96,7 +96,7 @@ const DREAM_MOTIFS: readonly DreamMotif[] = [
   },
   {
     id: "flight",
-    glyph: "🦅",
+    glyph: "◈",
     runeSlug: "algiz",
     runeLabel: "ᛉ Algiz & ᚱ Raidho (Üst Dünya & Yön)",
     title: {
@@ -122,7 +122,7 @@ const DREAM_MOTIFS: readonly DreamMotif[] = [
   },
   {
     id: "teeth",
-    glyph: "🦴",
+    glyph: "◇",
     runeSlug: "hagalaz",
     runeLabel: "ᚺ Hagalaz & THURISAZ ᚦ (Eşik Kırılması)",
     title: {
@@ -148,7 +148,7 @@ const DREAM_MOTIFS: readonly DreamMotif[] = [
   },
   {
     id: "tree",
-    glyph: "🌲",
+    glyph: "↟",
     runeSlug: "eihwaz",
     runeLabel: "ᛇ Eihwaz & ᛒ Berkano (Dünya Ağacı & Kök)",
     title: {
@@ -174,7 +174,7 @@ const DREAM_MOTIFS: readonly DreamMotif[] = [
   },
   {
     id: "fire",
-    glyph: "🔥",
+    glyph: "☉",
     runeSlug: "kenaz",
     runeLabel: "ᚲ Kenaz & ᛞ Dagaz (Meşale & Uyanış)",
     title: {
@@ -200,7 +200,7 @@ const DREAM_MOTIFS: readonly DreamMotif[] = [
   },
   {
     id: "ancestors",
-    glyph: "🕯",
+    glyph: "☽",
     runeSlug: "mannaz",
     runeLabel: "ᛗ Mannaz & ᚨ Ansuz (Hafıza & Emanet Söz)",
     title: {

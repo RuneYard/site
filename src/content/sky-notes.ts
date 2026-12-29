@@ -316,8 +316,8 @@ export const extraSkyNotes: readonly SkyNoteEntry[] = [
   },
   {
     slug: "akrep-yeniayi",
-    glyph: "♏●",
-    badge: "runeyard.net · Gökyüzü Notu · ♏ 🌑",
+    glyph: "●",
+    badge: "runeyard.net · Gökyüzü Notu · ●",
     image: "/astroloji/akrep-yeniayi.jpg",
     data: {
       tr: {
@@ -540,8 +540,8 @@ export const extraSkyNotes: readonly SkyNoteEntry[] = [
   },
   {
     slug: "ikizler-dolunayi",
-    glyph: "♊○",
-    badge: "runeyard.net · Gökyüzü Notu · ♊ 🌕",
+    glyph: "○",
+    badge: "runeyard.net · Gökyüzü Notu · ○",
     image: "/astroloji/ikizler-dolunayi.jpg",
     data: {
       tr: {

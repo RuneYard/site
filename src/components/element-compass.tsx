@@ -19,7 +19,7 @@ type SignDef = {
 const ZODIAC_SIGNS: readonly SignDef[] = [
   {
     id: "aries",
-    glyph: "♈",
+    glyph: "I",
     element: "fire",
     modality: "cardinal",
     ruler: { tr: "Mars", en: "Mars", sv: "Mars" },
@@ -27,7 +27,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "taurus",
-    glyph: "♉",
+    glyph: "II",
     element: "earth",
     modality: "fixed",
     ruler: { tr: "Venüs", en: "Venus", sv: "Venus" },
@@ -35,7 +35,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "gemini",
-    glyph: "♊",
+    glyph: "III",
     element: "air",
     modality: "mutable",
     ruler: { tr: "Merkür", en: "Mercury", sv: "Merkurius" },
@@ -43,7 +43,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "cancer",
-    glyph: "♋",
+    glyph: "IV",
     element: "water",
     modality: "cardinal",
     ruler: { tr: "Ay", en: "Moon", sv: "Månen" },
@@ -51,7 +51,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "leo",
-    glyph: "♌",
+    glyph: "V",
     element: "fire",
     modality: "fixed",
     ruler: { tr: "Güneş", en: "Sun", sv: "Solen" },
@@ -59,7 +59,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "virgo",
-    glyph: "♍",
+    glyph: "VI",
     element: "earth",
     modality: "mutable",
     ruler: { tr: "Merkür", en: "Mercury", sv: "Merkurius" },
@@ -67,7 +67,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "libra",
-    glyph: "♎",
+    glyph: "VII",
     element: "air",
     modality: "cardinal",
     ruler: { tr: "Venüs", en: "Venus", sv: "Venus" },
@@ -75,7 +75,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "scorpio",
-    glyph: "♏",
+    glyph: "VIII",
     element: "water",
     modality: "fixed",
     ruler: { tr: "Mars", en: "Mars", sv: "Mars" },
@@ -83,7 +83,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "sagittarius",
-    glyph: "♐",
+    glyph: "IX",
     element: "fire",
     modality: "mutable",
     ruler: { tr: "Jüpiter", en: "Jupiter", sv: "Jupiter" },
@@ -91,7 +91,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "capricorn",
-    glyph: "♑",
+    glyph: "X",
     element: "earth",
     modality: "cardinal",
     ruler: { tr: "Satürn", en: "Saturn", sv: "Saturnus" },
@@ -99,7 +99,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "aquarius",
-    glyph: "♒",
+    glyph: "XI",
     element: "air",
     modality: "fixed",
     ruler: { tr: "Satürn", en: "Saturn", sv: "Saturnus" },
@@ -107,7 +107,7 @@ const ZODIAC_SIGNS: readonly SignDef[] = [
   },
   {
     id: "pisces",
-    glyph: "♓",
+    glyph: "XII",
     element: "water",
     modality: "mutable",
     ruler: { tr: "Jüpiter", en: "Jupiter", sv: "Jupiter" },

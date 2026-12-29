@@ -281,7 +281,7 @@ type MesopotamianSignSeal = {
 const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   // 0: Aries
   {
-    glyph: "♈",
+    glyph: "I",
     signName: { tr: "Koç (LU.HUN.GA)", en: "Aries (LU.HUN.GA)", sv: "Väduren (LU.HUN.GA)" },
     anunnakiPatron: {
       tr: "Marduk (Ra) · Koç Çağı ve Bâb-ilim’in Kurucu İradesi",
@@ -302,7 +302,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 1: Taurus
   {
-    glyph: "♉",
+    glyph: "II",
     signName: { tr: "Boğa (GU.ANNA · Gök Boğası)", en: "Taurus (GU.ANNA · Bull of Heaven)", sv: "Oxen (GU.ANNA · Himmelskon)" },
     anunnakiPatron: {
       tr: "Enlil & Ninhursag · Toprağın Kudreti ve Ülker (MUL.MUL)",
@@ -323,7 +323,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 2: Gemini
   {
-    glyph: "♊",
+    glyph: "III",
     signName: { tr: "İkizler (MASH.TAB.BA · Büyük İkizler)", en: "Gemini (MASH.TAB.BA · Great Twins)", sv: "Tvillingarna (MASH.TAB.BA)" },
     anunnakiPatron: {
       tr: "Ningişzida (Thoth) & Nabu · Kalem, Sarmal Yılan ve Bilim",
@@ -344,7 +344,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 3: Cancer
   {
-    glyph: "♋",
+    glyph: "IV",
     signName: { tr: "Yengeç (AL.LUL · Göksel Kök)", en: "Cancer (AL.LUL)", sv: "Kräftan (AL.LUL)" },
     anunnakiPatron: {
       tr: "Nannar (Sin) & Ningal · Ay Işığı ve Soy Hafızası",
@@ -365,7 +365,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 4: Leo
   {
-    glyph: "♌",
+    glyph: "V",
     signName: { tr: "Aslan (UR.GU.LA · Göksel Aslan)", en: "Leo (UR.GU.LA · Celestial Lion)", sv: "Lejonet (UR.GU.LA)" },
     anunnakiPatron: {
       tr: "Şamaş (Utu) & Marduk · Hakikat Güneşi ve Regulus",
@@ -386,7 +386,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 5: Virgo
   {
-    glyph: "♍",
+    glyph: "VI",
     signName: { tr: "Başak (AB.SIN · Buğday Başağı)", en: "Virgo (AB.SIN · The Furrow)", sv: "Jungfrun (AB.SIN)" },
     anunnakiPatron: {
       tr: "Ninhursag (Ninmah) & Nisaba · Şimti Evi ve Kutsal Zanaat",
@@ -407,7 +407,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 6: Libra
   {
-    glyph: "♎",
+    glyph: "VII",
     signName: { tr: "Terazi (ZI.BA.AN.NA · Gökyüzü Terazisi)", en: "Libra (ZI.BA.AN.NA · Scales of Heaven)", sv: "Vågen (ZI.BA.AN.NA)" },
     anunnakiPatron: {
       tr: "İnanna (İştar) & Şamaş · Kittum u Mīšarum (Kozmik Tartı)",
@@ -428,7 +428,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 7: Scorpio
   {
-    glyph: "♏",
+    glyph: "VIII",
     signName: { tr: "Akrep (GIR.TAB · Derin Eşik)", en: "Scorpio (GIR.TAB)", sv: "Skorpionen (GIR.TAB)" },
     anunnakiPatron: {
       tr: "E.A / Enki & Ereşkigal · Abzu’nun Sırları ve Küllerinden Doğuş",
@@ -449,7 +449,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 8: Sagittarius
   {
-    glyph: "♐",
+    glyph: "IX",
     signName: { tr: "Yay (PA.BIL.SAG · Kanatlı Okçu)", en: "Sagittarius (PA.BIL.SAG)", sv: "Skytten (PA.BIL.SAG)" },
     anunnakiPatron: {
       tr: "Marduk & Ninurta · Uzak Ufuk ve Göksel Yörünge",
@@ -470,7 +470,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 9: Capricorn
   {
-    glyph: "♑",
+    glyph: "X",
     signName: { tr: "Oğlak (SUHUR.MASH · Enki’nin Su Keçisi)", en: "Capricorn (SUHUR.MASH · Enki's Goat-Fish)", sv: "Stenbocken (SUHUR.MASH · Enkis Getfisk)" },
     anunnakiPatron: {
       tr: "E.A / Enki · Su Keçisi (Abzu’nun Derinliği ve Zirvenin İnşası)",
@@ -491,7 +491,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 10: Aquarius
   {
-    glyph: "♒",
+    glyph: "XI",
     signName: { tr: "Kova (GU.LA · Hayat Suyunu Döken)", en: "Aquarius (GU.LA · The Great Water-Pourer)", sv: "Vattumannen (GU.LA)" },
     anunnakiPatron: {
       tr: "E.A / Enki · Abzu Testisinden İnsanlığa Bilgelik Döken Efendi",
@@ -512,7 +512,7 @@ const MESOPOTAMIA_ZODIAC: MesopotamianSignSeal[] = [
   },
   // 11: Pisces
   {
-    glyph: "♓",
+    glyph: "XII",
     signName: { tr: "Balık (SIM.MAH & ANUNITU · İki Göksel Kordon)", en: "Pisces (SIM.MAH & ANUNITU)", sv: "Fiskarna (SIM.MAH & ANUNITU)" },
     anunnakiPatron: {
       tr: "E.A / Enki, Anu & Yedi Apkallu Bilgesi · Derin Okyanus Hafızası",
@@ -635,7 +635,7 @@ function findMesopotamiaZodiac(
 
 const UI = {
   tr: {
-    badge: "🧭 KİŞİSEL KADİM DOĞUM MÜHRÜ HESAPLAYICI · 3 GELENEK BİR ARADA",
+    badge: "⊕ KİŞİSEL KADİM DOĞUM MÜHRÜ HESAPLAYICI · 3 GELENEK BİR ARADA",
     heading: "Doğum Gününden 3 Kadim Mührünü Bul",
     sub: "Doğduğun gün ve ayı seç; Kuzey Güneş Halkası Rününü, Kelt Ogham Ağacını ve Sitchin/Mezopotamya Gökyüzü Gözcünü (Enki · Marduk · 36 Dekan) aynı anda keşfet ve kendi Story kartını indir.",
     dayLabel: "Gün",
@@ -647,7 +647,7 @@ const UI = {
     cardTitlePrefix: "Doğum Mührü",
   },
   en: {
-    badge: "🧭 PERSONAL ANCIENT BIRTH SEAL FINDER · 3 TRADITIONS IN ONE",
+    badge: "⊕ PERSONAL ANCIENT BIRTH SEAL FINDER · 3 TRADITIONS IN ONE",
     heading: "Find Your 3 Ancient Seals by Birth Date",
     sub: "Select your birth day and month to reveal your Northern Solar Birth Rune, Celtic Ogham Tree, and Mesopotamian/Sitchin Sky Watcher (Enki · Marduk · 36 Decans), then download your Story card.",
     dayLabel: "Day",
@@ -659,7 +659,7 @@ const UI = {
     cardTitlePrefix: "Birth Seal",
   },
   sv: {
-    badge: "🧭 PERSONLIGT FORNTIDA FÖDELSESIGILL · 3 TRADITIONER",
+    badge: "⊕ PERSONLIGT FORNTIDA FÖDELSESIGILL · 3 TRADITIONER",
     heading: "Finn Dina 3 Forntida Sigill utifrån Födelsedag",
     sub: "Välj födelsedag och månad för att se din Nordiska Födelseruna, ditt Keltiska Oghamträd och din Mesopotamiska Stjärnväktare (Enki · Marduk · 36 Dekaner).",
     dayLabel: "Dag",

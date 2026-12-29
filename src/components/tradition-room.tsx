@@ -31,9 +31,9 @@ const WHATSAPP_LABEL = {
 } as const;
 
 const ZOOM_HINT = {
-  tr: "🔍 Şemayı tam ekran incelemek için görsele dokunun",
-  en: "🔍 Tap diagram to inspect full-screen",
-  sv: "🔍 Tryck på schemat för helskärmsvisning",
+  tr: "⌕ Şemayı tam ekran incelemek için görsele dokunun",
+  en: "⌕ Tap diagram to inspect full-screen",
+  sv: "⌕ Tryck på schemat för helskärmsvisning",
 } as const;
 
 const CLOSE_LABEL = {
@@ -265,10 +265,10 @@ export function TraditionRoom({ slug }: { slug: TraditionSlug }) {
         id: "rooms",
         label:
           lang === "en"
-            ? `📚 Archive Rooms (${hall.doors.length})`
+            ? `◈ Archive Rooms (${hall.doors.length})`
             : lang === "sv"
-              ? `📚 Arkivrum (${hall.doors.length})`
-              : `📚 Külliyat Odaları (${hall.doors.length})`,
+              ? `◈ Arkivrum (${hall.doors.length})`
+              : `◈ Külliyat Odaları (${hall.doors.length})`,
       },
     ];
     if (slug === "mezopotamya") {
@@ -285,10 +285,10 @@ export function TraditionRoom({ slug }: { slug: TraditionSlug }) {
         id: "planetary",
         label:
           lang === "en"
-            ? "⏳ Planetary Hours Compass"
+            ? "◎ Planetary Hours Compass"
             : lang === "sv"
-              ? "⏳ Planettimmars Kompass"
-              : "⏳ Gezegen Saatleri Pusulası",
+              ? "◎ Planettimmars Kompass"
+              : "◎ Gezegen Saatleri Pusulası",
       });
     } else if (slug === "kelt") {
       tabs.push({
@@ -305,47 +305,47 @@ export function TraditionRoom({ slug }: { slug: TraditionSlug }) {
         id: "kumalak",
         label:
           lang === "en"
-            ? "🎲 41-Stone Kumalak"
+            ? "✦ 41-Stone Kumalak"
             : lang === "sv"
-              ? "🎲 41-Stenars Kumalak"
-              : "🎲 41 Taş Kumalak",
+              ? "✦ 41-Stenars Kumalak"
+              : "✦ 41 Taş Kumalak",
       });
       tabs.push({
         id: "dream",
         label:
           lang === "en"
-            ? "🌙 Dream Compass"
+            ? "☽ Dream Compass"
             : lang === "sv"
-              ? "🌙 Drömkompass"
-              : "🌙 Rüya Pusulası",
+              ? "☽ Drömkompass"
+              : "☽ Rüya Pusulası",
       });
       tabs.push({
         id: "drum",
         label:
           lang === "en"
-            ? "🥁 Drum Pulse Resonator"
+            ? "◉ Drum Pulse Resonator"
             : lang === "sv"
-              ? "🥁 Trumresonator"
-              : "🥁 Şaman Davulu Rezonatörü",
+              ? "◉ Trumresonator"
+              : "◉ Şaman Davulu Rezonatörü",
       });
     } else if (slug === "witchcraft") {
       tabs.push({
         id: "wheel",
         label:
           lang === "en"
-            ? "☸ Wheel of the Year Compass"
+            ? "⊕ Wheel of the Year Compass"
             : lang === "sv"
-              ? "☸ Årshjulets Kompass"
-              : "☸ Mevsim Çarkı Pusulası",
+              ? "⊕ Årshjulets Kompass"
+              : "⊕ Mevsim Çarkı Pusulası",
       });
       tabs.push({
         id: "drum",
         label:
           lang === "en"
-            ? "🕯 Rhythm & Focus Resonator"
+            ? "☉ Rhythm & Focus Resonator"
             : lang === "sv"
-              ? "🕯 Rytm- & Fokusresonator"
-              : "🕯 Ritim & Odak Rezonatörü",
+              ? "☉ Rytm- & Fokusresonator"
+              : "☉ Ritim & Odak Rezonatörü",
       });
     }
     return tabs;
@@ -778,7 +778,7 @@ function TraditionDoorView({
 
         <aside className="mt-8 max-w-2xl border border-chalk/20 bg-black/40 p-4 text-xs leading-5 text-chalk/70">
           <p className="font-display text-sm font-medium tracking-[0.06em] text-chalk/90 uppercase">
-            ⚕ {MEDICAL_DISCLAIMER[lang].heading}
+            ◆ {MEDICAL_DISCLAIMER[lang].heading}
           </p>
           <p className="mt-1.5">{MEDICAL_DISCLAIMER[lang].body}</p>
         </aside>

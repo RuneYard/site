@@ -26,7 +26,15 @@ export const metadata: Metadata = {
     "othala",
     "runeyard",
   ],
-  alternates: { canonical: "/runler" },
+  alternates: {
+    canonical: "/runler",
+    languages: {
+      tr: "/runler",
+      en: "/en/runler",
+      sv: "/sv/runler",
+      "x-default": "/runler",
+    },
+  },
   openGraph: {
     title:
       "Rune (Rün) Nedir? 24 Elder Futhark Rune Alfabesi, Sembolleri ve Anlamları — RuneYard",

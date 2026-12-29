@@ -30,7 +30,7 @@ export const dailyLoreHall = {
       todayBadge: "BUGÜN OCAKTA AÇILAN YENİ KONU",
       archiveHeading: "Önceki Günlerin Ocak Yaprakları (Arşiv)",
       readMore: "Günlük Yaprağı Oku →",
-      askInHearth: "🔥 Bu Konuyu Ocağa Sor",
+      askInHearth: "Bu Konuyu Ocağa Sor",
       backToDaily: "← Günlük Ocak Kütüğüne Dön",
       keyPointsHeading: "Temel İlkeler ve Birincil Kaynak Notları",
     },
@@ -38,7 +38,7 @@ export const dailyLoreHall = {
       todayBadge: "TODAY'S NEW HEARTH DISPATCH",
       archiveHeading: "Chronicle of Previous Hearth Leaves",
       readMore: "Read Today's Leaf →",
-      askInHearth: "🔥 Ask the Hearth About This",
+      askInHearth: "Ask the Hearth About This",
       backToDaily: "← Back to Daily Hearth Chronicle",
       keyPointsHeading: "Core Principles & Primary Source Notes",
     },
@@ -46,7 +46,7 @@ export const dailyLoreHall = {
       todayBadge: "DAGENS NYA HÄRDBLAD",
       archiveHeading: "Tidigare Härdblad (Arkiv)",
       readMore: "Läs Dagens Blad →",
-      askInHearth: "🔥 Fråga Härden Om Detta",
+      askInHearth: "Fråga Härden Om Detta",
       backToDaily: "← Tillbaka till Dagliga Härdblad",
       keyPointsHeading: "Grundprinciper & Primärkällor",
     },
@@ -263,7 +263,7 @@ export const dailyLoreEntries: DailyLoreEntry[] = [
   },
   {
     slug: "sitchin-marduk-ra-ve-koc-cagi",
-    glyph: "♈",
+    glyph: "✦",
     traditionTag: {
       tr: "MEZOPOTAMYA KÜLLİYATI · BABİL, KOÇ ÇAĞI & 50 KUTSAL İSİM",
       en: "MESOPOTAMIAN CORPUS · BABYLON, AGE OF ARIES & 50 SACRED NAMES",
@@ -365,7 +365,7 @@ export const dailyLoreEntries: DailyLoreEntry[] = [
   },
   {
     slug: "anadolu-ocak-kultu-ve-kul",
-    glyph: "🔥",
+    glyph: "",
     traditionTag: {
       tr: "OCAK KÜLTÜ · ALTAY & ANADOLU",
       en: "HEARTH CULT · ALTAI & ANATOLIA",
@@ -1067,7 +1067,7 @@ export const dailyLoreEntries: DailyLoreEntry[] = [
   },
   {
     slug: "soguk-demir-ve-esik-muhru",
-    glyph: "⛏",
+    glyph: "⊕",
     traditionTag: {
       tr: "DEMİR KÜLTÜ · ALTAY, KELT & KUZEY",
       en: "IRON LORE · ALTAI, CELTIC & NORSE",
@@ -1269,7 +1269,7 @@ export const dailyLoreEntries: DailyLoreEntry[] = [
   },
   {
     slug: "platon-er-miti-ve-daimon",
-    glyph: "⚖",
+    glyph: "◎",
     traditionTag: {
       tr: "ANTİK FELSEFE & ASTROLOJİ · PLATON",
       en: "ANCIENT PHILOSOPHY & ASTROLOGY · PLATO",
@@ -1370,7 +1370,7 @@ export const dailyLoreEntries: DailyLoreEntry[] = [
   },
   {
     slug: "anadolu-el-alma-ve-ocakli-toresi",
-    glyph: "🤲",
+    glyph: "☉",
     traditionTag: {
       tr: "ANADOLU OCAKLI GELENEĞİ · SÖZLÜ AKTARIM",
       en: "ANATOLIAN HEARTH LINEAGE · ORAL TRANSMISSION",
