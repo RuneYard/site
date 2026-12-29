@@ -1,5 +1,6 @@
 "use client";
 
+import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { DreamCompass } from "@/components/dream-compass";
@@ -13,16 +14,16 @@ function storeHref(url: string) {
 }
 
 export function AppsShelf() {
-  const { lang, t } = useLanguage();
+  const { lang, localizeHref, t } = useLanguage();
   const ui = appsHall.ui[lang];
 
   return (
     <HallShell>
-      <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-5xl px-6 py-16 sm:px-8">
-        <p className="text-[10px] tracking-[0.22em] text-chalk/60 uppercase">
+      <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-6xl px-4 py-12 sm:px-8 sm:py-16">
+        <p lang="en" className="text-[10px] tracking-[0.22em] text-amber/85 uppercase">
           runeyard.net · DIGITAL HEARTH
         </p>
-        <h1 className="mt-4 font-display text-5xl font-medium tracking-[-0.025em] sm:text-6xl">
+        <h1 className="mt-4 font-display text-4xl font-medium tracking-[-0.025em] sm:text-6xl">
           {appsHall.title[lang]}
         </h1>
         <p className="mt-3 max-w-2xl font-display text-xl text-chalk/75 italic">
@@ -37,19 +38,17 @@ export function AppsShelf() {
           ))}
         </div>
 
-        <DreamCompass />
-
-        <ul className="mt-12 grid gap-6 sm:grid-cols-2">
+        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {apps.map((app) => {
             const play = storeHref(app.googlePlay);
             const store = storeHref(app.appStore);
             return (
               <li
                 key={app.slug}
-                className="card-slate flex flex-col justify-between overflow-hidden border border-chalk/15 transition-colors hover:border-chalk/40"
+                className="card-slate flex min-w-0 flex-col justify-between overflow-hidden border border-chalk/15 transition-colors hover:border-amber/50"
               >
                 <div>
-                  <Link href={`/uygulamalar/${app.slug}`} className="block overflow-hidden bg-black/50">
+                  <Link href={localizeHref(`/uygulamalar/${app.slug}`)} className="block overflow-hidden bg-black/50">
                     <Image
                       src={app.image}
                       alt={app.name}
@@ -59,29 +58,29 @@ export function AppsShelf() {
                     />
                   </Link>
 
-                  <div className="px-6 pt-5 pb-4">
-                    <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] tracking-[0.16em] text-chalk/55 uppercase">
-                      <span>{app.badge[lang]}</span>
-                      <span className="border border-chalk/20 px-2 py-0.5 text-chalk/80">
+                  <div className="px-5 pt-5 pb-4">
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] tracking-[0.14em] text-chalk/55 uppercase">
+                      <span className="truncate">{app.badge[lang]}</span>
+                      <span className="shrink-0 border border-amber/35 bg-amber/10 px-2 py-0.5 text-amber">
                         {app.statusLabel[lang]}
                       </span>
                     </div>
 
-                    <Link href={`/uygulamalar/${app.slug}`} className="mt-3 block">
-                      <h2 className="flex items-baseline gap-2.5 font-display text-3xl font-medium text-chalk">
-                        <span aria-hidden className="text-chalk/75">
+                    <Link href={localizeHref(`/uygulamalar/${app.slug}`)} className="mt-3 block">
+                      <h2 className="flex items-baseline gap-2 font-display text-2xl font-medium text-chalk hover:text-amber">
+                        <span aria-hidden className="text-amber/85">
                           {app.glyph}
                         </span>
                         <span>{app.name}</span>
                       </h2>
                     </Link>
 
-                    <p className="mt-2.5 text-sm leading-6 text-chalk/75">{app.line[lang]}</p>
+                    <p className="mt-2 text-sm leading-6 text-chalk/75">{app.line[lang]}</p>
 
                     <ul className="mt-4 space-y-1.5 border-t border-chalk/10 pt-3.5 text-xs leading-5 text-chalk/70">
                       {app.features[lang].map((feat) => (
                         <li key={feat} className="flex gap-2">
-                          <span aria-hidden className="text-chalk/45">
+                          <span aria-hidden className="text-amber/65">
                             ·
                           </span>
                           <span>{feat}</span>
@@ -91,17 +90,19 @@ export function AppsShelf() {
                   </div>
                 </div>
 
-                <div className="flex flex-wrap items-center justify-between gap-3 border-t border-chalk/15 bg-chalk/[0.02] px-6 py-4">
+                <div className="flex flex-col gap-3 border-t border-chalk/15 bg-chalk/[0.02] px-5 py-4">
                   {play || store ? (
-                    <div className="flex flex-wrap gap-x-4 gap-y-2 text-[11px] tracking-[0.16em] uppercase">
+                    <div className="flex flex-wrap gap-2 text-[10px] tracking-[0.14em] uppercase">
                       {play ? (
                         <a
                           href={play}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="border border-chalk/35 bg-chalk/[0.06] px-3 py-1.5 text-chalk transition-colors hover:border-chalk/75"
+                          lang="en"
+                          className="inline-flex items-center gap-1 whitespace-nowrap border border-amber/55 bg-amber/12 px-3 py-1.5 font-semibold text-amber transition-colors hover:bg-amber hover:text-ink"
                         >
-                          Google Play →
+                          <span>Google Play</span>
+                          <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                         </a>
                       ) : null}
                       {store ? (
@@ -109,9 +110,11 @@ export function AppsShelf() {
                           href={store}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="border border-chalk/35 bg-chalk/[0.06] px-3 py-1.5 text-chalk transition-colors hover:border-chalk/75"
+                          lang="en"
+                          className="inline-flex items-center gap-1 whitespace-nowrap border border-amber/55 bg-amber/12 px-3 py-1.5 font-semibold text-amber transition-colors hover:bg-amber hover:text-ink"
                         >
-                          App Store →
+                          <span>App Store</span>
+                          <ArrowUpRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                         </a>
                       ) : null}
                     </div>
@@ -122,8 +125,8 @@ export function AppsShelf() {
                   )}
 
                   <Link
-                    href={`/uygulamalar/${app.slug}`}
-                    className="font-display text-xs tracking-[0.14em] text-chalk/85 uppercase hover:text-chalk"
+                    href={localizeHref(`/uygulamalar/${app.slug}`)}
+                    className="font-display text-xs tracking-[0.14em] text-chalk/78 uppercase hover:text-amber"
                   >
                     {ui.openDetails}
                   </Link>
@@ -133,9 +136,11 @@ export function AppsShelf() {
           })}
         </ul>
 
+        <DreamCompass />
+
         <Link
-          href="/"
-          className="mt-12 inline-block border border-chalk/30 px-6 py-3 font-display text-sm tracking-[0.14em] text-chalk uppercase"
+          href={localizeHref("/")}
+          className="mt-12 inline-block border border-chalk/30 px-6 py-3 font-display text-sm tracking-[0.14em] text-chalk uppercase hover:border-amber hover:text-amber"
         >
           {t.back}
         </Link>
@@ -145,7 +150,7 @@ export function AppsShelf() {
 }
 
 export function AppDoor({ slug }: { slug: string }) {
-  const { lang, t } = useLanguage();
+  const { lang, localizeHref, t } = useLanguage();
   const app = findAppBySlug(slug);
   if (!app) return null;
 
@@ -156,19 +161,19 @@ export function AppDoor({ slug }: { slug: string }) {
 
   return (
     <HallShell>
-      <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-3xl px-6 py-16 sm:px-8 sm:py-20">
-        <p className="text-[10px] tracking-[0.22em] text-chalk/60 uppercase">
+      <main id="icerik" className="mx-auto min-h-[70vh] w-full max-w-4xl px-4 py-12 sm:px-8 sm:py-20">
+        <p className="text-[10px] tracking-[0.22em] text-amber/85 uppercase">
           runeyard.net · {app.badge[lang]}
         </p>
 
-        <h1 className="mt-4 flex items-baseline gap-3.5 font-display text-5xl font-medium tracking-[-0.025em] sm:text-6xl">
-          <span aria-hidden className="text-[0.85em] text-chalk/75">
+        <h1 className="mt-4 flex items-baseline gap-3.5 font-display text-4xl font-medium tracking-[-0.025em] sm:text-6xl">
+          <span aria-hidden className="text-[0.85em] text-amber">
             {app.glyph}
           </span>
           <span>{app.name}</span>
         </h1>
 
-        <div className="mt-3 inline-block border border-chalk/25 bg-chalk/[0.03] px-3 py-1 text-xs tracking-[0.14em] text-chalk/80 uppercase">
+        <div className="mt-3 inline-block border border-amber/40 bg-amber/10 px-3 py-1 text-xs tracking-[0.14em] text-amber uppercase">
           {app.statusLabel[lang]}
         </div>
 
@@ -186,8 +191,8 @@ export function AppDoor({ slug }: { slug: string }) {
         </figure>
 
         {/* Store Download Buttons */}
-        <section className="mt-8 border border-chalk/25 bg-chalk/[0.03] p-6">
-          <p className="text-[10px] tracking-[0.18em] text-chalk/55 uppercase">
+        <section className="mt-8 border border-amber/35 bg-amber/[0.04] p-6">
+          <p className="text-[10px] tracking-[0.18em] text-amber uppercase">
             {ui.downloadHeading}
           </p>
           {play || store ? (
@@ -197,9 +202,11 @@ export function AppDoor({ slug }: { slug: string }) {
                   href={play}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block border border-chalk/50 bg-chalk/[0.08] px-6 py-3 font-display text-xs tracking-[0.16em] text-chalk uppercase transition-colors hover:border-chalk/90"
+                  lang="en"
+                  className="inline-flex items-center gap-2 border border-[#e5be73] bg-[#d4a857] px-6 py-3 font-display text-xs font-bold tracking-[0.16em] text-[#141a1c] uppercase transition-colors hover:bg-[#e5be73]"
                 >
-                  Google Play Store →
+                  <span>Google Play Store</span>
+                  <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </a>
               ) : null}
               {store ? (
@@ -207,9 +214,11 @@ export function AppDoor({ slug }: { slug: string }) {
                   href={store}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-block border border-chalk/50 bg-chalk/[0.08] px-6 py-3 font-display text-xs tracking-[0.16em] text-chalk uppercase transition-colors hover:border-chalk/90"
+                  lang="en"
+                  className="inline-flex items-center gap-2 border border-[#e5be73] bg-[#d4a857] px-6 py-3 font-display text-xs font-bold tracking-[0.16em] text-[#141a1c] uppercase transition-colors hover:bg-[#e5be73]"
                 >
-                  Apple App Store →
+                  <span>Apple App Store</span>
+                  <ArrowUpRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                 </a>
               ) : null}
             </div>
@@ -228,7 +237,7 @@ export function AppDoor({ slug }: { slug: string }) {
           <ul className="mt-4 space-y-3 text-base leading-7 text-chalk/85">
             {app.features[lang].map((feat, i) => (
               <li key={feat} className="flex gap-3.5">
-                <span className="font-display text-sm tracking-[0.14em] text-chalk/50">
+                <span className="font-display text-sm tracking-[0.14em] text-amber/75">
                   0{i + 1}.
                 </span>
                 <span>{feat}</span>
@@ -255,22 +264,22 @@ export function AppDoor({ slug }: { slug: string }) {
           ))}
         </div>
 
-        <p className="mt-10 border-l border-chalk/30 pl-5 font-display text-xl leading-8 text-chalk/80 italic">
+        <p className="mt-10 border-l border-amber/40 pl-5 font-display text-xl leading-8 text-chalk/80 italic">
           “{app.closing[lang]}”
         </p>
 
         <nav className="mt-12 border-t border-chalk/15 pt-8">
-          <div className="grid gap-3 sm:grid-cols-3">
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {otherApps.map((other) => (
               <Link
                 key={other.slug}
-                href={`/uygulamalar/${other.slug}`}
-                className="border border-chalk/15 px-4 py-3.5 transition-colors hover:border-chalk/45"
+                href={localizeHref(`/uygulamalar/${other.slug}`)}
+                className="border border-chalk/15 px-4 py-3.5 transition-colors hover:border-amber/50"
               >
-                <span className="text-[10px] tracking-[0.14em] text-chalk/50 uppercase">
+                <span className="text-[10px] tracking-[0.14em] text-amber/80 uppercase">
                   {other.statusLabel[lang]}
                 </span>
-                <p className="mt-1 font-display text-xl text-chalk">
+                <p className="mt-1 font-display text-lg text-chalk">
                   {other.glyph} {other.name} →
                 </p>
               </Link>
@@ -279,13 +288,13 @@ export function AppDoor({ slug }: { slug: string }) {
 
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
-              href="/uygulamalar"
-              className="inline-block border border-chalk/35 px-6 py-3 font-display text-sm tracking-[0.14em] text-chalk uppercase transition-colors hover:border-chalk/65"
+              href={localizeHref("/uygulamalar")}
+              className="inline-block border border-chalk/35 px-6 py-3 font-display text-sm tracking-[0.14em] text-chalk uppercase transition-colors hover:border-amber hover:text-amber"
             >
               {ui.backToApps}
             </Link>
             <Link
-              href="/"
+              href={localizeHref("/")}
               className="inline-block border border-chalk/20 px-6 py-3 font-display text-sm tracking-[0.14em] text-chalk/75 uppercase transition-colors hover:border-chalk/45"
             >
               {t.back}

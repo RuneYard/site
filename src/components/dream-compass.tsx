@@ -330,10 +330,28 @@ export function DreamCompass() {
             <span className="text-chalk/25">·</span>
             <Link
               href="/uygulamalar/dream-yard"
-              className="font-display tracking-[0.14em] text-chalk/85 uppercase hover:text-chalk hover:underline"
+              className="font-display tracking-[0.14em] text-chalk/85 uppercase hover:text-amber hover:underline"
             >
               {ui.appBridge}
             </Link>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.mehmetyard.dream_yard"
+              target="_blank"
+              rel="noopener noreferrer"
+              lang="en"
+              className="border border-amber/50 bg-amber/12 px-2 py-0.5 text-[10px] font-semibold tracking-[0.1em] text-amber uppercase hover:bg-amber hover:text-ink"
+            >
+              Google Play →
+            </a>
+            <a
+              href="https://apps.apple.com/app/dream-yard-dream-meaning/id6826398085"
+              target="_blank"
+              rel="noopener noreferrer"
+              lang="en"
+              className="border border-amber/50 bg-amber/12 px-2 py-0.5 text-[10px] font-semibold tracking-[0.1em] text-amber uppercase hover:bg-amber hover:text-ink"
+            >
+              App Store →
+            </a>
           </div>
         </div>
       </article>

@@ -27,22 +27,22 @@ export const appsHall = {
     sv: "Appar · RuneYard Digital Härd",
   },
   subtitle: {
-    tr: "Kadim sembol sistemlerini, gökyüzü zamanlamasını ve rüya hafızasını günlük pratiğe taşıyan mobil araçlar",
-    en: "Mobile instruments carrying ancient symbol systems, celestial timing, and dream memory into daily practice",
-    sv: "Mobila verktyg som bär uråldriga symbolsystem, himmelsk tidmätning och drömminne in i daglig praktik",
+    tr: "Kadim sembol sistemlerini, gökyüzü zamanlamasını, rüya hafızasını, botaniği ve mitolojiyi cebinize taşıyan 6 mobil uygulama",
+    en: "Six mobile apps carrying ancient symbol systems, celestial timing, dream memory, botany, and mythology into daily practice",
+    sv: "Sex mobilappar som bär uråldriga symbolsystem, himmelsk tidmätning, drömminne, botanik och mytologi in i daglig praktik",
   },
   intro: {
     tr: [
-      "RuneYard dijital araçları; rün ilmini, ay ve gezegen saatleri hesabını, rüya sembolizmini ve mitolojik hafızayı cebinizde taşıyabileceğiniz birer çalışma defteri olarak tasarlandı. Yüzeysel bildirimler yerine gerçek astronomik hesaplamalar, sesli Galdr titreşimleri ve geleneksel açılım disiplinleriyle çalışırlar.",
-      "Her uygulamanın kartından mağaza bağlantılarına ulaşabilir veya uygulama odasına girerek içerdiği modülleri ayrıntılı inceleyebilirsiniz.",
+      "RuneYard dijital araçları; rün ilmini, ay ve gezegen saatleri hesabını, Jungiyen rüya analizini, geleneksel botaniği, kelime oyunlarını ve kuzey atmosferli hikâye deneyimini cebinizde taşıyabileceğiniz şekilde tasarlandı.",
+      "Her uygulamanın kartından doğrudan Google Play ve App Store mağaza bağlantılarına ulaşabilir veya uygulama odasına girerek modülleri ayrıntılı inceleyebilirsiniz.",
     ],
     en: [
-      "The RuneYard digital tools are crafted as portable study companions for runic lore, lunar and planetary hour calculation, dream symbolism, and mythological memory. Rather than superficial notifications, they operate on authentic astronomical calculations, vocal Galdr frequencies, and traditional spread disciplines.",
-      "From each card below you can access the store links directly or enter the application's study room to explore its modules in detail.",
+      "The RuneYard mobile ecosystem brings runic lore, lunar and planetary hour calculations, Jungian dream analysis, traditional botany, mythology-based vocabulary play, and northern atmospheric storytelling right to your pocket.",
+      "Use the Google Play and App Store links on each card directly, or step into each application's room to explore its features in detail.",
     ],
     sv: [
-      "RuneYards digitala verktyg är skapade som bärbara studieanteckningsböcker för runlära, beräkning av månfaser och planettimmar, drömsymbolik och mytologiskt minne. I stället för ytliga notiser bygger de på verkliga astronomiska beräkningar, röstburna Galdr-frekvenser och traditionella läggningar.",
-      "Från varje kort nedan når du butikslänkarna direkt eller kan stiga in i appens eget rum för att utforska dess moduler i detalj.",
+      "RuneYards mobila ekosystem samlar runlära, mån- och planettimmar, jungiansk drömanalys, traditionell botanik, ordäventyr och nordiskt berättande i din ficka.",
+      "Gå direkt till Google Play eller App Store från varje kort, eller öppna appens rum för att läsa mer om funktionerna.",
     ],
   },
   ui: {
@@ -50,19 +50,19 @@ export const appsHall = {
       featuresLabel: "Temel Özellikler ve Modüller",
       openDetails: "Uygulama Odasını Aç →",
       backToApps: "← Tüm Uygulamalara Dön",
-      downloadHeading: "İndirme ve Erişim Bağlantıları",
+      downloadHeading: "Resmi Mağaza Bağlantıları",
     },
     en: {
       featuresLabel: "Core Features & Modules",
       openDetails: "Open App Room →",
       backToApps: "← Back to All Apps",
-      downloadHeading: "Download & Access Links",
+      downloadHeading: "Official Store Links",
     },
     sv: {
       featuresLabel: "Kärnfunktioner & Moduler",
       openDetails: "Öppna Apprummet →",
       backToApps: "← Tillbaka till Alla Appar",
-      downloadHeading: "Nedladdnings- & Åtkomstlänkar",
+      downloadHeading: "Officiella Butikslänkar",
     },
   },
 } as const;
@@ -74,9 +74,9 @@ export const apps: ShelfApp[] = [
     image: "/apps/runeyard.jpg",
     name: "Rune Yard",
     badge: {
-      tr: "Elder Futhark · Galdr · Bindrune",
-      en: "Elder Futhark · Galdr · Bindrune",
-      sv: "Äldre Futhark · Galdr · Bindrune",
+      tr: "Elder Futhark · Tarot · Bindrune",
+      en: "Elder Futhark · Tarot · Bindrune",
+      sv: "Äldre Futhark · Tarot · Bindrune",
     },
     statusLabel: {
       tr: "Yayında · iOS & Android",
@@ -84,59 +84,59 @@ export const apps: ShelfApp[] = [
       sv: "Tillgänglig · iOS & Android",
     },
     line: {
-      tr: "24 Elder Futhark rünü, doğum ve ruh rünü rehberliği, 5 kadim açılım, sesli Galdr ritüelleri ve niyetine özel altın mühürler.",
-      en: "24 Elder Futhark runes, birth and soul rune guidance, 5 ancient spreads, vocal Galdr rituals, and custom golden bindrunes.",
-      sv: "24 Elder Futhark-runor, födelse- och själsruneguide, 5 forntida läggningar, muntliga Galdr-ritualer och personliga gyllene bindrunor.",
+      tr: "24 Elder Futhark rünü, Tarot açılımları, doğum ve ruh rünü, sesli Galdr ritüelleri ve uygulamaya özel altın Bindrune stüdyosu.",
+      en: "24 Elder Futhark runes, Tarot spreads, birth and soul rune guidance, vocal Galdr rituals, and the exclusive golden Bindrune studio.",
+      sv: "24 Elder Futhark-runor, Tarot-läggningar, födelse- och själsruneguide, muntliga Galdr-ritualer och den gyllene Bindruneverkstaden.",
     },
     features: {
       tr: [
         "24 Elder Futhark rününün düz ve gölge okumaları, mitolojik kökleri ve element bağları",
-        "Doğum tarihine ve saate göre Doğum Rünü ve Ruh Rünü hesaplaması",
-        "Tek Taş, Üç Norn (Urd–Verdandi–Skuld), Beş Element, Yggdrasil ve Dokuz Dünya dahil 5 kadim açılım",
-        "Sesli Galdr frekans ritüelleri ve niyete özel altın Bindrune (rün bağlama) mühür atölyesi",
+        "Doğum tarihine göre Doğum Rünü, Ruh Rünü ve kişilik Tarot analizi",
+        "Tek Taş, Üç Norn, Beş Element, Yggdrasil ve Dokuz Dünya dahil 5 kadim açılım",
+        "Sesli Galdr frekans ritüelleri ve yalnızca uygulamaya özel altın Bindrune (rün bağlama) stüdyosu",
       ],
       en: [
         "Upright and shadow readings, mythological roots, and elemental correspondences for all 24 Elder Futhark runes",
-        "Birth Rune and Soul Rune calculation based on natal date and solar degree",
-        "5 ancient spreads including Single Stave, Three Norns (Urd–Verdandi–Skuld), Five Elements, and Yggdrasil",
-        "Vocal Galdr frequency rituals and a custom golden Bindrune seal studio for personal intentions",
+        "Birth Rune, Soul Rune, and personality Tarot analysis based on your natal date",
+        "5 ancient spreads including Single Stave, Three Norns, Five Elements, Yggdrasil, and Nine Worlds",
+        "Vocal Galdr frequency rituals and the app-exclusive golden Bindrune seal studio",
       ],
       sv: [
         "Raka och skuggade tolkningar, mytologiska rötter och elementband för alla 24 Elder Futhark-runor",
-        "Beräkning av Födelseruna och Själsruna utifrån födelsedatum och solgrad",
-        "5 forntida läggningar inklusive Enkelstav, De Tre Nornorna (Urd–Verdandi–Skuld), Fem Element och Yggdrasil",
-        "Muntliga Galdr-frekvensritualer och en verkstad för personliga gyllene Bindrunor",
+        "Beräkning av Födelseruna, Själsruna och personlig Tarot-analys",
+        "5 forntida läggningar inklusive Enkelstav, De Tre Nornorna, Fem Element, Yggdrasil och De Nio Världarna",
+        "Muntliga Galdr-frekvensritualer och den appexklusiva gyllene Bindruneverkstaden",
       ],
     },
     chapters: {
       tr: [
         {
           heading: "Yirmi Dört Kapı, Doğum Rünü ve Beş Kadim Açılım",
-          body: "Rune Yard, Elder Futhark’ın 24 rününü yüzeysel tek kelimelik fal kartları olarak değil; üç Aett dizilimi, mitolojik arka planı ve düz/gölge akışlarıyla eksiksiz bir kütüphane olarak sunar. Güneşin yıl çarkındaki derecesine göre kendi Doğum Rününüzü hesaplayabilir; Tek Rün, Üç Norn (Geçmişin Kökü, Şimdinin Dokuması, Geleceğin Yönü) ve Dokuz Dünya açılımlarıyla derin okumalar yapabilirsiniz.",
+          body: "Rune Yard, Elder Futhark’ın 24 rününü üç Aett dizilimi, mitolojik arka planı ve düz/gölge akışlarıyla eksiksiz bir kütüphane olarak sunar. Güneşin yıl çarkındaki derecesine göre Doğum Rününüzü hesaplayabilir; Tek Rün, Üç Norn ve Dokuz Dünya açılımlarıyla derin okumalar yapabilirsiniz.",
         },
         {
-          heading: "Sesli Galdr Ritüelleri ve Altın Bindrune Mühür Atölyesi",
-          body: "Kuzey geleneğinde rün yalnızca çizilen bir şekil (Stöðul) değil, aynı zamanda seslendirilen bir titreşimdir (Galdr). Uygulama içindeki sesli Galdr modülüyle her rünün kadim ses frekansını dinleyerek nefes ve odak çalışması yapabilir; Bindrune atölyesinde ise koruma, berraklık, irade veya şifa niyetinize göre birden fazla rünü tek bir altın mühürde birleştirip kaydedebilirsiniz.",
+          heading: "Sesli Galdr Ritüelleri ve Uygulamaya Özel Bindrune Atölyesi",
+          body: "Kuzey geleneğinde rün yalnızca çizilen bir şekil (Stöðul) değil, aynı zamanda seslendirilen bir titreşimdir (Galdr). Uygulama içindeki sesli Galdr modülüyle her rünün ses frekansını dinleyebilir; yalnızca mobil uygulamada bulunan Bindrune stüdyosunda niyetinize özel altın mühürler oluşturup duvar kâğıdı olarak kaydedebilirsiniz.",
         },
       ],
       en: [
         {
           heading: "Twenty-Four Doors, Birth Rune & Five Ancient Spreads",
-          body: "Rune Yard presents the 24 staves of the Elder Futhark not as one-word fortune cards, but as a complete library structured by the Three Aettir, mythological lore, and upright/shadow dynamics. Calculate your personal Birth Rune by solar degree and cast readings across five traditional spreads including the Three Norns and Nine Worlds.",
+          body: "Rune Yard presents the 24 staves of the Elder Futhark structured by the Three Aettir, mythological lore, and upright/shadow dynamics. Calculate your personal Birth Rune by solar degree and cast readings across five traditional spreads.",
         },
         {
-          heading: "Vocal Galdr Rituals & The Golden Bindrune Studio",
-          body: "In Northern tradition, a rune is both a carved stave (Stöðul) and a chanted vibration (Galdr). With the built-in vocal Galdr module, you can attune to each rune's phonetic resonance during breathwork, and use the Bindrune studio to fuse multiple runes into a balanced golden seal tailored to your intention.",
+          heading: "Vocal Galdr Rituals & App-Exclusive Bindrune Studio",
+          body: "In Northern tradition, a rune is both a carved stave (Stöðul) and a chanted vibration (Galdr). Attune to each rune's phonetic resonance during breathwork and fuse multiple runes into custom golden seals exclusively inside the mobile app.",
         },
       ],
       sv: [
         {
           heading: "Tjugofyra Portar, Födelseruna & Fem Forntida Läggningar",
-          body: "Rune Yard presenterar den äldre futharkens 24 stavar som ett komplett bibliotek strukturerat efter de tre ätterna, mytologisk bakgrund samt raka och skuggade flöden. Beräkna din personliga Födelseruna och gör läggningar med bland annat De Tre Nornorna och De Nio Världarna.",
+          body: "Rune Yard presenterar den äldre futharkens 24 stavar strukturerat efter de tre ätterna samt raka och skuggade flöden. Beräkna din personliga Födelseruna och gör traditionella läggningar.",
         },
         {
           heading: "Muntliga Galdr-Ritualer & Gyllene Bindruneverkstad",
-          body: "I nordisk tradition är en runa både en ristad stav (Stöðul) och en sjungen vibration (Galdr). Med Galdr-modulen kan du lyssna till varje runas ljudresonans under andningsarbete och i Bindruneverkstaden förena flera runor till ett gyllene sigill.",
+          body: "I nordisk tradition är en runa både en ristad stav och en sjungen vibration. Lyssna till varje runas resonans och skapa personliga gyllene sigill direkt i mobilappen.",
         },
       ],
     },
@@ -146,7 +146,7 @@ export const apps: ShelfApp[] = [
       sv: "Tecknet ristat i sten visar vägen när det väcks av rösten.",
     },
     googlePlay: "https://play.google.com/store/apps/details?id=build.runeyard",
-    appStore: "https://apps.apple.com/us/app/rune-yard/id6818285230",
+    appStore: "https://apps.apple.com/app/rune-yard-runes-tarot/id6818285230",
   },
   {
     slug: "moon-yard",
@@ -159,21 +159,21 @@ export const apps: ShelfApp[] = [
       sv: "Månfaser · Tomgångstimmar · 24 Planettimmar",
     },
     statusLabel: {
-      tr: "Hazırlanıyor · Yakında",
-      en: "In Development · Coming Soon",
-      sv: "Under Utveckling · Kommer Snart",
+      tr: "Yayında · Android",
+      en: "Live · Android",
+      sv: "Tillgänglig · Android",
     },
     line: {
-      tr: "Konuma göre ay takvimi: günlük ay evresi, ayın bulunduğu burç, ay boşlukta saatleri ve 24 gezegen saati.",
-      en: "Location-based moon calendar: daily lunar phase, Moon’s zodiac sign, void-of-course hours, and 24 planetary hours.",
-      sv: "Platsbaserad månkalender: daglig månfas, månens stjärntecken, tomgångstimmar och 24 planetariska timmar.",
+      tr: "Konuma göre canlı ay takvimi: günlük ay evresi, ayın bulunduğu burç, boşlukta saatler ve 24 Keldani gezegen saati.",
+      en: "Location-based live moon calendar: daily lunar phase, Moon’s zodiac sign, void-of-course hours, and 24 Chaldean planetary hours.",
+      sv: "Platsbaserad månkalender: daglig månfas, månens stjärntecken, tomgångstimmar och 24 kaldeiska planettimmar.",
     },
     features: {
       tr: [
-        "Bulunduğunuz enlem ve boylama göre gerçek Gündoğumu ve Günbatımı üzerinden hesaplanan 24 Keldani Gezegen Saati",
+        "Bulunduğunuz konuma göre gerçek Gündoğumu ve Günbatımı üzerinden hesaplanan 24 Keldani Gezegen Saati",
         "Anlık Ay evresi, aydınlanma yüzdesi ve Ay’ın içinden geçtiği zodyak burcu takibi",
-        "Ay Boşlukta (Void of Course) başlangıç ve bitiş saatleri ile seçim astrolojisi uyarıları",
-        "Gün yöneticisi gezegen ve saat yöneticisi gezegene göre ritüel, niyet ve çalışma zamanlaması",
+        "Ay Boşlukta (Void of Course) başlangıç ve bitiş saatleri ile seçim astrolojisi notları",
+        "Gün ve saat yöneticisi gezegene göre ritüel, niyet ve çalışma zamanlaması",
       ],
       en: [
         "24 Chaldean Planetary Hours calculated from true local sunrise and sunset at your exact coordinates",
@@ -192,31 +192,31 @@ export const apps: ShelfApp[] = [
       tr: [
         {
           heading: "Keldani Sırası ve Gerçek Eşit Olmayan Gezegen Saatleri",
-          body: "Klasik astrolojide bir gezegen saati 60 dakikalık sabit bir saat dilimi değildir; bulunduğunuz şehrin o günkü Gündoğumu ile Günbatımı arasındaki sürenin 12’ye, gece süresinin ise ayrıca 12’ye bölünmesiyle elde edilen canlı bir astronomik ölçüdür. Moon Yard, konumunuza göre Satürn, Jüpiter, Mars, Güneş, Venüs, Merkür ve Ay saatlerini Keldani dizilimiyle saniyesi saniyesine hesaplar.",
+          body: "Klasik astrolojide bir gezegen saati 60 dakikalık sabit bir dilim değil; bulunduğunuz şehrin o günkü Gündoğumu ile Günbatımı arasındaki sürenin 12’ye, gecenin ise ayrıca 12’ye bölünmesiyle elde edilen canlı astronomik ölçüdür. Moon Yard bu saatleri saniyesi saniyesine hesaplar.",
         },
         {
-          heading: "Ay’ın Burç Yolculuğu ve Ay Boşlukta (Void of Course) Pencereleri",
-          body: "Ay bir burçtan ayrılmadan önce son temel açısını yaptığında, bir sonraki burca geçene kadar ‘Boşlukta’ (Void of Course) kabul edilir. Geleneksel seçim astrolojisinde bu saatler yeni bir girişim başlatmak yerine tefekkür, dinlenme ve içsel arınma için kullanılır. Moon Yard bu geçiş pencerelerini önceden bildirir.",
+          heading: "Ay’ın Burç Yolculuğu ve Boşlukta (Void of Course) Pencereleri",
+          body: "Ay bir burçtan ayrılmadan önce son temel açısını yaptığında bir sonraki burca geçene kadar ‘Boşlukta’ kabul edilir. Moon Yard bu geçiş pencerelerini önceden görünür kılarak yeni başlangıçlarla içsel dinlenme saatlerini ayırmanıza yardımcı olur.",
         },
       ],
       en: [
         {
           heading: "The Chaldean Order & True Unequal Planetary Hours",
-          body: "In classical astrology, a planetary hour is not a fixed 60-minute clock hour; it is a living astronomical measure found by dividing the daylight span between local sunrise and sunset into 12 equal parts, and the night span into 12 parts. Moon Yard computes the hours of Saturn, Jupiter, Mars, Sun, Venus, Mercury, and Moon for your exact coordinates.",
+          body: "In classical astrology, a planetary hour divides the daylight span between local sunrise and sunset into 12 equal parts, and the night into 12 parts. Moon Yard computes Saturn, Jupiter, Mars, Sun, Venus, Mercury, and Moon hours for your exact coordinates.",
         },
         {
           heading: "Lunar Ingresses & Void-of-Course Windows",
-          body: "Between its final major aspect in one sign and its ingress into the next, the Moon is Void of Course. Classical electional tradition reserves these windows for contemplation and rest rather than launching new ventures. Moon Yard tracks every lunar ingress and void window with precision.",
+          body: "Between its final major aspect in one sign and its ingress into the next, the Moon is Void of Course. Moon Yard tracks every lunar ingress and void window with precision.",
         },
       ],
       sv: [
         {
           heading: "Den Kaldeiska Ordningen & Äkta Planettimmar",
-          body: "I klassisk astrologi är en planettimme inte 60 fasta minuter, utan ett levande astronomiskt mått där dagens längd mellan soluppgång och solnedgång delas i 12 delar och natten i 12 delar. Moon Yard beräknar Saturnus, Jupiters, Mars, Solens, Venus, Merkurius och Månens timmar för din exakta plats.",
+          body: "I klassisk astrologi delas dagens längd mellan soluppgång och solnedgång i 12 delar och natten i 12 delar. Moon Yard beräknar planettimmarna för din exakta plats.",
         },
         {
           heading: "Månens Teckenbyten & Tomgångstimmar (Void of Course)",
-          body: "Från sin sista huvudAspekt i ett tecken tills den går in i nästa befinner sig månen i tomgång (Void of Course). Moon Yard visar dessa tidsfönster i förväg så att du kan välja rätt tid för handling respektive vila.",
+          body: "Moon Yard visar när månen befinner sig i tomgång så att du kan välja rätt tid för handling respektive vila.",
         },
       ],
     },
@@ -225,7 +225,7 @@ export const apps: ShelfApp[] = [
       en: "Every seed takes root in its season, every intention in its planetary hour.",
       sv: "Varje frö slår rot i sin årstid, varje avsikt i sin planettimme.",
     },
-    googlePlay: "",
+    googlePlay: "https://play.google.com/store/apps/details?id=build.moonyard.moon_yard",
     appStore: "",
   },
   {
@@ -234,69 +234,69 @@ export const apps: ShelfApp[] = [
     image: "/apps/dreamyard.jpg",
     name: "Dream Yard",
     badge: {
-      tr: "Rüya Sembolleri · Rüya Günlüğü · Lüsid Pratikler",
-      en: "Dream Symbols · Dream Journal · Lucid Practices",
-      sv: "Drömsymboler · Drömdagbok · Klardrömsövningar",
+      tr: "Jungiyen Rüya Analizi · Günlük · Görsel Sembol",
+      en: "Jungian Dream Analysis · Journal · Symbol AI",
+      sv: "Jungiansk Drömanalys · Dagbok · Symbol-AI",
     },
     statusLabel: {
-      tr: "Hazırlanıyor · Yakında",
-      en: "In Development · Coming Soon",
-      sv: "Under Utveckling · Kommer Snart",
+      tr: "Yayında · iOS & Android",
+      en: "Live · iOS & Android",
+      sv: "Tillgänglig · iOS & Android",
     },
     line: {
-      tr: "Rüya sembolleri rehberi, kişisel rüya günlüğü, bilinçli rüya pratikleri ve uyku öncesi frekans sesleri.",
-      en: "Dream symbol guide, personal dream journal, lucid dreaming practices, and pre-sleep frequency soundscapes.",
-      sv: "Drömsymbolguide, personlig drömdagbok, klardrömsövningar och frekvensljud inför sömnen.",
+      tr: "Carl Jung derinlik psikolojisi, arketipsel rüya analizi, çizilen rüya eskizlerini okuyan görsel yorum ve kişisel rüya günlüğü.",
+      en: "Archetypal dream journal integrating Carl Jung's depth psychology, AI interpretation, and visual sketch symbol recognition.",
+      sv: "Arketypisk drömdagbok som förenar Carl Jungs djuppsykologi, AI-tolkning och visuell skissigenkänning.",
     },
     features: {
       tr: [
-        "Arketipsel, mitolojik ve şamanik kökleriyle hazırlanmış kapsamlı Rüya Sembolleri Sözlüğü",
-        "Ay evresi ve tarihle otomatik eşleşen şifreli Kişisel Rüya Günlüğü ve sembol tekrar analizi",
-        "Bilinçli rüya (Lucid Dream) farkındalık egzersizleri ve uyku öncesi niyet (inkübasyon) protokolleri",
-        "Gece eşiğinde zihni dinginleştiren teta/delta frekans ses dokuları",
+        "Carl Jung derinlik psikolojisi ve evrensel arketipler ışığında rüya analizi",
+        "Çizdiğiniz rüya eskizlerini çözümleyebilen çok modlu görsel sembol tanıma",
+        "Ay evresi ve tarihle otomatik eşleşen kişisel rüya günlüğü ve tekrar eden motif takibi",
+        "Bilinçli rüya (Lucid Dream) farkındalık egzersizleri ve uyku öncesi niyet protokolleri",
       ],
       en: [
-        "Comprehensive Dream Symbol Lexicon grounded in archetypal, mythological, and shamanic traditions",
-        "Personal Dream Journal automatically tagged with lunar phase and recurring motif tracking",
-        "Lucid dreaming awareness exercises and pre-sleep dream incubation protocols",
-        "Pre-sleep theta/delta acoustic soundscapes for threshold stillness",
+        "Dream analysis grounded in Carl Jung's depth psychology and universal archetypes",
+        "Multimodal visual symbol recognition for user-drawn dream sketches",
+        "Personal dream journal tagged with lunar phases and recurring motif tracking",
+        "Lucid dreaming awareness practices and pre-sleep dream incubation protocols",
       ],
       sv: [
-        "Omfattande drömsymbollexikon förankrat i arketypiska, mytologiska och schamanistiska traditioner",
-        "Personlig drömdagbok automatiskt kopplad till månfas och återkommande symbolmönster",
-        "Övningar för klardrömmande (Lucid Dreaming) och dröminkubation före sömnen",
-        "Akustiska frekvensljudbilder för stillhet vid sömnens tröskel",
+        "Drömanalys förankrad i Carl Jungs djuppsykologi och universella arketyper",
+        "Visuell symboligenkänning för handritade drömskisser",
+        "Personlig drömdagbok kopplad till månfas och återkommande symbolmönster",
+        "Övningar för klardrömmande och dröminkubation inför sömnen",
       ],
     },
     chapters: {
       tr: [
         {
-          heading: "Arketipsel Rüya Sembolleri ve Rüya Günlüğü Disiplini",
-          body: "Kadim geleneklerde rüya, ruhun gece yolculuğunda sembollerle konuşmasıdır. Ancak sabah uyanışından sonraki ilk dakikalarda kayıt altına alınmayan rüyalar unutulur. Dream Yard, gördüğünüz rüyayı o gecenin Ay evresiyle birlikte kaydetmenizi ve zaman içinde hangi arketiplerin (su, yılan, eşik, ağaç, uçuş vb.) size tekrar tekrar seslendiğini görmenizi sağlar.",
+          heading: "Derinlik Psikolojisi ve Arketipsel Rüya Günlüğü",
+          body: "Dream Yard, rüyalarınızı yalnızca rastgele sembollerle eşleştirmek yerine Carl Jung’un gölge, anima/animus ve bireyleşme kavramlarıyla okuyarak bilinçaltınızın tekrar eden dilini zaman çizelgesinde görünür kılar.",
         },
         {
-          heading: "Rüya İnkübasyonu, Bilinçli Rüya ve Eşik Frekansları",
-          body: "Antik Asklepion tapınaklarından şamanik rüya çalışmalarına kadar ‘uykuya niyetle yatma’ (inkübasyon) temel bir pratiktir. Uygulama içindeki gece hazırlık adımları ve akustik frekans sesleri, uykuya geçiş eşiğini (hipnagojik evreyi) berrak bir farkındalıkla karşılamanıza yardımcı olur.",
+          heading: "Çizimle Sembol Analizi ve Eşik Pratikleri",
+          body: "Kelimelerle anlatmakta zorlandığınız bir rüya imgesini çizerek sisteme sunabilir, sembolik yansımalarını ve uyku öncesi rüya inkübasyonu adımlarını doğrudan telefonunuzda tutabilirsiniz.",
         },
       ],
       en: [
         {
-          heading: "Archetypal Dream Symbols & The Journal Discipline",
-          body: "Across ancient traditions, dreams are the nocturnal speech of the soul in symbols. Dream Yard links every recorded dream with the night's lunar phase and tracks recurring archetypes—water, serpent, threshold, tree, flight—across weeks and months.",
+          heading: "Depth Psychology & The Archetypal Dream Journal",
+          body: "Rather than generic symbol lookups, Dream Yard reads your dreams through Jungian concepts of shadow, archetype, and individuation while tracking recurring motifs across lunar cycles.",
         },
         {
-          heading: "Dream Incubation, Lucid Awareness & Threshold Soundscapes",
-          body: "From classical Asclepieion dream temples to shamanic dreamwork, entering sleep with a clear question (incubation) is a foundational discipline. Guided pre-sleep protocols and acoustic soundscapes help you cross the hypnagogic threshold with lucid awareness.",
+          heading: "Sketch Symbol Recognition & Incubation Practices",
+          body: "Sketch any vivid dream image that resists words and explore its symbolic resonance alongside guided pre-sleep incubation practices.",
         },
       ],
       sv: [
         {
-          heading: "Arketypiska Drömsymboler & Dagboksdisciplin",
-          body: "I uråldriga traditioner är drömmen själens nattliga tal genom symboler. Dream Yard kopplar varje nedtecknad dröm till nattens månfas och synliggör vilka arketyper som återkommer över tid.",
+          heading: "Djuppsykologi & Arketypisk Drömdagbok",
+          body: "Dream Yard tolkar dina drömmar genom jungianska arketyper och följer återkommande motiv över månens cykler.",
         },
         {
-          heading: "Dröminkubation, Klardrömmande & Tröskelljud",
-          body: "Från antika drömtempel till schamanistiskt drömarbete är det en grundläggande konst att gå in i sömnen med en klar avsikt. Förberedelsesteg och akustiska ljudbilder hjälper dig att möta sömnens tröskel med vaken närvaro.",
+          heading: "Skissigenkänning & Dröminkubation",
+          body: "Rita en svårfångad drömbild och utforska dess symboliska genklang tillsammans med guidade förberedelser inför sömnen.",
         },
       ],
     },
@@ -305,7 +305,87 @@ export const apps: ShelfApp[] = [
       en: "What the waking eye overlooks, the night dream whispers.",
       sv: "Det som dagens öga förbigår, viskar nattens dröm.",
     },
-    googlePlay: "",
+    googlePlay: "https://play.google.com/store/apps/details?id=com.mehmetyard.dream_yard",
+    appStore: "https://apps.apple.com/app/dream-yard-dream-meaning/id6826398085",
+  },
+  {
+    slug: "witch-yard",
+    glyph: "⚝",
+    image: "/portrait/still-apothecary-cauldron.jpg",
+    name: "Witch Yard",
+    badge: {
+      tr: "Okült Botanik · Kristal Güvenliği · Sabbat & Davul",
+      en: "Occult Botany · Crystal Safety · Sabbat & Drum",
+      sv: "Ockult Botanik · Kristallsäkerhet · Sabbat & Trumma",
+    },
+    statusLabel: {
+      tr: "Yayında · Android",
+      en: "Live · Android",
+      sv: "Tillgänglig · Android",
+    },
+    line: {
+      tr: "Geleneksel ocak bilgisi, şifalı bitkiler herbaryumu, taş ve kristal güvenlik matrisi, yıl çarkı sabbat takvimi ve şamanik davul ritimleri.",
+      en: "Traditional hearth lore, botanical herbarium, crystal safety matrix, wheel of the year sabbat calendar, and shamanic drum rhythms.",
+      sv: "Traditionell härdkunskap, botaniskt herbarium, kristallsäkerhet, årshjulets sabbatter och schamanistiska trumrytmer.",
+    },
+    features: {
+      tr: [
+        "Geleneksel bitkiler, reçineler ve mevsimlik kullanım rehberi içeren geniş herbaryum",
+        "Su, güneş ve toksisite hassasiyetlerini gösteren şeffaf taş/kristal güvenlik matrisi",
+        "8 Sabbat / Yılın Çarkı takvimi ve uygulamalı ritüel programları",
+        "Odak ve tefekkür çalışmaları için dahili şamanik çerçeve davulu ritim stüdyosu",
+      ],
+      en: [
+        "Expansive herbarium covering traditional plants, resins, and seasonal practices",
+        "Transparent crystal safety matrix covering water, sunlight, and toxicity cautions",
+        "8-spoke Wheel of the Year sabbat calendar and structured ritual programs",
+        "Built-in shamanic frame-drum rhythm studio for focus and meditative practice",
+      ],
+      sv: [
+        "Omfattande herbarium över traditionella växter, hartser och säsongsarbete",
+        "Tydlig kristallsäkerhetsmatris för vatten, solljus och toxicitet",
+        "Årshjulets åtta sabbatter och strukturerade ritualprogram",
+        "Inbyggd schamanistisk trumstudio för fokus och meditation",
+      ],
+    },
+    chapters: {
+      tr: [
+        {
+          heading: "Okült Botanik, Reçineler ve Kristal Güvenliği",
+          body: "Witch Yard, bitkisel ve mineral çalışmaları romantik ezberlerle değil, gerçek güvenlik sınırlarıyla ele alır. Hangi taşın suya veya güneşe konmaması gerektiğini, hangi bitkinin yalnızca harici/tütsü kullanımına uygun olduğunu tek bakışta görebilirsiniz.",
+        },
+        {
+          heading: "Yılın Çarkı Programları ve Şamanik Davul Stüdyosu",
+          body: "Samhain’den Yule ve Yaz Dönümüne kadar sekiz eşiği takip eden mevsimlik takvim ile odaklanmayı derinleştiren şamanik davul ritimleri tek bir sessiz ocak uygulamasında buluşur.",
+        },
+      ],
+      en: [
+        {
+          heading: "Occult Botany, Resins & Crystal Safety",
+          body: "Witch Yard approaches herbal and mineral lore with practical safety discipline—clearly marking water/sunlight sensitivities and external-only botanical notes.",
+        },
+        {
+          heading: "Wheel of the Year Programs & Drum Studio",
+          body: "Follow all eight seasonal thresholds from Samhain through Yule and Litha alongside steady shamanic drum rhythms in one quiet hearth companion.",
+        },
+      ],
+      sv: [
+        {
+          heading: "Ockult Botanik, Hartser & Kristallsäkerhet",
+          body: "Witch Yard kombinerar ört- och mineralkunskap med tydliga säkerhetsgränser kring vatten, solljus och utvärtes användning.",
+        },
+        {
+          heading: "Årshjulets Program & Trumstudio",
+          body: "Följ årets åtta trösklar från Samhain till Yule och sommarsolstånd tillsammans med lugna trumrytmer.",
+        },
+      ],
+    },
+    closing: {
+      tr: "Toprağın bilgisini taşıyan el, önce bitkinin sınırına saygı duyar.",
+      en: "The hand that carries earth-lore first honors the boundary of every plant.",
+      sv: "Handen som bär jordens kunskap respekterar först varje växts gräns.",
+    },
+    googlePlay: "https://play.google.com/store/apps/details?id=com.witchyard.sanctuary",
     appStore: "",
   },
   {
@@ -314,69 +394,69 @@ export const apps: ShelfApp[] = [
     image: "/apps/runewords.jpg",
     name: "RuneWords",
     badge: {
-      tr: "İskandinav, Kelt & Orta Asya Mitolojisi · Kelime Macerası",
-      en: "Norse, Celtic & Central Asian Mythology · Word Adventure",
-      sv: "Nordisk, Keltisk & Centralasiatisk Mytologi · Ordäventyr",
+      tr: "Mitoloji Temalı Kelime Oyunu · İngilizce Öğrenimi",
+      en: "Mythology Word Puzzle · Vocabulary Builder",
+      sv: "Mytologiskt Ordpussel · Ordförråd",
     },
     statusLabel: {
-      tr: "Hazırlanıyor · Yakında",
-      en: "In Development · Coming Soon",
-      sv: "Under Utveckling · Kommer Snart",
+      tr: "Yayında · iOS & Android",
+      en: "Live · iOS & Android",
+      sv: "Tillgänglig · iOS & Android",
     },
     line: {
-      tr: "İskandinav, Kelt ve Orta Asya mitolojilerinde geçen, kadim rün taşları ve tanrı güçleriyle örülü kelime macerası.",
-      en: "A word adventure woven with ancient rune stones and divine powers across Norse, Celtic, and Central Asian mythologies.",
-      sv: "Ett ordäventyr vävt med forntida runstenar och gudakrafter genom nordisk, keltisk och centralasiatisk mytologi.",
+      tr: "Rün taşlarını eşleştirip harfleri kurtararak İngilizce kelime hazineni geliştiren, mitoloji temalı eşleştirme ve kelime oyunu.",
+      en: "A mythology-themed match-3 puzzle and word-rescue game helping Turkish speakers master English vocabulary through ancient runes.",
+      sv: "Ett mytologiskt match-3- och ordpusselspel där du befriar bokstäver och bygger engelskt ordförråd med runor.",
     },
     features: {
       tr: [
-        "İskandinav (Edda), Kelt (Ogham & Tuatha Dé Danann) ve Orta Asya (Altay & Türk) mitolojisi diyarı",
-        "Her bölümde rün taşlarının ve kadim tanrı arketiplerinin özel güçleriyle açılan kelime bulmacaları",
-        "Çözülen her kavramın gerçek mitolojik ve tarihsel hikâyesini açan Koleksiyon Kodeksi",
-        "Hem kelime hazinesini hem de sembol ve mitoloji bilgisini derinleştiren oyunlaştırılmış öğrenme",
+        "Rün taşı eşleştirme (match-3) ve kelime kurtarma mekaniğini birleştiren sürükleyici bölümler",
+        "Türkçe anlam ipuçlarıyla oynayarak kalıcı İngilizce kelime pratiği",
+        "İskandinav, Kelt ve Orta Asya mitolojilerinden esinlenen dünyalar ve bölüm güçleri",
+        "Kısa molalarda hem zihni çalıştıran hem kelime dağarcığını büyüten ilerleme sistemi",
       ],
       en: [
-        "Realms spanning Norse (Edda), Celtic (Ogham & Tuatha Dé Danann), and Central Asian (Altai) mythologies",
-        "Word puzzles unlocked through the powers of ancient rune stones and divine archetypes",
-        "A Collectible Lore Codex revealing the authentic mythological story behind every discovered term",
-        "Gamified mastery that deepens both vocabulary and knowledge of ancient symbols",
+        "Engaging match-3 rune stone mechanics fused with word-rescue puzzle boards",
+        "Turkish meaning prompts designed to reinforce practical English vocabulary",
+        "Mythological worlds inspired by Norse, Celtic, and Central Asian traditions",
+        "Bite-sized progression that builds memory and vocabulary in daily breaks",
       ],
       sv: [
-        "Riken som spänner över nordisk (Edda), keltisk (Ogham) och centralasiatisk (Altaj) mytologi",
-        "Ordpussel som låses upp med hjälp av forntida runstenar och gudaarketyper",
-        "En samlarkodex som öppnar den äkta mytologiska berättelsen bakom varje funnet begrepp",
-        "Spelifierat lärande som fördjupar både ordförråd och kunskap om forntida symboler",
+        "Match-3-mekanik med runstenar kombinerat med ordräddningspussel",
+        "Turkiska betydelseledtrådar som stärker engelskt ordförråd",
+        "Mytologiska världar inspirerade av nordisk, keltisk och centralasiatisk tradition",
+        "Korta, belönande banor för daglig träning",
       ],
     },
     chapters: {
       tr: [
         {
-          heading: "Üç Büyük Mitoloji Coğrafyasında Kelime ve Sembol Yolculuğu",
-          body: "RuneWords, sıradan bir kelime bulmacası değil; Kuzeyin buzlu fiyortlarından Kelt meşe korularına ve Orta Asya bozkırlarına uzanan mitolojik bir keşif yolculuğudur. Oyuncular harfleri birleştirirken Yggdrasil’den Erlik Han’a, Brigid’den Odin’in kuzgunları Hugin ve Munin’e kadar yüzlerce kadim kavramla tanışır.",
+          heading: "Rünleri Eşleştir, Harfleri Kurtar, Kelimeyi Öğren",
+          body: "RuneWords her bölümün başında kelimenin Türkçe anlamını verir; tahtadaki kadim rün taşlarını eşleştirerek kilitli harfleri açığa çıkarır ve İngilizce karşılığını kurarak bölümü tamamlarsın.",
         },
         {
-          heading: "Rün Taşı Güçleri ve Yaşayan Mitoloji Kodeksi",
-          body: "Oyun boyunca kazanılan rün taşları (örneğin Kenaz’ın meşalesiyle gizli harfi aydınlatma veya Thurisaz’ın çekiciyle kilitli taşları kırma) stratejik bir derinlik sunar. Tamamlanan her bölümün sonunda açılan ‘Mitoloji Kodeksi’ ise öğrenilen kelimelerin tarihsel kaynaklardaki gerçek öykülerini kalıcı bir koleksiyona dönüştürür.",
+          heading: "Mitolojik Dünyalar ve Akıcı Öğrenme Döngüsü",
+          body: "Klasik ezber listeleri yerine oyun içi görsel hafıza, rün güçlendiricileri ve mitolojik atmosfer sayesinde yeni kelimeler kalıcı olarak zihne yerleşir.",
         },
       ],
       en: [
         {
-          heading: "A Word & Symbol Odyssey Across Three Mythic Realms",
-          body: "RuneWords is a mythological expedition stretching from the fjords of the North to Celtic oak groves and the Central Asian steppes. As players forge words, they encounter hundreds of authentic concepts—from Yggdrasil and Erlik Khan to Brigid, Hugin, and Munin.",
+          heading: "Match Runes, Rescue Letters, Master Vocabulary",
+          body: "Each level presents a Turkish meaning clue; match rune tiles on the board to unlock trapped letters and assemble the corresponding English word.",
         },
         {
-          heading: "Rune Stone Powers & The Living Mythology Codex",
-          body: "Earned rune stones grant strategic abilities on the board—such as illuminating hidden letters with the torch of Kenaz or shattering locked tiles with the hammer of Thurisaz. Every completed chapter unlocks entries in the Mythology Codex, preserving the historical stories behind the words.",
+          heading: "Mythological Worlds & Playful Retention",
+          body: "Instead of dry flashcards, visual memory and mythological world-building turn daily vocabulary practice into a rewarding adventure.",
         },
       ],
       sv: [
         {
-          heading: "En Ord- och Symbolresa Genom Tre Mytiska Världar",
-          body: "RuneWords är en mytologisk upptäcktsfärd som sträcker sig från Nordens fjordar till keltiska eklundar och Centralasiens stäpper. När spelaren sammanfogar bokstäver möter hon hundratals uråldriga begrepp — från Yggdrasil och Erlik Khan till Brigid, Hugin och Munin.",
+          heading: "Matcha Runor, Rädda Bokstäver, Lär Ord",
+          body: "Varje bana ger en turkisk ledtråd; matcha runbrickor för att befria bokstäver och bilda det engelska ordet.",
         },
         {
-          heading: "Runstenskrafter & Den Levande Mytologikodexen",
-          body: "Intjänade runstenar ger strategiska förmågor på spelplanen — som att lysa upp dolda bokstäver med Kenaz fackla eller krossa låsta brickor med Thurisaz hammare. Varje kapitel låser upp poster i Mytologikodexen.",
+          heading: "Mytologiska Världar & Lekfull Inlärning",
+          body: "Visuellt minne och mytologisk atmosfär gör ordträning till ett engagerande äventyr.",
         },
       ],
     },
@@ -385,8 +465,88 @@ export const apps: ShelfApp[] = [
       en: "Every word is the key to a forgotten legend.",
       sv: "Varje ord är nyckeln till en bortglömd saga.",
     },
-    googlePlay: "",
-    appStore: "",
+    googlePlay: "https://play.google.com/store/apps/details?id=com.runeyard.runewords",
+    appStore: "https://apps.apple.com/app/runewords-learn-english-words/id6824062347",
+  },
+  {
+    slug: "granhult",
+    glyph: "ᛉ",
+    image: "/portrait/still-sky-pines.jpg",
+    name: "Granhult: The Gate Watch",
+    badge: {
+      tr: "Kuzey Kış Oyunu · Karar & Hikâye · Strateji",
+      en: "Nordic Winter Game · Narrative · Strategy",
+      sv: "Nordiskt Vinterspel · Berättelse · Strategi",
+    },
+    statusLabel: {
+      tr: "Yayında · iOS & Android",
+      en: "Live · iOS & Android",
+      sv: "Tillgänglig · iOS & Android",
+    },
+    line: {
+      tr: "Kuzeyin sert kışında Granhult köyünün kapı bekçisi ol: sığınmacı, tüccar, casus ve kaçaklar arasından kimin içeri gireceğine karar ver.",
+      en: "Hold the wooden gate of Granhult against brutal northern frost: judge refugees, merchants, spies, and fugitives at the village threshold.",
+      sv: "Vakta porten till Granhult i den hårda nordiska vintern: avgör vilka flyktingar, köpmän och spioner som släpps in.",
+    },
+    features: {
+      tr: [
+        "Zorlu ahlaki ve stratejik kararlarla ilerleyen Kuzey kış temalı kapı nöbeti oyunu",
+        "Kapıya gelen tüccar, sığınmacı, kaçak ve casusları belgeleri ve tutarlılıklarıyla sorgulama",
+        "Erzak, güven ve köyün hayatta kalma dengesini etkileyen dallanan hikâye sonları",
+        "Soğuk orman ve kış ocağı atmosferini yaşatan minimalist İskandinav sanat yönetimi",
+      ],
+      en: [
+        "Atmospheric northern winter gatekeeping shaped by moral and strategic choices",
+        "Inspect travelers—merchants, refugees, fugitives, and spies—through clues and testimony",
+        "Branching outcomes balancing village provisions, trust, and survival",
+        "Stark Nordic visual direction evoking frostbound timber gates and watchfires",
+      ],
+      sv: [
+        "Stämningsfullt nordiskt vinterspel format av moraliska och strategiska val",
+        "Granska resenärer — köpmän, flyktingar och spioner — genom ledtrådar och vittnesmål",
+        "Förgrenade slut där byns förråd, tillit och överlevnad står på spel",
+        "Avskalad nordisk bildvärld med frostiga portar och vakteldar",
+      ],
+    },
+    chapters: {
+      tr: [
+        {
+          heading: "Kuzeyin Eşiği: Kimi İçeri Alacaksın?",
+          body: "Tipi yolları kapattığında köyün ağır ahşap kapısı tek sığınaktır. Her yolcunun hikâyesi, çantası ve niyeti köyün kış sonuna kadar ayakta kalıp kalmayacağını belirler.",
+        },
+        {
+          heading: "Kaynak Dengesi ve Dallanan Sonlar",
+          body: "Merhamet ile temkin arasındaki ince çizgide verdiğin her karar yeni olayları tetikler ve Granhult’un kaderini farklı sonlara taşır.",
+        },
+      ],
+      en: [
+        {
+          heading: "The Northern Threshold: Who Enters the Gate?",
+          body: "When blizzards seal every mountain road, Granhult's heavy timber gate becomes the last shelter. Every traveler's story determines whether the village survives until thaw.",
+        },
+        {
+          heading: "Resource Balance & Branching Fates",
+          body: "Every verdict between mercy and caution ripples through provisions, watch morale, and branching narrative endings.",
+        },
+      ],
+      sv: [
+        {
+          heading: "Nordens Tröskel: Vem Släpps In?",
+          body: "När snöstormarna stänger vägarna blir Granhults tunga träport den sista tillflykten. Varje resenär avgör byns överlevnad.",
+        },
+        {
+          heading: "Resursbalans & Förgrenade Öden",
+          body: "Varje beslut mellan barmhärtighet och försiktighet formar byns förråd och dess slutgiltiga öde.",
+        },
+      ],
+    },
+    closing: {
+      tr: "Kapının ardındaki soğuk, yalnızca rüzgâr değildir.",
+      en: "The cold beyond the gate is never just the wind.",
+      sv: "Kylan bortom porten är aldrig bara vinden.",
+    },
+    googlePlay: "https://play.google.com/store/apps/details?id=com.karakis.granhult",
+    appStore: "https://apps.apple.com/app/granhult-the-gate-watch/id6828150197",
   },
 ];
 

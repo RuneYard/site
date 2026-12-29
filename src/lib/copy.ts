@@ -62,9 +62,9 @@ const copy = {
       {
         href: "/uygulamalar",
         glyph: "⌘",
-        badge: "IV DİJİTAL ARAÇ",
+        badge: "VI MOBİL UYGULAMA · iOS & ANDROID",
         title: "Uygulamalar",
-        line: "Rune Yard, Moon Yard, Dream Yard ve RuneWords.",
+        line: "Rune Yard, Moon Yard, Dream Yard, Witch Yard, RuneWords ve Granhult.",
       },
     ],
     traditionDoors: [
@@ -209,9 +209,9 @@ const copy = {
       {
         href: "/uygulamalar",
         glyph: "⌘",
-        badge: "IV DIGITAL TOOLS",
+        badge: "VI MOBILE APPS · iOS & ANDROID",
         title: "Apps",
-        line: "Rune Yard, Moon Yard, Dream Yard, and RuneWords.",
+        line: "Rune Yard, Moon Yard, Dream Yard, Witch Yard, RuneWords, and Granhult.",
       },
     ],
     traditionDoors: [
@@ -356,9 +356,9 @@ const copy = {
       {
         href: "/uygulamalar",
         glyph: "⌘",
-        badge: "IV DIGITALA VERKTYG",
+        badge: "VI MOBILAPPAR · iOS & ANDROID",
         title: "Appar",
-        line: "Rune Yard, Moon Yard, Dream Yard och RuneWords.",
+        line: "Rune Yard, Moon Yard, Dream Yard, Witch Yard, RuneWords och Granhult.",
       },
     ],
     traditionDoors: [

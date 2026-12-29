@@ -98,14 +98,14 @@ const SECTION_META: Record<
   },
   uygulamalar: {
     en: {
-      title: "Mobile Apps: Rune Yard, Moon Yard, Dream Yard — RuneYard",
+      title: "Mobile Apps: Rune Yard, Moon Yard, Dream Yard, Witch Yard, RuneWords & Granhult — RuneYard",
       description:
-        "Explore Rune Yard on Google Play and the App Store alongside upcoming companion apps for sky cycles, dreams, and runic learning.",
+        "Download all six official RuneYard mobile apps on Google Play and the App Store: Rune Yard, Moon Yard, Dream Yard, Witch Yard, RuneWords, and Granhult.",
     },
     sv: {
-      title: "Mobilappar: Rune Yard, Moon Yard, Dream Yard — RuneYard",
+      title: "Mobilappar: Rune Yard, Moon Yard, Dream Yard, Witch Yard, RuneWords & Granhult — RuneYard",
       description:
-        "Utforska Rune Yard på Google Play och App Store samt kommande appar för himmelscykler, drömmar och runor.",
+        "Ladda ner alla sex officiella RuneYard-appar på Google Play och App Store: Rune Yard, Moon Yard, Dream Yard, Witch Yard, RuneWords och Granhult.",
     },
   },
   gunluk: {

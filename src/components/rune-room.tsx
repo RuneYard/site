@@ -409,6 +409,52 @@ export function RuneSheet() {
         </section>
 
         <ScholarSeal context="runes" />
+        <section className="card-slate mt-10 flex flex-col justify-between gap-4 border border-amber/35 p-5 sm:flex-row sm:items-center sm:p-6">
+          <div className="min-w-0">
+            <p className="text-[10px] font-semibold tracking-[0.2em] text-amber uppercase">
+              {lang === "en"
+                ? "RUNE YARD MOBILE APP · iOS & ANDROID"
+                : lang === "sv"
+                  ? "RUNE YARD MOBILAPP · iOS & ANDROID"
+                  : "RUNE YARD MOBİL UYGULAMASI · iOS & ANDROID"}
+            </p>
+            <h2 className="mt-1.5 font-display text-2xl font-medium text-chalk">
+              {lang === "en"
+                ? "Bindrune Studio & 5 Ancient Spreads in Your Pocket"
+                : lang === "sv"
+                  ? "Bindruneverkstad & 5 Läggningar i Fickan"
+                  : "Bindrune (Rün Bağlama) & 5 Kadim Açılım Cebinde"}
+            </h2>
+            <p className="mt-1 text-xs leading-6 text-chalk/75">
+              {lang === "en"
+                ? "Custom golden Bindrune creation, Tarot spreads, and full reading archives are exclusive to the Rune Yard mobile app."
+                : lang === "sv"
+                  ? "Personliga gyllene Bindrunor, Tarot-läggningar och fullständigt arkiv finns exklusivt i mobilappen."
+                  : "Niyete özel altın Bindrune oluşturma, Tarot açılımları ve okuma arşivi yalnızca Rune Yard mobil uygulamasına özeldir."}
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-2">
+            <a
+              href="https://play.google.com/store/apps/details?id=build.runeyard"
+              target="_blank"
+              rel="noopener noreferrer"
+              lang="en"
+              className="whitespace-nowrap border border-[#e5be73] bg-[#d4a857] px-4 py-2 text-[11px] font-bold tracking-[0.12em] text-[#141a1c] uppercase hover:bg-[#e5be73]"
+            >
+              Google Play →
+            </a>
+            <a
+              href="https://apps.apple.com/app/rune-yard-runes-tarot/id6818285230"
+              target="_blank"
+              rel="noopener noreferrer"
+              lang="en"
+              className="whitespace-nowrap border border-amber/55 bg-amber/12 px-4 py-2 text-[11px] font-semibold tracking-[0.12em] text-amber uppercase hover:bg-amber hover:text-ink"
+            >
+              App Store →
+            </a>
+          </div>
+        </section>
+
         <ShopBridge context="runes" />
 
         <Link
@@ -694,6 +740,52 @@ function RuneDoorView({ rune }: { rune: Rune }) {
         <SymbolicTwins runeSlug={rune.slug} />
 
         <ScholarSeal context="runes" />
+        <section className="card-slate mt-10 flex flex-col justify-between gap-4 border border-amber/35 p-5 sm:flex-row sm:items-center sm:p-6">
+          <div className="min-w-0">
+            <p className="text-[10px] font-semibold tracking-[0.2em] text-amber uppercase">
+              {lang === "en"
+                ? "RUNE YARD MOBILE APP · iOS & ANDROID"
+                : lang === "sv"
+                  ? "RUNE YARD MOBILAPP · iOS & ANDROID"
+                  : "RUNE YARD MOBİL UYGULAMASI · iOS & ANDROID"}
+            </p>
+            <h2 className="mt-1.5 font-display text-2xl font-medium text-chalk">
+              {lang === "en"
+                ? "Bindrune Studio & 5 Ancient Spreads in Your Pocket"
+                : lang === "sv"
+                  ? "Bindruneverkstad & 5 Läggningar i Fickan"
+                  : "Bindrune (Rün Bağlama) & 5 Kadim Açılım Cebinde"}
+            </h2>
+            <p className="mt-1 text-xs leading-6 text-chalk/75">
+              {lang === "en"
+                ? "Custom golden Bindrune creation, Tarot spreads, and full reading archives are exclusive to the Rune Yard mobile app."
+                : lang === "sv"
+                  ? "Personliga gyllene Bindrunor, Tarot-läggningar och fullständigt arkiv finns exklusivt i mobilappen."
+                  : "Niyete özel altın Bindrune oluşturma, Tarot açılımları ve okuma arşivi yalnızca Rune Yard mobil uygulamasına özeldir."}
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap gap-2">
+            <a
+              href="https://play.google.com/store/apps/details?id=build.runeyard"
+              target="_blank"
+              rel="noopener noreferrer"
+              lang="en"
+              className="whitespace-nowrap border border-[#e5be73] bg-[#d4a857] px-4 py-2 text-[11px] font-bold tracking-[0.12em] text-[#141a1c] uppercase hover:bg-[#e5be73]"
+            >
+              Google Play →
+            </a>
+            <a
+              href="https://apps.apple.com/app/rune-yard-runes-tarot/id6818285230"
+              target="_blank"
+              rel="noopener noreferrer"
+              lang="en"
+              className="whitespace-nowrap border border-amber/55 bg-amber/12 px-4 py-2 text-[11px] font-semibold tracking-[0.12em] text-amber uppercase hover:bg-amber hover:text-ink"
+            >
+              App Store →
+            </a>
+          </div>
+        </section>
+
         <ShopBridge context="runes" />
 
         <ShareBar

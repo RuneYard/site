@@ -514,6 +514,51 @@ export function TraditionRoom({ slug }: { slug: TraditionSlug }) {
         {slug !== "shop" && (
           <>
             <ScholarSeal context={slug as BridgeContext} />
+            {slug === "witchcraft" && (
+              <section className="card-slate mt-10 flex flex-col justify-between gap-4 border border-amber/35 p-5 sm:flex-row sm:items-center sm:p-6">
+                <div className="min-w-0">
+                  <p className="text-[10px] font-semibold tracking-[0.2em] text-amber uppercase">
+                    {lang === "en"
+                      ? "WITCH YARD MOBILE APP · ANDROID"
+                      : lang === "sv"
+                        ? "WITCH YARD MOBILAPP · ANDROID"
+                        : "WITCH YARD MOBİL UYGULAMASI · ANDROID"}
+                  </p>
+                  <h2 className="mt-1.5 font-display text-2xl font-medium text-chalk">
+                    {lang === "en"
+                      ? "Herbarium, Crystal Safety & Sabbat Rhythms"
+                      : lang === "sv"
+                        ? "Herbarium, Kristallsäkerhet & Sabbatrytmer"
+                        : "Okült Botanik, Kristal Güvenliği & Davul Stüdyosu"}
+                  </h2>
+                  <p className="mt-1 text-xs leading-6 text-chalk/75">
+                    {lang === "en"
+                      ? "Carry traditional plant lore, stone safety cautions, the 8-sabbat calendar, and shamanic drum rhythms on Android."
+                      : lang === "sv"
+                        ? "Ta med växtlära, kristallsäkerhet, årshjulet och trumrytmer på Android."
+                        : "Şifalı bitkiler herbaryumu, taş/kristal güvenlik matrisi, Yılın Çarkı takvimi ve şamanik davul ritimleri Google Play’de yayında."}
+                  </p>
+                </div>
+                <div className="flex shrink-0 flex-wrap gap-2">
+                  <a
+                    href="https://play.google.com/store/apps/details?id=com.witchyard.sanctuary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    lang="en"
+                    className="whitespace-nowrap border border-[#e5be73] bg-[#d4a857] px-4 py-2 text-[11px] font-bold tracking-[0.12em] text-[#141a1c] uppercase hover:bg-[#e5be73]"
+                  >
+                    Google Play →
+                  </a>
+                  <Link
+                    href="/uygulamalar/witch-yard"
+                    className="whitespace-nowrap border border-amber/50 bg-amber/12 px-4 py-2 text-[11px] font-semibold tracking-[0.12em] text-amber uppercase hover:bg-amber hover:text-ink"
+                  >
+                    {lang === "en" ? "Details →" : lang === "sv" ? "Detaljer →" : "İncele →"}
+                  </Link>
+                </div>
+              </section>
+            )}
+
             <ShopBridge context={slug as BridgeContext} />
           </>
         )}

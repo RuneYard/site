@@ -275,13 +275,22 @@ export function PlanetaryHoursCompass() {
           {lore.counsel[lang]}
         </p>
 
-        <div className="mt-5 border-t border-chalk/12 pt-4">
+        <div className="mt-5 flex flex-wrap items-center gap-4 border-t border-chalk/12 pt-4">
           <Link
             href="/uygulamalar/moon-yard"
-            className="font-display text-xs tracking-[0.16em] text-chalk/80 uppercase hover:text-chalk hover:underline"
+            className="font-display text-xs tracking-[0.16em] text-chalk/80 uppercase hover:text-amber hover:underline"
           >
             {ui.moonYardBridge}
           </Link>
+          <a
+            href="https://play.google.com/store/apps/details?id=build.moonyard.moon_yard"
+            target="_blank"
+            rel="noopener noreferrer"
+            lang="en"
+            className="border border-amber/50 bg-amber/12 px-2.5 py-1 text-[10px] font-semibold tracking-[0.12em] text-amber uppercase hover:bg-amber hover:text-ink"
+          >
+            Google Play →
+          </a>
         </div>
       </article>
     </section>

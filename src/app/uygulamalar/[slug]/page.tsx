@@ -41,5 +41,43 @@ export default async function AppDoorPage({
   const { slug } = await params;
   const app = findAppBySlug(slug);
   if (!app) notFound();
-  return <AppDoor slug={slug} />;
+
+  const sameAs = [app.googlePlay, app.appStore].filter(Boolean);
+  const operatingSystem =
+    app.googlePlay && app.appStore
+      ? "iOS, Android"
+      : app.googlePlay
+        ? "Android"
+        : "iOS";
+  const category =
+    app.slug === "runewords" || app.slug === "granhult"
+      ? "GameApplication"
+      : "LifestyleApplication";
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: app.name,
+    description: app.line.tr,
+    applicationCategory: category,
+    operatingSystem,
+    url: `https://www.runeyard.net/uygulamalar/${app.slug}`,
+    image: `https://www.runeyard.net${app.image}`,
+    author: {
+      "@type": "Person",
+      name: "Mehmet Akdeniz",
+      url: "https://www.runeyard.net",
+    },
+    ...(sameAs.length > 0 ? { downloadUrl: sameAs[0], sameAs } : {}),
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <AppDoor slug={slug} />
+    </>
+  );
 }

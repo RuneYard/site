@@ -2,6 +2,7 @@
 
 import { BookOpen, Flame } from "lucide-react";
 import Link from "next/link";
+import { AppsHomeStrip } from "@/components/apps-home-strip";
 import { BirthSealFinder } from "@/components/birth-seal-finder";
 import { HallShell } from "@/components/hall-shell";
 import { HearthAsk } from "@/components/hearth-ask";
@@ -226,6 +227,8 @@ export function HomeView() {
           <div id="dogum-muhru" className="scroll-mt-24">
             <BirthSealFinder />
           </div>
+
+          <AppsHomeStrip />
 
           <NewsletterHearth />
         </div>

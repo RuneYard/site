@@ -5,7 +5,9 @@ const ALLOWED_APPS = new Set([
   "rune-yard",
   "moon-yard",
   "dream-yard",
+  "witch-yard",
   "runewords",
+  "granhult",
 ]);
 
 const RATE_WINDOW_MS = 60_000;
