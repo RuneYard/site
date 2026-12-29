@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { AboutRoom } from "@/components/about-room";
+import { AccountRoom } from "@/components/account-room";
 import { AppsShelf } from "@/components/apps-shelf";
 import { ContactRoom } from "@/components/contact-room";
 import { DailyLoreHallView } from "@/components/daily-lore-room";
@@ -28,6 +29,7 @@ const SECTIONS = [
   "hakkimda",
   "iletisim",
   "gizlilik",
+  "hesap",
 ] as const;
 
 type SectionKey = (typeof SECTIONS)[number];
@@ -214,6 +216,18 @@ const SECTION_META: Record<
         "Integritetspolicy, lokal lagring, Shopier-betalning och villkor för runeyard.net.",
     },
   },
+  hesap: {
+    en: {
+      title: "My Account — Sign In & Membership · RuneYard",
+      description:
+        "Shared web & mobile RuneYard account for cloud Study Book sync, saved Birth Seal, and dispatch preferences.",
+    },
+    sv: {
+      title: "Mitt Konto — Logga In · RuneYard",
+      description:
+        "Delat webb- och mobilkonto för molnsynkad Studiebok, sparat födelsesigill och nyhetsbrev.",
+    },
+  },
 };
 
 export async function generateMetadata({
@@ -286,5 +300,7 @@ export default async function LocalizedSectionPage({
       return <ContactRoom />;
     case "gizlilik":
       return <PrivacyRoom />;
+    case "hesap":
+      return <AccountRoom />;
   }
 }

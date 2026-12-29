@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { useAuth } from "@/components/auth-provider";
 import { useLanguage } from "@/components/language";
 import { SealCardGenerator } from "@/components/seal-card-generator";
 import { runes, type Rune } from "@/content/runes";
+import { formatBirthDate, parseBirthDateString } from "@/lib/birth-date";
 import type { Lang } from "@/lib/copy";
 
 type OghamTreeSpan = {
@@ -674,9 +676,32 @@ const UI = {
 
 export function BirthSealFinder() {
   const { lang } = useLanguage();
+  const { user, profile, updateProfile } = useAuth();
   const ui = UI[lang];
-  const [day, setDay] = useState<number>(15);
-  const [month, setMonth] = useState<number>(4); // Default 15 April (Aries / Marduk / Saille / Mannaz)
+  const savedParsed = parseBirthDateString(profile?.dogumTarihi);
+  const [manualDay, setManualDay] = useState<number | null>(null);
+  const [manualMonth, setManualMonth] = useState<number | null>(null);
+  const [saveState, setSaveState] = useState<"idle" | "saving" | "saved">("idle");
+
+  const day = manualDay ?? savedParsed?.day ?? 15;
+  const month = manualMonth ?? savedParsed?.month ?? 4;
+
+  const isMatchesProfile = Boolean(
+    savedParsed && savedParsed.day === day && savedParsed.month === month,
+  );
+
+  async function handleSaveToProfile() {
+    if (!user || saveState === "saving") return;
+    setSaveState("saving");
+    const nextStr = formatBirthDate(day, month, savedParsed?.year);
+    const res = await updateProfile({ dogumTarihi: nextStr });
+    setSaveState(res.ok ? "saved" : "idle");
+    if (res.ok) {
+      setManualDay(null);
+      setManualMonth(null);
+      window.setTimeout(() => setSaveState("idle"), 2500);
+    }
+  }
 
   const birthRune = findBirthRune(month, day);
   const oghamTree = findOghamTree(month, day);
@@ -700,48 +725,81 @@ export function BirthSealFinder() {
         </div>
 
         {/* Day & Month Selector */}
-        <div className="flex shrink-0 items-center gap-2.5 border border-amber/35 bg-black/50 p-2.5">
-          <div className="flex flex-col">
-            <label
-              htmlFor="birth-day-select"
-              className="text-[9px] tracking-[0.18em] text-amber/80 uppercase"
-            >
-              {ui.dayLabel}
-            </label>
-            <select
-              id="birth-day-select"
-              value={day}
-              onChange={(e) => setDay(Number(e.target.value))}
-              className="mt-1 border border-chalk/25 bg-[#0e1311] px-3 py-1.5 font-display text-base text-chalk focus:border-amber focus:outline-none"
-            >
-              {Array.from({ length: 31 }, (_, i) => i + 1).map((d) => (
-                <option key={d} value={d}>
-                  {d}
-                </option>
-              ))}
-            </select>
+        <div className="flex flex-wrap items-end gap-2.5">
+          <div className="flex shrink-0 items-center gap-2.5 border border-amber/35 bg-black/50 p-2.5">
+            <div className="flex flex-col">
+              <label
+                htmlFor="birth-day-select"
+                className="text-[9px] tracking-[0.18em] text-amber/80 uppercase"
+              >
+                {ui.dayLabel}
+              </label>
+              <select
+                id="birth-day-select"
+                value={day}
+                onChange={(e) => setManualDay(Number(e.target.value))}
+                className="mt-1 border border-chalk/25 bg-[#0e1311] px-3 py-1.5 font-display text-base text-chalk focus:border-amber focus:outline-none"
+              >
+                {Array.from({ length: 31 }, (_, i) => i + 1).map((d) => (
+                  <option key={d} value={d}>
+                    {d}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div className="flex flex-col">
+              <label
+                htmlFor="birth-month-select"
+                className="text-[9px] tracking-[0.18em] text-amber/80 uppercase"
+              >
+                {ui.monthLabel}
+              </label>
+              <select
+                id="birth-month-select"
+                value={month}
+                onChange={(e) => setManualMonth(Number(e.target.value))}
+                className="mt-1 border border-chalk/25 bg-[#0e1311] px-3 py-1.5 font-display text-base text-chalk focus:border-amber focus:outline-none"
+              >
+                {MONTHS[lang].map((mName, idx) => (
+                  <option key={mName} value={idx + 1}>
+                    {mName}
+                  </option>
+                ))}
+              </select>
+            </div>
           </div>
 
-          <div className="flex flex-col">
-            <label
-              htmlFor="birth-month-select"
-              className="text-[9px] tracking-[0.18em] text-amber/80 uppercase"
+          {user && !isMatchesProfile ? (
+            <button
+              type="button"
+              onClick={handleSaveToProfile}
+              disabled={saveState === "saving"}
+              className="h-10 shrink-0 whitespace-nowrap border border-amber/50 bg-amber/15 px-3.5 text-[10px] font-semibold tracking-[0.14em] text-amber uppercase transition hover:bg-amber hover:text-ink disabled:opacity-60"
             >
-              {ui.monthLabel}
-            </label>
-            <select
-              id="birth-month-select"
-              value={month}
-              onChange={(e) => setMonth(Number(e.target.value))}
-              className="mt-1 border border-chalk/25 bg-[#0e1311] px-3 py-1.5 font-display text-base text-chalk focus:border-amber focus:outline-none"
-            >
-              {MONTHS[lang].map((mName, idx) => (
-                <option key={mName} value={idx + 1}>
-                  {mName}
-                </option>
-              ))}
-            </select>
-          </div>
+              {saveState === "saving"
+                ? "..."
+                : saveState === "saved"
+                  ? lang === "en"
+                    ? "Saved"
+                    : lang === "sv"
+                      ? "Sparad"
+                      : "Kaydedildi"
+                  : lang === "en"
+                    ? "Save to Profile"
+                    : lang === "sv"
+                      ? "Spara i Profil"
+                      : "Profilime Kaydet"}
+            </button>
+          ) : user && isMatchesProfile ? (
+            <span className="border border-amber/30 bg-amber/10 px-2.5 py-1.5 text-[10px] tracking-[0.12em] text-amber/90 uppercase">
+              {lang === "en"
+                ? "Loaded from profile"
+                : lang === "sv"
+                  ? "Från din profil"
+                  : "Profilinden yüklendi"}
+            </span>
+          ) : null}
         </div>
       </div>
 

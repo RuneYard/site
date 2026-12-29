@@ -1,8 +1,9 @@
 "use client";
 
-import { Download, Star } from "lucide-react";
+import { Cloud, Download, Star } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { useAuth } from "@/components/auth-provider";
 import { useLanguage } from "@/components/language";
 
 export type SavedSeal = {
@@ -52,6 +53,8 @@ const UI = {
     emptyText:
       "Henüz çalışma defterine bir oda mühürlemedin. Herhangi bir rün, gökyüzü notu veya gelenek odasının altındaki ‘Defterime Mühürle’ butonuna tıklayarak kendi okuma listeni oluşturabilirsin.",
     localNote: "Kayıtlar yalnızca bu tarayıcının yerel belleğinde saklanır. İstediğinde Markdown olarak dışa aktarabilirsin.",
+    cloudSynced: "RuneYard hesabınla buluta senkronize edildi.",
+    loginToSync: "Buluta kaydetmek için Giriş Yap →",
     exportBtn: "Dışa Aktar (.md)",
     removeBtn: "Kaldır",
     closeLabel: "Kapat (ESC)",
@@ -62,6 +65,8 @@ const UI = {
     emptyText:
       "You have not sealed any rooms into your study book yet. Click ‘Seal to Study Book’ at the bottom of any rune, sky note, or tradition room to save it here.",
     localNote: "Saved entries are stored locally in this browser only. You can export them as a Markdown file anytime.",
+    cloudSynced: "Synced to cloud with your RuneYard account.",
+    loginToSync: "Sign in to sync across devices →",
     exportBtn: "Export (.md)",
     removeBtn: "Remove",
     closeLabel: "Close (ESC)",
@@ -72,6 +77,8 @@ const UI = {
     emptyText:
       "Du har ännu inte sparat några rum i din studiebok. Klicka på ’Spara i Studiebok’ längst ner i valfritt rum för att samla dina anteckningar här.",
     localNote: "Sparade rum lagras endast lokalt i den här webbläsaren. Du kan exportera dem som Markdown-fil.",
+    cloudSynced: "Synkad i molnet med ditt RuneYard-konto.",
+    loginToSync: "Logga in för att synka →",
     exportBtn: "Exportera (.md)",
     removeBtn: "Ta bort",
     closeLabel: "Stäng (ESC)",
@@ -79,7 +86,8 @@ const UI = {
 } as const;
 
 export function SavedSealsDrawer({ compact = false }: { compact?: boolean }) {
-  const { lang } = useLanguage();
+  const { lang, localizeHref } = useLanguage();
+  const { user } = useAuth();
   const ui = UI[lang];
   const [open, setOpen] = useState(false);
   const [seals, setSeals] = useState<SavedSeal[]>([]);
@@ -214,9 +222,25 @@ export function SavedSealsDrawer({ compact = false }: { compact?: boolean }) {
             </div>
 
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-chalk/12 pt-3">
-              <p className="text-[11px] leading-5 text-chalk/50">
-                {ui.localNote}
-              </p>
+              <div className="text-[11px] leading-5 text-chalk/55">
+                {user ? (
+                  <span className="inline-flex items-center gap-1.5 text-amber/90">
+                    <Cloud className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>{ui.cloudSynced}</span>
+                  </span>
+                ) : (
+                  <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                    <span>{ui.localNote}</span>
+                    <Link
+                      href={localizeHref("/hesap")}
+                      onClick={() => setOpen(false)}
+                      className="whitespace-nowrap text-amber hover:underline"
+                    >
+                      {ui.loginToSync}
+                    </Link>
+                  </span>
+                )}
+              </div>
               {seals.length > 0 && (
                 <button
                   type="button"

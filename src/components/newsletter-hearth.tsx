@@ -3,6 +3,7 @@
 import { Mail, Check } from "lucide-react";
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
+import { useAuth } from "@/components/auth-provider";
 import { useLanguage } from "@/components/language";
 
 const STORAGE_KEY = "runeyard_newsletter_v1";
@@ -93,6 +94,7 @@ const UI = {
 
 export function NewsletterHearth() {
   const { lang, localizeHref } = useLanguage();
+  const { user, profile, refresh } = useAuth();
   const ui = UI[lang];
 
   const [email, setEmail] = useState("");
@@ -100,7 +102,11 @@ export function NewsletterHearth() {
   const [interest, setInterest] = useState<"sky" | "academy" | "apps">("sky");
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const savedEmail = useSyncExternalStore(subscribeNewsletter, getNewsletterSnapshot, () => null);
+  const savedLocalEmail = useSyncExternalStore(subscribeNewsletter, getNewsletterSnapshot, () => null);
+  const savedEmail =
+    user && profile?.bultenOnayi
+      ? user.email
+      : savedLocalEmail;
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -111,20 +117,26 @@ export function NewsletterHearth() {
       const res = await fetch("/api/bulten", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, name, interest, lang }),
+        body: JSON.stringify({
+          email: user ? user.email : email,
+          name: name || profile?.isim || "",
+          interest,
+          lang,
+        }),
       });
       const data = (await res.json()) as { ok?: boolean; error?: string };
       if (!res.ok || !data.ok) {
         setError(data.error ?? "Bir hata oluştu.");
         return;
       }
-      const clean = email.trim().toLowerCase();
+      const clean = (user ? user.email : email).trim().toLowerCase();
       try {
         window.localStorage.setItem(STORAGE_KEY, clean);
         window.dispatchEvent(new Event(NL_EVENT));
       } catch {
         // ignore
       }
+      if (user) void refresh();
     } catch {
       setError(
         lang === "en"
@@ -170,21 +182,48 @@ export function NewsletterHearth() {
               <p className="mt-2 text-xs leading-6 text-chalk/80">
                 {ui.successNote} <span className="text-amber">{savedEmail}</span>
               </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setEmail("");
-                  try {
-                    window.localStorage.removeItem(STORAGE_KEY);
-                    window.dispatchEvent(new Event(NL_EVENT));
-                  } catch {
-                    // ignore
-                  }
-                }}
-                className="mt-3 text-[10px] tracking-[0.14em] text-chalk/60 uppercase underline underline-offset-4 hover:text-amber"
-              >
-                {ui.resetBtn}
-              </button>
+              <div className="mt-3 flex flex-wrap items-center gap-4">
+                {user ? (
+                  <Link
+                    href={localizeHref("/hesap")}
+                    className="text-[10px] tracking-[0.14em] text-amber uppercase underline underline-offset-4 hover:text-chalk"
+                  >
+                    {lang === "en"
+                      ? "Manage preferences in Account →"
+                      : lang === "sv"
+                        ? "Hantera i Konto →"
+                        : "Hesabımda tercihleri yönet →"}
+                  </Link>
+                ) : (
+                  <>
+                    <Link
+                      href={`${localizeHref("/hesap")}?tab=register`}
+                      className="text-[10px] tracking-[0.14em] text-amber uppercase underline underline-offset-4 hover:text-chalk"
+                    >
+                      {lang === "en"
+                        ? "Create full cloud account →"
+                        : lang === "sv"
+                          ? "Skapa molnkonto →"
+                          : "Bulut üyelik hesabı aç →"}
+                    </Link>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEmail("");
+                        try {
+                          window.localStorage.removeItem(STORAGE_KEY);
+                          window.dispatchEvent(new Event(NL_EVENT));
+                        } catch {
+                          // ignore
+                        }
+                      }}
+                      className="text-[10px] tracking-[0.14em] text-chalk/60 uppercase underline underline-offset-4 hover:text-amber"
+                    >
+                      {ui.resetBtn}
+                    </button>
+                  </>
+                )}
+              </div>
             </div>
           ) : (
             <form onSubmit={onSubmit} className="space-y-3">

@@ -1,4 +1,12 @@
+import { NextResponse } from "next/server";
+import { getValidSession, setSessionCookie } from "@/lib/auth-session";
 import type { Lang } from "@/lib/copy";
+import {
+  addToResendAudience,
+  buildWelcomeEmail,
+  sendBrandedEmail,
+} from "@/lib/email-mailer";
+import { firestorePatchProfile } from "@/lib/firebase-rest";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -7,7 +15,7 @@ export async function POST(request: Request) {
   try {
     body = await request.json();
   } catch {
-    return Response.json({ error: "İstek okunamadı." }, { status: 400 });
+    return NextResponse.json({ error: "İstek okunamadı." }, { status: 400 });
   }
 
   const email =
@@ -30,8 +38,9 @@ export async function POST(request: Request) {
     typeof body === "object" &&
     body !== null &&
     "interest" in body &&
-    typeof body.interest === "string"
-      ? body.interest.trim().slice(0, 40)
+    typeof body.interest === "string" &&
+    (body.interest === "sky" || body.interest === "academy" || body.interest === "apps")
+      ? body.interest
       : "sky";
 
   const lang: Lang =
@@ -43,7 +52,7 @@ export async function POST(request: Request) {
       : "tr";
 
   if (!EMAIL_RE.test(email) || email.length > 160) {
-    return Response.json(
+    return NextResponse.json(
       {
         error:
           lang === "en"
@@ -56,10 +65,27 @@ export async function POST(request: Request) {
     );
   }
 
+  // If the visitor is signed in, also save newsletter consent straight to Firestore.
+  let syncedToProfile = false;
+  const { session, refreshed } = await getValidSession();
+  if (session) {
+    const patchRes = await firestorePatchProfile(session.uid, session.idToken, {
+      bultenOnayi: true,
+      bultenKonulari: [interest],
+      ...(name ? { isim: name } : {}),
+      dil: lang,
+    });
+    syncedToProfile = patchRes.ok;
+  }
+
+  let mode: "webhook" | "resend" | "firebase" | "local" = syncedToProfile
+    ? "firebase"
+    : "local";
+
   const webhookUrl = process.env.NEWSLETTER_WEBHOOK_URL;
   if (webhookUrl) {
     try {
-      await fetch(webhookUrl, {
+      const whRes = await fetch(webhookUrl, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -71,38 +97,25 @@ export async function POST(request: Request) {
           subscribedAt: new Date().toISOString(),
         }),
       });
-      return Response.json({ ok: true, mode: "webhook" });
+      if (whRes.ok) mode = "webhook";
     } catch {
       // fall through gracefully
     }
   }
 
-  const resendKey = process.env.RESEND_API_KEY;
-  const resendAudience = process.env.RESEND_AUDIENCE_ID;
-  if (resendKey && resendAudience) {
-    try {
-      const res = await fetch(
-        `https://api.resend.com/audiences/${resendAudience}/contacts`,
-        {
-          method: "POST",
-          headers: {
-            Authorization: `Bearer ${resendKey}`,
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify({
-            email,
-            first_name: name || undefined,
-            unsubscribed: false,
-          }),
-        },
-      );
-      if (res.ok) {
-        return Response.json({ ok: true, mode: "resend" });
-      }
-    } catch {
-      // fall through gracefully
-    }
-  }
+  const addedAudience = await addToResendAudience({ email, name });
+  if (addedAudience) mode = "resend";
 
-  return Response.json({ ok: true, mode: "local" });
+  const welcome = buildWelcomeEmail({ name, lang, kind: "newsletter" });
+  void sendBrandedEmail({
+    to: email,
+    subject: welcome.subject,
+    html: welcome.html,
+  });
+
+  const res = NextResponse.json({ ok: true, mode, syncedToProfile });
+  if (session && refreshed) {
+    setSessionCookie(res, session);
+  }
+  return res;
 }

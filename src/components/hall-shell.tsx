@@ -1,9 +1,11 @@
 "use client";
 
+import { User } from "lucide-react";
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { languageLabel, languages, type Lang } from "@/lib/copy";
+import { useAuth } from "@/components/auth-provider";
 import { HearthAmbienceButton } from "@/components/hearth-ambience";
 import { useLanguage } from "@/components/language";
 import { CandlelightToggle, ReadingProgressBar } from "@/components/reading-comfort";
@@ -19,6 +21,7 @@ const SHORT_LANG: Record<Lang, string> = {
 const FOOTER_LINKS = {
   tr: [
     { href: "/hakkimda", label: "Hakkımda" },
+    { href: "/hesap", label: "Hesabım" },
     { href: "/iletisim", label: "İletişim" },
     { href: "/gizlilik", label: "Gizlilik & KVKK" },
     { href: "/egitim", label: "Akademi" },
@@ -27,6 +30,7 @@ const FOOTER_LINKS = {
   ],
   en: [
     { href: "/hakkimda", label: "About" },
+    { href: "/hesap", label: "Account" },
     { href: "/iletisim", label: "Contact" },
     { href: "/gizlilik", label: "Privacy & Terms" },
     { href: "/egitim", label: "Academy" },
@@ -35,6 +39,7 @@ const FOOTER_LINKS = {
   ],
   sv: [
     { href: "/hakkimda", label: "Om" },
+    { href: "/hesap", label: "Konto" },
     { href: "/iletisim", label: "Kontakt" },
     { href: "/gizlilik", label: "Integritet & Villkor" },
     { href: "/egitim", label: "Akademi" },
@@ -45,8 +50,21 @@ const FOOTER_LINKS = {
 
 export function HallShell({ children }: { children: React.ReactNode }) {
   const { lang, choose, localizeHref, t } = useLanguage();
+  const { user, profile } = useAuth();
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const accountLabel = user
+    ? lang === "en"
+      ? "Account"
+      : lang === "sv"
+        ? "Konto"
+        : "Hesabım"
+    : lang === "en"
+      ? "Sign In"
+      : lang === "sv"
+        ? "Logga In"
+        : "Giriş";
 
   function isNavActive(href: string) {
     const localized = localizeHref(href);
@@ -110,6 +128,25 @@ export function HallShell({ children }: { children: React.ReactNode }) {
               <HearthAmbienceButton compact />
               <CandlelightToggle compact />
               <SavedSealsDrawer compact />
+              <Link
+                href={localizeHref("/hesap")}
+                title={user ? `${accountLabel}: ${profile?.isim || user.email}` : accountLabel}
+                aria-label={accountLabel}
+                className={`relative flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap border px-2.5 text-[11px] tracking-[0.12em] uppercase transition-colors ${
+                  user
+                    ? "border-amber/60 bg-amber/15 text-amber hover:bg-amber hover:text-ink"
+                    : "border-chalk/20 bg-chalk/[0.03] text-chalk/80 hover:border-amber/50 hover:text-amber"
+                }`}
+              >
+                <User className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <span className="hidden 2xl:inline">{accountLabel}</span>
+                {user && (
+                  <span
+                    aria-hidden="true"
+                    className="h-1.5 w-1.5 rounded-full bg-amber 2xl:hidden"
+                  />
+                )}
+              </Link>
             </div>
 
             <div
@@ -223,6 +260,20 @@ export function HallShell({ children }: { children: React.ReactNode }) {
                   <HearthAmbienceButton />
                   <CandlelightToggle />
                   <SavedSealsDrawer />
+                  <Link
+                    href={localizeHref("/hesap")}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={`flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap border px-2.5 text-[11px] tracking-[0.12em] uppercase transition-colors ${
+                      user
+                        ? "border-amber/60 bg-amber/15 text-amber"
+                        : "border-chalk/25 bg-black/40 text-chalk/85 hover:border-amber hover:text-amber"
+                    }`}
+                  >
+                    <User className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>
+                      {user ? `${accountLabel} · ${profile?.isim || user.email.split("@")[0]}` : accountLabel}
+                    </span>
+                  </Link>
                 </div>
               </div>
 

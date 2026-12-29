@@ -19,6 +19,7 @@ export const LOCALIZED_SECTIONS = new Set([
   "hakkimda",
   "iletisim",
   "gizlilik",
+  "hesap",
 ]);
 
 function extractLocaleFromPathname(pathname: string | null): {

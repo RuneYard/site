@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "",
     "/hakkimda",
+    "/hesap",
     "/iletisim",
     "/gizlilik",
     "/gunluk",
@@ -55,6 +56,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/mezopotamya",
     "/witchcraft",
     "/hakkimda",
+    "/hesap",
     "/iletisim",
     "/gizlilik",
   ];
